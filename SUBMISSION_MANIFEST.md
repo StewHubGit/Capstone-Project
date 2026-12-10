@@ -1,25 +1,25 @@
-# Capstone submission manifest — provisional
+# Capstone submission manifest
 
-**Fourteen rows derived from the supplied requirements, not a claim to reproduce an unseen official template.** The Week 16 page explicitly calls for fourteen resolving rows. Confirm against any subsequently located student checklist.
+Fourteen-row mapping follows the shared seven-part submission architecture, its separate video/transcript rows and optional deployment row, and the two capstone extensions. The official checklist and capstone brief were checked December 10, 2026; any assignment-specific Brightspace fields control.
 
 Deadline: December 10, 2026 at 11:59 p.m. Eastern Time. Local assembly does not establish submission.
 
 | Row | Evidence | Location | Status / notes |
 | --- | --- | --- | --- |
-| 1 | Repository | [Repository](https://github.com/StewHubGit/Capstone-Project) | Team access must be confirmed |
-| 2 | README / startup | [README.md](https://github.com/StewHubGit/Capstone-Project/blob/main/README.md) | Root README controls the cold run |
-| 3 | Dependency / environment | [requirements.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/requirements.txt) | Python standard library; .env.example also included |
-| 4 | Runnable integrated source | [app.py](https://github.com/StewHubGit/Capstone-Project/blob/main/app.py) | Core numerical interface: engine.py::evaluate |
-| 5 | Visible executed output | [results/RESULTS.md](https://github.com/StewHubGit/Capstone-Project/blob/main/results/RESULTS.md) | Material inputs, dates and action; JSON and HTML alongside |
-| 6 | Decision memo | [docs/decision-memo.md](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/decision-memo.md) | Decision adopted by Sam; source-checked valuation-first revision |
-| 7 | Validation and AI use | [docs/validation-and-ai-use.md](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/validation-and-ai-use.md) | Actual Purdue review challenged; Sam completed qualified disposition and retained BLOCK |
-| 8 | Locked Changed-Input Record | [validation/LOCKED_CHANGED_INPUT_RECORD.md](https://github.com/StewHubGit/Capstone-Project/blob/main/validation/LOCKED_CHANGED_INPUT_RECORD.md) | Genuine fresh AI-off pre-run GitHub chronology pending |
-| 9 | Cross-component test | [validation/cross_component_results.json](https://github.com/StewHubGit/Capstone-Project/blob/main/validation/cross_component_results.json) | Executed AI-assisted diagnostic; not AI-off evidence |
-| 10 | Named AI component | [ai_review.py](https://github.com/StewHubGit/Capstone-Project/blob/main/ai_review.py) | run_purdue_review; build_review_prompt; validate_review; reviewed_status |
-| 11 | Launch-post draft | [docs/launch-post.md](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/launch-post.md) | Approximately 800 words; publication optional |
-| 12 | Video 1 | UNRESOLVED — actual YouTube link required | Duration not measured; cap 6:00; face/access/transcripts must be verified |
-| 13 | Video 2 | UNRESOLVED — actual YouTube link required | Duration not measured; cap 10:00; face/access/transcripts must be verified |
-| 14 | Video 3 | UNRESOLVED — actual YouTube link required | Duration not measured; cap 8:00; face/access/transcripts must be verified |
+| 1 | Research evolution — not required | [docs/development-checkpoints.md](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/development-checkpoints.md) | Editions A/B are not submitted under the November 10 owner ruling; optional retrospective checkpoints are linked. |
+| 2 | Repository | [Repository](https://github.com/StewHubGit/Capstone-Project) | README, app.py, requirements.txt, .env.example, source and evidence; public repository access and final update tracked below. |
+| 3 | Visible executed output | [results/RESULTS.md](https://github.com/StewHubGit/Capstone-Project/blob/main/results/RESULTS.md) | Material inputs, as-of dates and decision; JSON and HTML copies alongside. |
+| 4 | Video 1 | [YouTube Video 1](https://youtu.be/bHq_bWq02vc) | YouTube; FIN439 Capstone Project - Video 1; duration 5:44 (local recording metadata); cap 6:00. Final face/access/caption checks tracked below. |
+| 5 | Video 1 transcript | [docs/transcript-video-1.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/transcript-video-1.txt) | Actual caption-derived plain text with lexical corrections and explicit financial/timing qualifications; original sources preserved. Not a claim of complete audio verification. |
+| 6 | Video 2 | [YouTube Video 2](https://youtu.be/G5j1_4Dlwow) | YouTube; FIN439 Capstone Project - Video 2; duration 8:06 (local recording metadata); cap 10:00. Final face/access/caption checks tracked below. |
+| 7 | Video 2 transcript | [docs/transcript-video-2.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/transcript-video-2.txt) | Actual caption-derived plain text with lexical corrections and explicit financial/timing qualifications; original sources preserved. Not a claim of complete audio verification. |
+| 8 | Decision memo | [docs/decision-memo.md](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/decision-memo.md) | Sam adopted defer Intel / $0 live / revise system; historical valuation boundary disclosed. |
+| 9 | Video 3 | [YouTube Video 3](https://youtu.be/S3Gnh84FExA) | YouTube; FIN439 Capstone Project - Video 3; duration 6:38 (Studio verified); cap 8:00. Final face/access/caption checks tracked below. |
+| 10 | Video 3 transcript | [docs/transcript-video-3.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/transcript-video-3.txt) | Actual caption-derived plain text with lexical corrections and explicit financial/timing qualifications; original sources preserved. Not a claim of complete audio verification. |
+| 11 | Validation and AI use | [docs/validation-and-ai-use.md](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/validation-and-ai-use.md) | Includes sources, tests, AI dispositions and linked Locked Changed-Input Record. Reconciliation assistance and transcript qualifications are disclosed. |
+| 12 | Optional deployed output | [results/RESULTS.html](https://github.com/StewHubGit/Capstone-Project/blob/main/results/RESULTS.html) | No live deployment claimed; this GitHub HTML artifact is the offline visible-output alternative. Deployment is optional. |
+| 13 | Launch-post draft | [docs/launch-post.md](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/launch-post.md) | Approximately 800 words; publication optional. |
+| 14 | Named AI-component pointer | [ai_review.py](https://github.com/StewHubGit/Capstone-Project/blob/main/ai_review.py) | run_purdue_review; build_review_prompt; validate_review; reviewed_status. Evidence: ai/SAM_FINAL_DISPOSITION.md and captured ai/runs/. |
 
 ## Transcripts and timestamp indices
 
@@ -27,20 +27,21 @@ Actual transcripts must match actual recordings, be corrected and enabled on You
 
 | Video | Actual transcript on GitHub | Timestamp index |
 | --- | --- | --- |
-| 1 | [videos/transcripts/transcript-video-1.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/videos/transcripts/transcript-video-1.txt) | PENDING actual edit: opening; material evidence/demo; conclusion |
-| 2 | [videos/transcripts/transcript-video-2.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/videos/transcripts/transcript-video-2.txt) | PENDING actual edit: opening; material evidence/demo; conclusion |
-| 3 | [videos/transcripts/transcript-video-3.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/videos/transcripts/transcript-video-3.txt) | PENDING actual edit: opening; material evidence/demo; conclusion |
+| 1 | [docs/transcript-video-1.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/transcript-video-1.txt) | 00:07 disclosures; 00:59 development checkpoints; 01:45 valuation; 02:44 mandate correction; 03:23 Purdue disposition; 04:16 reflection; 04:30 changed input; 05:04 reviewer; 05:30 decision (caption-derived) |
+| 2 | [docs/transcript-video-2.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/transcript-video-2.txt) | 00:00 disclosures; 00:36 startup; 01:17 source; 02:28 baseline; 03:16 capex; 04:03 price/missing-input demonstration; 04:53 AI; 06:12 checks; 06:56 locked record; 07:39 limitations (caption-derived) |
+| 3 | [docs/transcript-video-3.txt](https://github.com/StewHubGit/Capstone-Project/blob/main/docs/transcript-video-3.txt) | 00:00 live-app opening/disclosures; 00:29 decision; 01:09 saved price/range. Later approximate navigation targets: 04:52 failure budget; 05:59 reconsideration; 06:32 committee ask (estimated from original captions and duration change; final audio timing remains qualified) |
 
 ## Access and freeze checks
 
 - Repository instructional-team access verified: False.
+- Public repository file access verified: True; this does not establish named instructional-team access.
 - Ownership/decision personally confirmed: True.
-- README-only human cold run: pending unless separately recorded; automated cold-run evidence is labeled.
+- Human review: Mihir review received with qualifications; startup metadata limits disclosed.
 - Check every material number/as-of date across output, memo, validation and actual transcripts.
 - Verify all videos logged out, Unlisted/Public, face on camera, within duration and with corrected transcripts enabled.
 - Verify opening AI/ownership/advice statements in README, memo, every video and launch draft.
-- Actual AI output/challenge/disposition: completed with qualifications; BLOCK retained. Immutable human pre-run GitHub prediction remains separately pending.
+- Actual AI output/challenge/disposition: completed with qualifications; BLOCK retained. Changed-input record: Pre-run prediction and first result verified; human reconciliation published with disclosed AI presentation assistance.
 - Attach matching Markdown documents to Brightspace; do not upload video files.
 - First successful Brightspace receipt saved: False. Do not overwrite the first receipt.
 - Editions A/B and Research-Evolution.pdf are not required submissions under the supplied capstone-specific instructions.
-- No repository publication, video completion or Brightspace receipt is asserted by generating this file.
+- Publication verification is recorded separately; generating this file establishes no video completion or Brightspace receipt.

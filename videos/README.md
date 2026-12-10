@@ -1,5 +1,19 @@
 # Capstone recording guides
 
+## December 10 recording scripts
+
+Use these concise scripts for the next recording session. They incorporate the completed Purdue disposition, disclosed changed-input assistance, and Mihir's qualified review. Older pending cues in the detailed guides are superseded by these scripts. Bracketed cues are not spoken. Video 1 includes Sam's own personal reflection supplied December 10.
+
+| Video | Ready-to-read script | Target including demonstrations | Hard maximum |
+| --- | --- | --- | --- |
+| 1 | [Development and AI](VIDEO_1_RECORDING_SCRIPT.txt) | About 5 minutes | 6:00 |
+| 2 | [Technical walkthrough](VIDEO_2_RECORDING_SCRIPT.txt) | 7–9 minutes | 10:00 |
+| 3 | [Committee presentation](VIDEO_3_RECORDING_SCRIPT.txt) | 5–7 minutes | 8:00 |
+
+Targets are planning estimates, not measured durations or timestamp indices. These files remain scripts, not actual transcripts. Review first-person wording before recording and use the final actual recording for transcripts.
+
+## Detailed evidence guides
+
 These are scripts and screen cues, NOT actual transcripts or completed videos. Review first-person claims before reading them. Finish actual AI and Locked Changed-Input evidence before claiming those requirements in a recording.
 
 | Video | Evidence job | Maximum | File |

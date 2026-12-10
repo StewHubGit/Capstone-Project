@@ -1,0 +1,64 @@
+{
+  "source_filename": "FIN439 Capstone Project - Video 1-en-US.vtt",
+  "source_sha256": "b430599ced1abb283cc91e29a9129db3274f4a67ff5ba26aa47dfdea3ae103d1",
+  "preserved_vtt": "videos/transcripts/video-1-original.en-US.vtt",
+  "extracted_transcript": "videos/transcripts/transcript-video-1.txt",
+  "cue_count": 85,
+  "final_caption_endpoint": "00:05:43.880",
+  "final_caption_endpoint_seconds": 343.88,
+  "actual_video_duration_verified": false,
+  "audio_or_video_file_inspected": false,
+  "face_visibility_verified": false,
+  "youtube_captions_corrected_and_enabled": false,
+  "review_required": [
+    {
+      "time": "00:00:02.800",
+      "issue": "OpenAI Codex name mistranscribed as open AI codecs; check opening against audio."
+    },
+    {
+      "time": "00:01:12.080",
+      "issue": "Neither component alone versus caption wording but them alone; confirm spoken meaning."
+    },
+    {
+      "time": "00:01:54.000",
+      "issue": "Caption says 0.454%; baseline ceiling is about 0.54%. Check audio to distinguish recognition error from spoken number error; do not silently replace a spoken error."
+    },
+    {
+      "time": "00:03:22.760",
+      "issue": "Purdue model name mistranscribed; intended saved model is gpt-oss:120b."
+    },
+    {
+      "time": "00:04:40.200",
+      "issue": "Caption renders dollar values as 2499 and 2529; check audio for $24.99 and $25.29."
+    },
+    {
+      "time": "00:04:58.560",
+      "issue": "Assistance disclosure mistranscribed as just go to the assistance; check audio."
+    },
+    {
+      "time": "00:05:04.480",
+      "issue": "Reviewer name Mihir mistranscribed as Meteor."
+    },
+    {
+      "time": "00:05:19.200",
+      "issue": "Unconfigured Purdue button wording mistranscribed."
+    },
+    {
+      "time": "00:05:30.080",
+      "issue": "Revise the system mistranscribed as our FISA system."
+    }
+  ],
+  "publication_status": "Prepared locally; not uploaded",
+  "youtube_caption_source": {
+    "source_filename": "captions.vtt",
+    "source_identification": "Sam explicitly identified this as the first video from YouTube",
+    "sha256": "940f17dc3bf010cfbd318d36ed6a38959457a95221985dcb8a6f1b5336a7fbed",
+    "preserved_vtt": "videos/transcripts/video-1-youtube-original.en.vtt",
+    "cue_count": 275,
+    "unique_display_lines": 138,
+    "last_caption_endpoint": "00:05:46.000",
+    "normalization": "Strip WebVTT inline markup; remove adjacent repeated display lines; preserve remaining words and cue start times.",
+    "audio_verified": false,
+    "corrected_on_youtube": false
+  }
+}

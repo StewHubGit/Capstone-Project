@@ -1,0 +1,121 @@
+[
+  {
+    "video": 1,
+    "source": "videos/transcripts/transcript-video-1.txt",
+    "submission_transcript": "docs/transcript-video-1.txt",
+    "lexical_corrections": [
+      {
+        "from": "OpenAI codeex",
+        "to": "OpenAI Codex",
+        "count": 1
+      },
+      {
+        "from": "Purdue Gen AI studio",
+        "to": "Purdue GenAI Studio",
+        "count": 1
+      },
+      {
+        "from": "codeex displayed",
+        "to": "Codex displayed",
+        "count": 1
+      },
+      {
+        "from": "Intel edition",
+        "to": "Intel addition",
+        "count": 1
+      },
+      {
+        "from": "roommate meter",
+        "to": "roommate Mihir",
+        "count": 1
+      },
+      {
+        "from": "unconfigured PD button",
+        "to": "unconfigured Purdue button",
+        "count": 1
+      },
+      {
+        "from": "our FISA system",
+        "to": "revise the system",
+        "count": 1
+      }
+    ],
+    "financial_clarification": "At about 01:58, the automatic caption says 0.454%. The authoritative frozen model ceiling is about 0.54% (0.5422007%). The captioned figure is retained below; this note resolves the financial value without asserting an unverified spoken correction. At about 01:45, the frozen price/base value are $92.03/$24.99; the recognition strings are preserved below."
+  },
+  {
+    "video": 2,
+    "source": "videos/transcripts/transcript-video-2.txt",
+    "submission_transcript": "docs/transcript-video-2.txt",
+    "lexical_corrections": [
+      {
+        "from": "open AI codeex",
+        "to": "OpenAI Codex",
+        "count": 1
+      },
+      {
+        "from": "produc AI studio",
+        "to": "Purdue GenAI Studio",
+        "count": 1
+      },
+      {
+        "from": "codeex did display",
+        "to": "Codex did display",
+        "count": 1
+      },
+      {
+        "from": "zero life capital",
+        "to": "zero live capital",
+        "count": 1
+      },
+      {
+        "from": "coariance",
+        "to": "covariance",
+        "count": 1
+      },
+      {
+        "from": "unreconciled codeex path",
+        "to": "unreconciled capex path",
+        "count": 1
+      },
+      {
+        "from": "run_purdue review",
+        "to": "run_purdue_review",
+        "count": 1
+      },
+      {
+        "from": "perspective diluted",
+        "to": "prospective diluted",
+        "count": 1
+      },
+      {
+        "from": "loadase company",
+        "to": "low-case company",
+        "count": 1
+      }
+    ],
+    "financial_clarification": "The authoritative frozen low/base/high values are $7.16/$24.99/$40.97. Near 02:28 the captions render the low as 717 and do not clearly transcribe every value. Near 07:07 the locked base values are $24.988164 and $25.294534 (rounded $25.295), not the broken recognition string 25.9 295. Near 03:16 the demonstrated capex input should be checked visually as 0.05. These notes supply model facts without inventing speech omitted by recognition."
+  },
+  {
+    "video": 3,
+    "source": "videos/transcripts/transcript-video-3.txt",
+    "submission_transcript": "docs/transcript-video-3.txt",
+    "lexical_corrections": [
+      {
+        "from": "Intel edition",
+        "to": "Intel addition",
+        "count": 1
+      },
+      {
+        "from": "zero life capital",
+        "to": "zero live capital",
+        "count": 1
+      },
+      {
+        "from": "co variance",
+        "to": "covariance",
+        "count": 1
+      }
+    ],
+    "financial_clarification": "Sam confirmed the below-threshold sentence was spoken incorrectly and removed it in the video edit. The replacement caption text omits that sentence. Correct relation: saved $92.03 is ABOVE the $19.99 entry threshold. Caption recognition strings $92.3, $716, 65% ESG and 25 uh29 correspond to the documented values $92.03, $7.16, 65% SGOV and $25.29. The supplied replacement cue endpoint 06:44 exceeds the Studio-displayed video duration 06:38; final caption timing remains qualified. No per-line timestamps are asserted in this plain-text copy."
+  }
+]

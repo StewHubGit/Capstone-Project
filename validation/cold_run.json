@@ -1,7 +1,7 @@
 {
   "actor": "OpenAI Codex automated cold run; human README-only review still pending",
-  "utc": "2026-12-10T04:11:09.246879+00:00",
-  "checkout": "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_d4a8ac4f3e",
+  "utc": "2026-12-10T06:18:46.364273+00:00",
+  "checkout": "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_2713b42f55",
   "host_python": "3.14.7 (main, Sep  1 2026, 14:17:30) [MSC v.1944 64 bit (AMD64)]",
   "commands": [
     {
@@ -10,7 +10,7 @@
         "-m",
         "venv",
         "--without-pip",
-        "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_d4a8ac4f3e\\.venv"
+        "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_2713b42f55\\.venv"
       ],
       "returncode": 0,
       "stdout": "",
@@ -18,31 +18,31 @@
     },
     {
       "command": [
-        "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_d4a8ac4f3e\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_2713b42f55\\.venv\\Scripts\\python.exe",
         "engine.py"
       ],
       "returncode": 0,
-      "stdout": "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_d4a8ac4f3e\\results\\visible_output.json\n",
+      "stdout": "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_2713b42f55\\results\\visible_output.json\n",
       "stderr": ""
     },
     {
       "command": [
-        "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_d4a8ac4f3e\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\samst\\Downloads\\AI Courses\\AIFinance2026\\tmp\\capstone_cold_2713b42f55\\.venv\\Scripts\\python.exe",
         "tools/check_capstone.py"
       ],
       "returncode": 0,
       "stdout": "",
-      "stderr": "test_hallucinated_quote_and_approval_rejected (__main__.AIGuardTests.test_hallucinated_quote_and_approval_rejected) ... ok\ntest_supported_structure (__main__.AIGuardTests.test_supported_structure) ... ok\ntest_dashboard_and_changed_input (__main__.HTTPTests.test_dashboard_and_changed_input) ... 127.0.0.1 - - [09/Dec/2026 23:11:11] \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - - [09/Dec/2026 23:11:11] \"GET /?price=18&shared_input_available=false HTTP/1.1\" 200 -\n127.0.0.1 - - [09/Dec/2026 23:11:11] \"GET /?price=-1 HTTP/1.1\" 400 -\nok\ntest_ai_gate_has_material_decision_effect (__main__.IntegrationTests.test_ai_gate_has_material_decision_effect) ... ok\ntest_finance_to_portfolio_propagation (__main__.IntegrationTests.test_finance_to_portfolio_propagation) ... ok\ntest_invalid_interfaces_rejected (__main__.IntegrationTests.test_invalid_interfaces_rejected) ... ok\ntest_loss_budget_and_cap (__main__.IntegrationTests.test_loss_budget_and_cap) ... ok\ntest_low_price_does_not_override_mandate (__main__.IntegrationTests.test_low_price_does_not_override_mandate) ... ok\ntest_original_results_reproduced (__main__.IntegrationTests.test_original_results_reproduced) ... ok\ntest_reserve_failure_is_a_gate (__main__.IntegrationTests.test_reserve_failure_is_a_gate) ... ok\ntest_reused_inputs_unchanged (__main__.IntegrationTests.test_reused_inputs_unchanged) ... ok\ntest_reverse_and_financing_diagnostics (__main__.IntegrationTests.test_reverse_and_financing_diagnostics) ... ok\ntest_shared_failure_stops_admission (__main__.IntegrationTests.test_shared_failure_stops_admission) ... ok\ntest_stale_and_future_price_withhold (__main__.IntegrationTests.test_stale_and_future_price_withhold) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.945s\n\nOK\n"
+      "stderr": "test_actual_purdue_first_response_remains_rejected (__main__.AIGuardTests.test_actual_purdue_first_response_remains_rejected) ... ok\ntest_actual_purdue_second_response_remains_rejected (__main__.AIGuardTests.test_actual_purdue_second_response_remains_rejected) ... ok\ntest_hallucinated_quote_and_approval_rejected (__main__.AIGuardTests.test_hallucinated_quote_and_approval_rejected) ... ok\ntest_quote_ids_resolve_to_exact_source_and_reject_mismatch (__main__.AIGuardTests.test_quote_ids_resolve_to_exact_source_and_reject_mismatch) ... ok\ntest_supported_structure (__main__.AIGuardTests.test_supported_structure) ... ok\ntest_dashboard_and_changed_input (__main__.HTTPTests.test_dashboard_and_changed_input) ... 127.0.0.1 - - [10/Dec/2026 01:18:47] \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - - [10/Dec/2026 01:18:47] \"GET /?price=18&shared_input_available=false HTTP/1.1\" 200 -\n127.0.0.1 - - [10/Dec/2026 01:18:47] \"GET /?price=-1 HTTP/1.1\" 400 -\nok\ntest_ai_gate_has_material_decision_effect (__main__.IntegrationTests.test_ai_gate_has_material_decision_effect) ... ok\ntest_finance_to_portfolio_propagation (__main__.IntegrationTests.test_finance_to_portfolio_propagation) ... ok\ntest_invalid_interfaces_rejected (__main__.IntegrationTests.test_invalid_interfaces_rejected) ... ok\ntest_loss_budget_and_cap (__main__.IntegrationTests.test_loss_budget_and_cap) ... ok\ntest_low_price_does_not_override_mandate (__main__.IntegrationTests.test_low_price_does_not_override_mandate) ... ok\ntest_original_results_reproduced (__main__.IntegrationTests.test_original_results_reproduced) ... ok\ntest_reserve_failure_is_a_gate (__main__.IntegrationTests.test_reserve_failure_is_a_gate) ... ok\ntest_reused_inputs_unchanged (__main__.IntegrationTests.test_reused_inputs_unchanged) ... ok\ntest_reverse_and_financing_diagnostics (__main__.IntegrationTests.test_reverse_and_financing_diagnostics) ... ok\ntest_shared_failure_stops_admission (__main__.IntegrationTests.test_shared_failure_stops_admission) ... ok\ntest_stale_and_future_price_withhold (__main__.IntegrationTests.test_stale_and_future_price_withhold) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 0.837s\n\nOK\n"
     }
   ],
   "first_failure": null,
   "response": null,
   "http": {
-    "url": "http://127.0.0.1:61344",
+    "url": "http://127.0.0.1:62064",
     "status": 200,
     "action": "DEFER INTEL ADDITION; $0 LIVE",
     "base_value": 24.98816407006398
   },
   "success": true,
-  "elapsed_seconds": 3.64
+  "elapsed_seconds": 2.61
 }

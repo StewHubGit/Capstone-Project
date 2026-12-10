@@ -13,6 +13,7 @@ from app import STYLE
 
 def main():
     r=evaluate()
+    delivery=json.loads((ROOT/'delivery.json').read_text(encoding='utf-8'))
     rows={
         'Historical review date':r['review_date'], 'Preparation date':r['prepared_date'],
         'Price / valuation date':r['price_date'], 'ETF endpoint':r['etf_period_end'],
@@ -36,6 +37,10 @@ def main():
     if (ROOT/'ai/human_review.json').exists():
         page=page.replace('Actual AI inference/disposition, fresh human pre-run GitHub validation, independent cold review, videos/publication and submission receipt remain pending.',
                           'Actual Purdue review and Sam’s qualified disposition are completed; BLOCK is retained. Fresh human pre-run GitHub validation, independent cold review, videos/publication and submission receipt remain pending.')
+    verification_path=ROOT/'validation/github_validation_verification.json'
+    if verification_path.exists():
+        page=page.replace('Fresh human pre-run GitHub validation, independent cold review, videos/publication and submission receipt remain pending.',
+                          'Prediction-before-run chronology and published result/reconciliation are verified. AI displayed the results before Sam wrote his reconciliation; a wholly AI-off reconciliation is not established. Independent human cold review, videos, final publication/access checks and submission receipt remain pending.')
     (ROOT/'results/RESULTS.html').write_text(page,encoding='utf-8')
     # Check authored capstone links; preserved component records keep their historical context.
     gaps=[]
@@ -52,6 +57,21 @@ def main():
     if (ROOT/'ai/human_review.json').exists():
         status['remaining'].remove('actual Purdue inference and substantive independent disposition')
         status['ai_review_status']='COMPLETED WITH QUALIFICATIONS; BLOCK RETAINED'
+    if verification_path.exists():
+        status['remaining'].remove('genuine fresh human AI-off prediction published before run')
+        status['remaining'].append('strict AI-off reconciliation not established; assistance disclosed for human review')
+        status['locked_validation_status']='Precommit/first-run chronology verified; reconciliation has disclosed AI presentation assistance'
+    if delivery.get('human_review_recorded'):
+        status['remaining'].remove('independent cold run')
+        status['human_review_status']=delivery['human_review_status']
+        status['human_review_record']=delivery['human_review_record']
+    if all(v.get('recording_reported_by_user') and v.get('youtube_url') for v in delivery['videos']):
+        status['remaining'].remove('three capstone videos and actual transcripts')
+        status['remaining'].append('final caption corrections/alignment, timestamp indices, face/playback/access checks')
+        status['three_video_links_recorded']=True
+        page=page.replace('Independent human cold review, videos, final publication/access checks and submission receipt remain pending.',
+                          'Mihir’s human review is recorded with qualifications. All three recordings and YouTube links are received. Final caption alignment/corrections, playback/access checks, repository publication and submission receipt remain open.')
+        (ROOT/'results/RESULTS.html').write_text(page,encoding='utf-8')
     (ROOT/'validation/package_checks.json').write_text(json.dumps(status,indent=2)+'\n')
     files=[p for p in ROOT.rglob('*') if p.is_file() and '__pycache__' not in p.parts and '.git' not in p.parts and '.venv' not in p.parts and p.name not in ['SHA256SUMS.txt','.env'] and not (p.name.startswith('.env.') and p.name!='.env.example')]
     hashes=[]

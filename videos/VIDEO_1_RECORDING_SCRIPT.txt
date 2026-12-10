@@ -1,0 +1,44 @@
+VIDEO 1 — HOW THE SYSTEM DEVELOPED WITH AI
+Recording script, not an actual transcript. Maximum 6:00.
+Target about 5 minutes including screen changes and your short personal reflection.
+Keep your face visible. Bracketed instructions are screen cues; do not read them.
+
+[OPEN: live app at http://127.0.0.1:8520, frozen case.]
+
+I used OpenAI Codex for implementation, calculation checks, evidence organization and drafting. Purdue GenAI Studio performed an in-system qualitative review. Two responses were rejected; a third passed citation and schema checks. I reviewed its findings, rejected or qualified unsupported claims, and retained BLOCK.
+
+The analysis and the decision are mine; education, not investment advice.
+
+This project connects my Intel corporate-finance analysis with my Meridian portfolio work. My recommendation is to defer the Intel addition, commit zero live capital, and revise the system before using it for decisions.
+
+[SHOW: docs/development-checkpoints.md.]
+
+There are two development checkpoints. First, I had two separate systems. The Intel model estimated operating cash flow and equity value. The Meridian system estimated ETF returns and applied portfolio constraints. Each could produce numbers, but neither alone answered whether Intel should enter this portfolio.
+
+Second, the capstone connected them. The company model supplies a low-case value. The investment component compares that value with a shared price, calculates endpoint downside, and applies a proposed portfolio loss budget to determine a conditional position ceiling.
+
+[SHOW: live app, One connected decision diagram and three headline cards.]
+
+At the frozen October price of ninety-two dollars and three cents, base value is about twenty-four dollars and ninety-nine cents. Even the high case is below the saved price. The conditional ceiling is about zero point five-four percent, but actual admitted Intel capital is zero. A sizing calculation does not establish permission to invest.
+
+Codex helped implement that connection, check calculations, organize evidence and draft documents. The AI inside the application has a different job: interpreting contradictions among the valuation narrative, original mandate and proposed policy. It cannot change the numerical model or approve capital.
+
+[SHOW: validation/AI_CHALLENGE.md and evidence/original_meridian_mandate.md.]
+
+One material correction concerned the mandate. Earlier AI-assisted wording suggested Meridian banned stocks. The original mandate includes corporate securities. The four-ETF universe belonged to the later implementation. The actual issue is approval of an expansion beyond that implementation and its new risk policy.
+
+[SHOW: ai/SAM_FINAL_DISPOSITION.md.]
+
+The actual Purdue model was gpt-oss:120b, used December ninth. Its serving build was not exposed. The first two responses failed exact quotation checks. A third passed the citation and response-format checks, but that did not make its reasoning correct.
+
+I rejected its invented requirement for a formal INITIATE letter. I also rejected treating a proposed two-percent ceiling as an actual position. I qualified the capex finding: the calculations reproduce, but the forecast still needs reconciliation with Intel's guidance. I retained BLOCK because the valuation and unresolved evidence supported it, rather than accepting every reason the AI offered.
+
+I used to just trust the output, now I understand how much you have to check and rerun analysis to get to a confident and strong answer.
+
+[SHOW: validation/LOCKED_CHANGED_INPUT_RECORD.md.]
+
+I also published a prediction before changing working capital from twelve to ten percent of revenue. Base value rose from about twenty-four ninety-nine to twenty-five twenty-nine, while admitted capital stayed zero. The chronology is verified. After the run, Codex displayed saved results before I wrote the reconciliation, so I disclose that assistance rather than calling the entire exercise AI-off.
+
+Mihir separately reported testing on Windows and traced the offering figures to source material. His first confusion was the JSON page. He also encountered the unconfigured Purdue button. His feedback is preserved with the limits of his reported startup details.
+
+The decision remains defer Intel and revise the system. Reproducible calculations, source-supported interpretations and permission to act are separate things I have to evaluate.

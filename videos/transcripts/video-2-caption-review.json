@@ -1,0 +1,28 @@
+{
+  "video": 2,
+  "youtube_url": "https://youtu.be/G5j1_4Dlwow",
+  "source_filename": "captions (1).vtt",
+  "source_sha256": "40f962fcc7eb5174220957093ec9acdc86bde865dbeeaf04545e13103d781d64",
+  "preserved_vtt": "videos/transcripts/video-2-youtube-original.en.vtt",
+  "extracted_transcript": "videos/transcripts/transcript-video-2.txt",
+  "cue_count": 369,
+  "unique_display_lines": 185,
+  "last_caption_endpoint": "00:08:07.039",
+  "normalization": "WebVTT markup and adjacent repeated rolling display lines removed; remaining words retained.",
+  "audio_or_video_file_inspected": false,
+  "actual_duration_verified": false,
+  "corrected_and_enabled_on_youtube": false,
+  "publication_status": "Transcript prepared locally; YouTube URL supplied by Sam, not independently verified",
+  "review_required": [
+    {"time": "00:00:02.560", "issue": "Names OpenAI Codex and Purdue GenAI Studio need audio-checked spelling corrections."},
+    {"time": "00:01:06.640", "issue": "Retain the speaker's correction from September 13 to September 30; verify audio before editing."},
+    {"time": "00:02:28.400", "issue": "Caption says low value 717 and omits a clear high value. Compare with audio and screen; frozen values are $7.16 / $24.99 / $40.97. Do not insert a number that was not spoken."},
+    {"time": "00:03:16.159", "issue": "Speech/caption includes 0.5 then 05 while entering capex. Confirm demonstrated input is 0.05; do not infer a successful demonstration solely from captions."},
+    {"time": "00:05:05.040", "issue": "Named function should be run_purdue_review; check against audio."},
+    {"time": "00:05:19.440", "issue": "Guard rejects an APPROVE verdict; caption says approved verdict."},
+    {"time": "00:06:38.800", "issue": "Startup details disclosed appears as details is closed; check audio."},
+    {"time": "00:07:07.599", "issue": "Changed base value is $25.294534, rounded $25.295; auto-caption splits it as 25.9 then 295. Verify spoken number before correction."},
+    {"time": "00:07:41.039", "issue": "Capex path appears as codeex path; verify audio."},
+    {"time": "00:08:02.319", "issue": "Zero live capital appears as zero life capital; verify audio."}
+  ]
+}

@@ -1,0 +1,192 @@
+VIDEO 2 — ACTUAL YOUTUBE AUTO-CAPTION EXTRACTION
+Video identified by Sam: https://youtu.be/G5j1_4Dlwow
+Original source: video-2-youtube-original.en.vtt
+Only WebVTT markup and repeated rolling display lines removed.
+No recording-script words substituted. NOT AUDIO-VERIFIED OR CORRECTED.
+Caption endpoint is not independently verified video duration.
+
+[00:00:00.560] All right. So once again I used open AI
+[00:00:02.560] codeex for implementation calculation
+[00:00:04.240] checks um evidence organization and
+[00:00:06.640] drafting produc AI studio performance uh
+[00:00:10.480] and then system qualitative review. Two
+[00:00:12.559] responses rejected the third one pass
+[00:00:14.400] citation and schema checks. I reviewed
+[00:00:16.720] its findings rejected or qualified on
+[00:00:18.560] support claims and retained block. Um
+[00:00:20.880] obviously this analysis is my decision
+[00:00:24.080] and educational purposes not investment
+[00:00:26.080] advice. The walk through will show how
+[00:00:28.560] Intel valuation connects to Meridian's
+[00:00:30.720] portfolio admission controls, how to
+[00:00:32.960] reduce the calculations and where the
+[00:00:34.880] system stops short of investment
+[00:00:36.160] decision. Um the root readme starts the
+[00:00:38.960] app with Python app. py um the miracle
+[00:00:42.640] dashboard uses Python standard library
+[00:00:44.480] and needs no package installation API
+[00:00:46.960] key or network. And then the optional
+[00:00:48.960] Purdue um inference needs credentials
+[00:00:51.840] configured on the server. So here is my
+[00:00:54.719] live app that we've seen before. Um the
+[00:00:58.079] case is historical. Review date is
+[00:01:00.559] October 22nd. Price and valuation date
+[00:01:03.120] October 19th and the ETF sample ends
+[00:01:06.640] September 13 30th sorry. Um December is
+[00:01:10.320] the assembly date um non-market data
+[00:01:13.520] update. So um jump over this real quick.
+[00:01:17.439] Show the engine. Um
+[00:01:21.520] a lot going on here with the model and
+[00:01:23.840] everything.
+[00:01:26.799] portfolio, all that good stuff. Um, the
+[00:01:30.000] corporate component forecasts free cash
+[00:01:31.600] flow to the firm, um, discounts it,
+[00:01:34.799] brings enterprise value to equity value,
+[00:01:37.040] and divides by perspective diluted
+[00:01:39.040] claims. So, corporate amounts and shares
+[00:01:41.439] are both in billions producing dollars
+[00:01:43.600] per share. Um, the portfolio component,
+[00:01:48.159] um,
+[00:01:50.079] the portfolio component, uh, reuses the
+[00:01:52.479] ETF history and estimates. So the
+[00:01:54.240] capstone shared interface takes the
+[00:01:56.960] loadase company value and comparison
+[00:01:59.119] price um it computes a non- negative uh
+[00:02:03.600] endpoint loss fraction um and then
+[00:02:06.159] divides the proposed portfolio loss
+[00:02:07.840] budget by that fraction um and then
+[00:02:10.000] applies the concentration cap. So,
+[00:02:13.680] um, go back to this if it works. Please
+[00:02:17.040] work.
+[00:02:21.920] Um, I think this is going to Oh, no.
+[00:02:24.560] Maybe. Okay, I'm not going to move
+[00:02:26.000] around too much because it kind of
+[00:02:26.800] breaks my computer. Okay, so the frozen
+[00:02:28.400] low base and high values are about 717
+[00:02:31.599] um
+[00:02:33.599] 24.99
+[00:02:35.680] um per share at 92 and 3 cents. Um the
+[00:02:40.160] proposed half percent endpoint loss
+[00:02:41.599] budget gives a conditional stock ceiling
+[00:02:44.000] of about 0.54%.
+[00:02:47.120] And then the admitted weight is a
+[00:02:48.640] separate result still remain zero um
+[00:02:50.800] because valuation and evidence gates
+[00:02:52.560] don't pass. So a conditional um ceiling
+[00:02:57.040] is not trade uh instruction uh as of
+[00:03:00.560] remains 65% hope I can scroll down
+[00:03:03.120] without crashing my computer. 65%.
+[00:03:05.920] Um, and this research baseline. Um,
+[00:03:09.440] maybe I can set this without crashing my
+[00:03:12.000] computer too. Um,
+[00:03:16.159] set this to 0.5. Maybe
+[00:03:19.040] 05.
+[00:03:21.440] Yes.
+[00:03:26.959] Maybe maybe if it works.
+[00:03:29.920] Okay. All right.
+[00:03:31.920] Um,
+[00:03:35.040] okay. Did that work? Yeah. Okay. Um, it
+[00:03:38.239] sends 5% points, five percentage points
+[00:03:40.480] of revenue to capex in each forecast
+[00:03:42.400] year. Um, cash flow and valuation fail
+[00:03:46.480] or sorry, fall. Endpoint downsides rise.
+[00:03:48.959] So, the conditional ceiling tightens.
+[00:03:50.720] Um, admitted capital still stays um at
+[00:03:53.680] zero. And then this is an AI assisted um
+[00:03:57.840] propagation demonstration separate from
+[00:03:59.920] the actual locked human prediction. Um
+[00:04:03.280] so the price to 18
+[00:04:14.239] calculate see this.
+[00:04:20.880] Okay.
+[00:04:29.199] Okay. All right.
+[00:04:31.840] Okay. So, a hypothe hypothetical $18 um
+[00:04:34.720] price can pass the valuation threshold
+[00:04:36.320] without satisfying the other admission
+[00:04:38.080] conditions. Marking the shared input
+[00:04:39.919] missing closes um the shared data gate.
+[00:04:43.199] the diagnostic numbers remain visible,
+[00:04:44.960] but missing data missing data does not
+[00:04:47.600] become valid evidence because a
+[00:04:49.280] calculation can still be displayed. So,
+[00:04:51.759] um, go back to this real quick.
+[00:04:53.600] Hopefully, this works. So, here's my AI
+[00:04:55.199] review.
+[00:04:56.720] Um, and then I can go to this because I
+[00:04:59.040] already was kind of showing this real
+[00:05:00.240] quick, but obviously a lot of this going
+[00:05:02.080] on here. Um, so here's this. So, the
+[00:05:05.040] name generation function is run_purdue
+[00:05:08.160] review. It interprets qualitative
+[00:05:10.000] evidence and then the prompt supply
+[00:05:11.520] sources and deterministic quote catalog
+[00:05:15.280] code rejects invented source ids,
+[00:05:17.360] mismatched quote ids, unsupported
+[00:05:19.440] quotations and the approved verdict. Um
+[00:05:22.400] so the exact quotations do not prove um
+[00:05:25.120] a sound interpretation. The human review
+[00:05:27.199] is linked uh to the saved prompt uh and
+[00:05:30.000] run hashes. So my qualified block
+[00:05:32.400] disposition remains operative. Um and
+[00:05:34.960] then a new model response cannot
+[00:05:37.680] authorize capital or silent or replace
+[00:05:40.000] that review. So um without credentials,
+[00:05:43.199] the button records not attempted and
+[00:05:45.120] then sends no request. So that's
+[00:05:46.880] different from the IP APY API um failure
+[00:05:51.440] from a completed inference. Um, I used
+[00:05:53.840] to save the actual PR responses for the
+[00:05:55.680] evidence rather than rerunning an
+[00:05:57.199] optional call um during the de
+[00:05:59.840] demonstration.
+[00:06:02.080] Um,
+[00:06:03.840] we can go over to this real quick.
+[00:06:06.800] Pull this up.
+[00:06:08.960] Who pull this up
+[00:06:12.880] so it shows that all these pass.
+[00:06:16.880] Um I ran this um
+[00:06:21.280] but so the automated cold run script
+[00:06:23.840] makes a fresh copy creates an empty
+[00:06:25.280] environment and starts a temporary HTTP
+[00:06:27.039] app. Um this is automated evidence and
+[00:06:29.680] then my roommates separately reported
+[00:06:31.440] Windows commands first use confusion
+[00:06:33.919] offering source. Um trace are preserved
+[00:06:37.039] as human feedback with missing
+[00:06:38.800] environment and interactive startup
+[00:06:40.240] details is closed. Um,
+[00:06:43.520] you can I mean I can show you all this,
+[00:06:44.960] but like I don't really know what you're
+[00:06:46.560] gonna get out of it.
+[00:06:48.960] Yeah. So, here's all his stuff. Reviewer
+[00:06:51.039] reviewer. He did it on his computer. Um,
+[00:06:54.880] this over.
+[00:06:56.720] So, here's actual locked input right
+[00:06:58.639] here. So, the human prediction changed
+[00:07:00.160] working capital up from 12 to 10%. That
+[00:07:02.080] was my decision obviously um of revenue.
+[00:07:04.400] Sorry. The prediction was committed
+[00:07:06.000] before the first run. So base value
+[00:07:07.599] increased 24.988
+[00:07:10.720] um to 25.9
+[00:07:13.199] 295 the conditional ceiling rose from
+[00:07:15.840] 0.5422%
+[00:07:18.880] to uh 0.5438%
+[00:07:21.759] and then Intel Capital stayed zero um
+[00:07:24.560] codeex did display same results before I
+[00:07:26.960] wrote my reconciliation so that that
+[00:07:28.800] assistance is disclosed um I did not
+[00:07:31.599] present the full recon reconciliation as
+[00:07:33.840] AI offer substitute the capex
+[00:07:35.759] demonstration fist lock record. So it
+[00:07:37.759] was my decision obviously at the end of
+[00:07:39.039] the day. The largest remaining financial
+[00:07:41.039] uh limitation is the unreconciled codeex
+[00:07:43.360] path. The October model must be rebuilt
+[00:07:45.759] for current use. Um I also withhold a
+[00:07:48.479] combined Intel and ETF in a return um or
+[00:07:51.840] volatility estimate because the
+[00:07:53.280] necessary stock return and coariance
+[00:07:55.280] evidence is absent. Um so the result is
+[00:07:58.560] an inspectable condition um conditional
+[00:08:02.319] decision process with zero life capital
+[00:08:04.479] authorized.

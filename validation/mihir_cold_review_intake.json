@@ -1,0 +1,56 @@
+{
+  "record_date": "2026-12-10",
+  "reviewer_name_as_supplied": "Mihir",
+  "reported_by": "Sam, relaying his roommate's feedback in chat",
+  "verbatim_feedback_file": "validation/MIHIR_COLD_REVIEW_FEEDBACK_20261210.txt",
+  "followup_feedback_file": "validation/MIHIR_COLD_REVIEW_FOLLOWUP_20261210.txt",
+  "commands_feedback_file": "validation/MIHIR_COLD_REVIEW_COMMANDS_20261210.txt",
+  "status": "HUMAN REVIEW RECEIVED WITH QUALIFICATIONS: first-use observations, Windows command execution and substantive source tracing reported",
+  "review_recorded": true,
+  "further_reviewer_followup_requested": false,
+  "reported_environment": {
+    "operating_system": "Windows",
+    "commands": ["python engine.py", "python tools/check_capstone.py", "python tools/cold_run.py"],
+    "basis": "Mihir's affirmative reply relayed by Sam after the own-computer/fresh-copy question; exact download path, Python version and commit were not supplied.",
+    "interactive_startup_boundary": "The supplied commands do not include python app.py. cold_run.py internally starts and stops an HTTP app as an automated check. Earlier interactive use is reported by Mihir, but its launch command is not documented."
+  },
+  "reported_observations": [
+    "GitHub link opened and the repository was easy to read.",
+    "Reviewer accessed an app and found it easy to use.",
+    "First reported ambiguity: Current JSON baseline opened a page the reviewer described as code.",
+    "Purdue button returned NOT ATTEMPTED with the saved attempt filename.",
+    "Reviewer reports using an incognito tab, opening pages within seconds, and copying Python commands from GitHub. Exact command and fresh download were not specified.",
+    "Reviewer traced the memo's offering shares and net proceeds to the prospectus and raised the distinction between an option grant and actual exercise.",
+    "Reviewer confirmed JSON was the first confusing point and reported trying input challenges afterward; no specific changed input or result was supplied.",
+    "Reviewer subsequently confirmed a Windows computer and supplied the engine.py, check_capstone.py and cold_run.py commands."
+  ],
+  "diagnostic_by": "OpenAI Codex after receipt of feedback; not Mihir's independent source trace",
+  "diagnostic": {
+    "json_link": "The /api/result route intentionally returns structured numerical data as application/json. It does not execute code or open a second dashboard.",
+    "purdue_attempt_file": "ai/runs/20261210T160700187181Z.json",
+    "purdue_attempt_status": "NOT ATTEMPTED",
+    "purdue_attempt_error": "GENAI_API_KEY is not configured; no request sent.",
+    "provenance_boundary": "The referenced attempt file exists in this workspace. This does not establish which computer/browser Mihir used or whether he downloaded a fresh copy.",
+    "offering_followup_by_codex": {
+      "checked_date": "2026-12-10",
+      "primary_source_url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm",
+      "locator": "Item 8.01, paragraph immediately following the 210,526,315-share underwriting agreement description",
+      "result": "The 8-K explicitly reports full option exercise on August 11, 2026. Its signature date is August 12; the pricing press release in Exhibit 99.2 is dated August 10. Preserve Mihir's original date description as received rather than silently correcting his words.",
+      "source_register": "components/intel/SOURCES.md, OPTION row already points to this 8-K",
+      "share_arithmetic": "210,526,315 + 31,578,947 = 242,105,262 shares, or 0.242105262bn",
+      "net_proceeds_boundary": "$22.62bn remains the prospectus full-option estimated net proceeds, not independently verified final settled cash.",
+      "double_count_boundary": "inputs.json uses a June 2026 5.043bn base share count before the August offering. Replacing that base with a later share count requires a reconciliation rather than another automatic addition.",
+      "attribution": "This follow-up verification is Codex's response to Mihir's question, not a claim that Mihir independently located the exercise paragraph."
+    }
+  },
+  "disclosed_record_limits": [
+    "Exact review time/timezone, Python version, download path and immutable commit were not supplied.",
+    "Interactive dashboard access and input challenges are self-reported; an app.py startup command was not supplied.",
+    "Within seconds is a qualitative estimate rather than a measured duration.",
+    "Sam relayed Mihir's words; Codex organized the record and separately diagnosed the two UI messages and option exercise evidence.",
+    "No complete assistance declaration, reviewer terminal output or test log was supplied."
+  ],
+  "unqualified_cold_start_pass_claimed": false,
+  "original_locked_experiment_modified": false,
+  "publication_status": "Prepared locally; not uploaded by this intake step"
+}

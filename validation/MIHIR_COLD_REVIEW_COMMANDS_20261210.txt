@@ -1,0 +1,3 @@
+"Yes, I have a windows computer python engine.py
+python tools/check_capstone.py
+python tools/cold_run.py"

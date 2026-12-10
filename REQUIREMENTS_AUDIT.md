@@ -1,23 +1,21 @@
-# Capstone-specific requirements audit
+# Capstone-specific requirements audit — December 10
 
-**December 10 update:** actual Purdue inference, two rejected outputs, a challenged third structural pass and Sam’s qualified human disposition are now complete. [Final disposition](ai/SAM_FINAL_DISPOSITION.md). Earlier pending descriptions of that AI workflow below are superseded by this update; fresh AI-off GitHub chronology, human cold review, video/publication/access and Brightspace receipt remain pending.
-
-This audit follows the capstone assignment and Week 16 text supplied by Sam. It does not add older PDF/Edition A/B submission requirements. Deadline supplied by Sam: December 10, 2026, 11:59 p.m. Eastern.
+Based on the capstone/Week 16 text supplied by Sam. Deadline: December 10, 2026, 11:59 p.m. Eastern. No older Edition A/B or PDF requirement is added.
 
 | Requirement | Evidence | Status |
 | --- | --- | --- |
-| Python web app a stranger starts and operates | Root README; app.py; fresh empty-environment HTTP cold run | Implemented and automated run passed; human cold review pending |
-| Corporate + investment components materially connected; reuse disclosed | Preserved Intel FCFF and Meridian estimator; engine.py; provenance hashes | Executed: capex changes valuation, downside and position ceiling |
-| Load-bearing generative AI, guard, documented challenge/correction | ai_review.py; exact prompt; guard tests; protocol | Implementation complete; actual Purdue inference and independent substantive disposition PENDING. Real Codex mandate correction documented separately |
-| Human AI-off prediction committed to GitHub before changed run | Blank worksheet; remote-byte-verifying first-run tool | PENDING; no prediction fabricated or result retrofitted |
-| Cross-component contradiction/shared-input failure | validation/cross_component_results.json | Executed; hypothetical cheap price still blocked; missing shared input stops admission |
-| Action and approve/revise/defer/reject system recommendation; limits/reversal | Memo; dashboard; visible output | Draft: defer stock/$0 live; revise system/defer decision use; Sam adopted decision December 9 |
-| Required opening disclosures | README, memo, launch draft, all three script drafts | Draft openings present; ownership adopted; actual spoken videos pending |
-| GitHub repo and named AI file/function | Provisional manifest; ai_review.py::run_purdue_review | Local files ready; publication/access pending |
-| Required Markdown memo and validation record | docs/; matching attachments | Drafts prepared; genuine pending evidence must be completed |
-| Three YouTube videos, face/corrected transcripts/access/durations | videos/ guides; delivery.json | Actual capstone recordings, URLs and matched transcripts PENDING |
-| Launch draft approximately 800 words | docs/launch-post.md | Approximately 800 words including opening disclosures; revised after owner review; review pending; public posting optional |
-| Fourteen manifest rows resolve; GitHub links except videos | SUBMISSION_MANIFEST.md | Provisional fourteen rows; actual URLs pending; unseen official row template not claimed |
-| Brightspace matching files and saved receipt | Matching attachment folder; manifest checklist | Not submitted; receipt pending |
+| Python web app, README startup | README.md; app.py; validation/cold_run.json; validation/mihir_cold_review_intake.json | Automated checks pass; Mihir's reported Windows commands and source trace recorded with startup-documentation qualifications |
+| Material corporate/investment connection; reuse | engine.py; preserved components; evidence/reuse_provenance.json | Executed; corporate value changes the conditional portfolio ceiling |
+| Actual generative AI, guard, challenge and disposition | ai_review.py; ai/runs/; ai/SAM_FINAL_DISPOSITION.md | Completed with qualifications; BLOCK retained |
+| Human prediction committed before first changed run | validation/LOCKED_CHANGED_INPUT_RECORD.md; verification JSON | Chronology/bytes verified. Prediction self-attests AI-off. Reconciliation has disclosed AI presentation assistance; strict wholly AI-off completion is not established |
+| Contradiction/shared-input failure | validation/cross_component_results.json | Executed and labeled AI-assisted |
+| Financial action and system recommendation | docs/decision-memo.md; results/ | Sam adopted defer/$0/revise; frozen historical boundary remains |
+| Required opening disclosures | README, memo, launch draft, video guides | Written openings present; actual spoken-video verification pending |
+| Published GitHub repo and named AI function | SUBMISSION_MANIFEST.md; ai_review.py::run_purdue_review | Public files readable; final updated documentation and named team access still need verification |
+| Markdown memo and validation | docs/ and matching Brightspace attachments | Updated locally; final review/upload remains |
+| Three videos, face, corrected transcripts, access, caps | videos/; delivery.json | All three recordings/links and auto-caption downloads received. Video 3 duration 6:38 and Unlisted visibility observed in Studio. Corrected/synchronized captions and final playback/face/access checks remain open |
+| Approximately 800-word launch draft | docs/launch-post.md | Draft; posting optional; Sam's review pending |
+| Fourteen resolving manifest rows | SUBMISSION_MANIFEST.md | Shared-architecture mapping checked against the official student checklist and capstone brief: separate video/transcript rows, non-required research-evolution item, optional deployment and two capstone extensions. All video URLs recorded; final publication/access and caption checks remain open |
+| Matching Brightspace files and receipt | Capstone_Brightspace_Attachments; delivery.json | Not submitted; receipt pending |
 
-Formative supporting evidence: evidence graph, interface audit, disclosed expected/actual test, exactly three failure-budget slots, automated cold run and development checkpoints. The separate instructor-supplied AI-closed fresh-case return probe is not performed or predicted here.
+The separate instructor-supplied AI-closed fresh-case return probe is not performed or predicted here. Automated cold runs are not independent human reviews. No current valuation, capital approval, video completion or submission is implied by a software pass.

@@ -59,3 +59,7 @@ Or use the app's **Run Purdue evidence review** button after setting those varia
 Historical review date October 22, 2026: INTC price and valuation October 19; ETF sample endpoint September 30, acquired October 22. Forecasts are 2027–2031 plus the 2026 stub. The capstone assembled December 9. The dated case does not claim current price freshness or an out-of-sample strategy.
 
 Reversal requires a rebuilt dated valuation/price packet, price at or below the revised review threshold (currently $19.99), independently substantiated execution evidence, committee-approved universe/policy, reviewed AI dossier and resolved portfolio implementation rules. Missing inputs, unsupported source claims or interface errors stop admission. No current full portfolio return estimate is available.
+
+## December 10 delivery update
+
+The prediction-before-run chronology and published result/reconciliation are verified. [Locked record and assistance disclosure](validation/LOCKED_CHANGED_INPUT_RECORD.md). The reconciliation followed AI display of saved results; do not call the whole exercise AI-off. Public repository files were readable anonymously; named instructional-team access is a separate check. For the remaining human steps, read [START_HERE.md](START_HERE.md) and `MORNING_HANDOFF.txt`.

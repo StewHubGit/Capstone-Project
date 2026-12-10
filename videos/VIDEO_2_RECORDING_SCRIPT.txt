@@ -1,0 +1,64 @@
+VIDEO 2 — TECHNICAL WALKTHROUGH
+Recording script, not an actual transcript. Maximum 10:00.
+Target 7–9 minutes including live demonstrations. Keep your face visible.
+Bracketed instructions are screen cues; do not read them.
+Prepare a terminal in Projects/Capstone using the workspace Python environment.
+Preserve the locked experiment files; do not run the locked experiment again.
+
+[OPEN: root README.md and a terminal in Projects/Capstone.]
+
+I used OpenAI Codex for implementation, calculation checks, evidence organization and drafting. Purdue GenAI Studio performed an in-system qualitative review. Two responses were rejected; a third passed citation and schema checks. I reviewed its findings, rejected or qualified unsupported claims, and retained BLOCK.
+
+The analysis and the decision are mine; education, not investment advice.
+
+This walkthrough shows how the Intel valuation connects to Meridian's portfolio admission controls, how to reproduce the calculations, and where the system stops short of an investment decision.
+
+The root README starts the app with python app.py. The numerical dashboard uses the Python standard library. It needs no package installation, API key or network. Optional Purdue inference needs credentials configured on the server.
+
+[SHOW: already-running app at http://127.0.0.1:8520. If demonstrating a second startup while 8520 is busy, run python app.py --port 8521 and open that address.]
+
+The case is historical. Review date is October twenty-second, price and valuation date October nineteenth, and the ETF sample ends September thirtieth. December is the assembly date, not a market-data update.
+
+[SHOW: engine.py, evaluate; components/intel/model.py; components/portfolio.py.]
+
+The corporate component forecasts free cash flow to the firm, discounts it, bridges enterprise value to equity value and divides by prospective diluted claims. Corporate amounts and shares are both in billions, producing dollars per share.
+
+The portfolio component reuses the ETF history and estimates. The capstone's shared interface takes the low-case company value and comparison price. It computes a nonnegative endpoint loss fraction, divides the proposed portfolio loss budget by that fraction, and applies the concentration caps.
+
+[SHOW: app diagram, headline cards and admission gate table.]
+
+The frozen low, base and high values are about seven sixteen, twenty-four ninety-nine and forty ninety-seven per share. At ninety-two oh-three, the proposed half-percent endpoint-loss budget gives a conditional stock ceiling of about zero point five-four percent.
+
+The admitted weight is a separate result. It remains zero because valuation and evidence gates do not pass. A conditional ceiling is not a trade instruction. SGOV remains sixty-five percent and VT thirty-five percent in this research baseline.
+
+[DEMO: set Additional annual capex / revenue to 0.05, recalculate; show lower values and tighter ceiling. Reset frozen case.]
+
+This adds five percentage points of revenue to capex in each forecast year. Cash flow and valuation fall. Endpoint downside rises, so the conditional ceiling tightens. Admitted capital stays zero. This is an AI-assisted propagation demonstration, separate from the locked human prediction.
+
+[DEMO: set price to 18, recalculate; show price gate and remaining WITHHOLD gates. Then set Shared price input to Missing, recalculate. Reset.]
+
+A hypothetical eighteen-dollar price can pass the valuation threshold without satisfying the other admission conditions. Marking the shared input missing closes the shared-data gate. The diagnostic numbers remain visible, but missing data does not become valid evidence because a calculation can still be displayed.
+
+[SHOW: ai_review.py, build_review_prompt, validate_review and reviewed_status; then ai/SAM_FINAL_DISPOSITION.md.]
+
+The named generative function is run_purdue_review. It interprets qualitative evidence. The prompt supplies sources and a deterministic quote catalog. Code rejects invented source IDs, mismatched quote IDs, unsupported quotations and an APPROVE verdict.
+
+Exact citations do not prove a sound interpretation. The human review is linked to the saved prompt and run hashes. My qualified BLOCK disposition remains operative. A new model response cannot authorize capital or silently replace that review.
+
+Without credentials, the button records NOT ATTEMPTED and sends no request. That is different from an API failure and from a completed inference. I use the saved actual Purdue responses for the evidence, rather than rerunning an optional call during this demonstration.
+
+[RUN: python tools/check_capstone.py. Show actual result; do not claim a pass if it fails.]
+
+The seventeen automated checks cover reproduction, reused inputs, units and dates, missing data, portfolio arithmetic, valuation propagation, actual HTTP behavior and AI guards. They verify software behavior, not future returns.
+
+[SHOW: validation/cold_run.json and validation/mihir_cold_review_intake.json. Do not rerun cold_run.py just to display its saved evidence.]
+
+The automated cold-run script makes a fresh copy, creates an empty environment and starts a temporary HTTP app. That is automated evidence. Mihir's separately reported Windows commands, first-use confusion and offering-source trace are preserved as human feedback, with missing environment and interactive-startup details disclosed.
+
+[SHOW: validation/LOCKED_CHANGED_INPUT_RECORD.md, locked_prediction.json, locked_first_result.json and locked_reconciliation.md. Read existing records only.]
+
+The human prediction changed working capital from twelve to ten percent of revenue. The prediction was committed before the first run. Base value increased from twenty-four point nine eight eight to twenty-five point two nine five. The conditional ceiling rose from zero point five four two two percent to zero point five four three eight percent. Intel capital stayed zero.
+
+Codex displayed saved results before I wrote my reconciliation. That assistance is disclosed. I do not present the full reconciliation as AI-off or substitute the capex demonstration for this locked record.
+
+The largest remaining financial limitation is the unreconciled capex path. The October model must be rebuilt for current use. I also withhold a combined Intel-and-ETF annual return or volatility estimate because the necessary stock-return and covariance evidence is absent. The result is an inspectable conditional decision process, with zero live capital authorized.

@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-12-10T06:18:05.396335+00:00",
+  "verifier": "OpenAI Codex; anonymous GitHub API and immutable raw-file reads",
+  "public_files_read_without_credentials": true,
+  "prediction_commit_url": "https://github.com/StewHubGit/Capstone-Project/commit/4b91a689315a26fba78b9f110bd174796a9e7931",
+  "prediction_committed_utc": "2026-12-10T05:46:58Z",
+  "prediction_verified_before_run_utc": "2026-12-10T05:58:04.267006+00:00",
+  "first_result_utc": "2026-12-10T05:58:04.282210+00:00",
+  "initial_result_publication_commit_url": "https://github.com/StewHubGit/Capstone-Project/commit/61a07841f5dddaf36e57b5145f8302bf35fc6efa",
+  "result_and_reconciliation_commit_url": "https://github.com/StewHubGit/Capstone-Project/commit/dbe09adfc66db49a1d517c86299ad1c3d65273be",
+  "result_and_reconciliation_committed_utc": "2026-12-10T06:14:25Z",
+  "chronology_verified": true,
+  "files": [
+    {
+      "path": "validation/locked_prediction.json",
+      "sha256": "6d8054614a9ab601168895c2506739c98ddf155c74ca7bec7b5bd8b4ab66cf31",
+      "remote_matches_local": true,
+      "commit": "4b91a689315a26fba78b9f110bd174796a9e7931"
+    },
+    {
+      "path": "validation/locked_first_result.json",
+      "sha256": "23f83103e54f42a05e76239018ecb14774e6bf6304ff0d8bcea7e24b0f569c36",
+      "remote_matches_local": true,
+      "commit": "dbe09adfc66db49a1d517c86299ad1c3d65273be"
+    },
+    {
+      "path": "validation/locked_reconciliation.md",
+      "sha256": "d8d7fbad5211d72edc5b61ab370c3e6c6ad97dcb5c9058dd4b66ec7f72171e3f",
+      "remote_matches_local": true,
+      "commit": "dbe09adfc66db49a1d517c86299ad1c3d65273be"
+    }
+  ],
+  "prediction_ai_off_status": "Self-attested in unchanged human-authored prediction; offline activity is not independently observable",
+  "reconciliation_authorship": "Sam wrote and saved the supplied paragraph; original bytes preserved",
+  "assistance_disclosure": "After the first run, Sam returned to chat. Codex displayed his saved prediction, explained JSON labels and presented saved baseline/changed results side by side before Sam saved his reconciliation. Codex supplied neutral writing prompts and file-saving/upload instructions. The reconciliation is not represented as wholly AI-off.",
+  "strict_ai_off_reconciliation_established": false,
+  "instructional_team_access_verified": false
+}

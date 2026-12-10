@@ -1,0 +1,143 @@
+{
+  "video": 3,
+  "youtube_url": "https://youtu.be/S3Gnh84FExA",
+  "source_filename": "captions (3).vtt",
+  "source_sha256": "2e2d7e6bd52960c949515625bb43877ce66887d8ea0b60f69ff4ca881aac88e4",
+  "preserved_vtt": "videos/transcripts/video-3-youtube-post-cut.en.vtt",
+  "extracted_transcript": "videos/transcripts/transcript-video-3.txt",
+  "cue_count": 247,
+  "unique_display_lines": 124,
+  "last_caption_endpoint": "00:05:21.039",
+  "normalization": "WebVTT markup and adjacent repeated rolling display lines removed; remaining words retained.",
+  "audio_or_video_file_inspected": false,
+  "actual_duration_verified": true,
+  "corrected_and_enabled_on_youtube": false,
+  "publication_status": "Transcript prepared locally; YouTube URL supplied by Sam, not independently verified",
+  "confirmed_spoken_error": {
+    "time": "00:01:45.520",
+    "confirmation_source": "Sam confirmed in chat that he said it (safe price) falls below that, so it fails that gate.",
+    "correct_relationship": "The saved $92.03 price is ABOVE the approximately $19.99 entry-review threshold; the valuation gate fails.",
+    "recommended_resolution": "Cut only the mistaken sentence, preserving the preceding threshold statement and following reverse-DCF sentence, or replace it with a spoken correction. Preview exact boundaries in the actual video.",
+    "approximate_cut_window": "00:01:45.5 to 00:01:52.2; caption-based planning estimate, not an approved exact edit boundary",
+    "status": "Sam reports final edited video is 6:38; mistaken sentence absent from supplied revised captions. Independent audio/video verification remains pending.",
+    "caption_followup": "After any edit, obtain captions matching the final video and update the transcript and timestamp index. Preserve the original caption source."
+  },
+  "post_cut_comparison": {
+    "source": "captions (3).vtt supplied by Sam with the unchanged Video 3 URL",
+    "original_last_caption_endpoint": "00:06:46.000",
+    "new_last_caption_endpoint": "00:05:21.039",
+    "caption_endpoint_reduction_seconds": 84.961,
+    "observed_join": "At about 01:45.520, the entry threshold discussion now jumps to concerns expanding the implemented four-ETF universe. That latter passage began around 03:10.720 in the original captions.",
+    "no_longer_present_in_captions": [
+      "Mistaken below-threshold sentence",
+      "Reverse DCF explanation",
+      "92.22% endpoint downside and 0.54% conditional ceiling explanation",
+      "$18 input-change demonstration and immediate interpretation"
+    ],
+    "retained_in_captions": [
+      "Opening disclosures and defer/$0/revise recommendation",
+      "Corporate/investment connection and frozen scenario values",
+      "Mandate/policy boundary and capex rebuild",
+      "ETF estimates and risk limits",
+      "Three failure areas",
+      "Changed-input chronology and AI-assistance disclosure",
+      "Return to app/reset and reconsideration conditions"
+    ],
+    "status": "SUPERSEDED: caption-content comparison only. Do not infer actual removed footage from this mismatched caption track."
+  },
+  "review_required_time_basis": "Items below refer to the original pre-cut caption timestamps; use the post-cut source for final timing.",
+  "review_required": [
+    {
+      "time": "00:00:01.360",
+      "issue": "OpenAI Codex and in-system qualitative review need audio-checked recognition corrections."
+    },
+    {
+      "time": "00:01:11.520",
+      "issue": "Saved price is $92.03; caption says $92.3. Verify spoken number before editing."
+    },
+    {
+      "time": "00:01:17.040",
+      "issue": "Low value is $7.16, caption says $716. Retain the speaker's explicit correction of the high value to $40.97."
+    },
+    {
+      "time": "00:01:36.479",
+      "issue": "Margin of safety is 20%; caption omits the number. Do not insert an unspoken number."
+    },
+    {
+      "time": "00:01:45.520",
+      "issue": "MATERIAL AUDIO CHECK: caption says saved price falls below the threshold and therefore fails the gate. Frozen $92.03 is ABOVE the $19.99 threshold. If this is spoken, correct the recording with a brief edit/insert and regenerate matching captions; do not conceal a spoken error by changing captions alone."
+    },
+    {
+      "time": "00:02:06.479",
+      "issue": "Endpoint downside is about 92.22%; check decimal formatting against audio."
+    },
+    {
+      "time": "00:04:07.439",
+      "issue": "Research mix is 65% SGOV / 35% VT; caption says ESG. Check whether recognition or speech needs correction."
+    },
+    {
+      "time": "00:04:19.600",
+      "issue": "Retain spoken correction from losses to costs when normalizing actual captions."
+    },
+    {
+      "time": "00:04:45.680",
+      "issue": "Annual VaR appears as annual V; check audio."
+    },
+    {
+      "time": "00:05:46.560",
+      "issue": "Changed base value is $25.29 rounded; caption splits 25 uh29."
+    },
+    {
+      "time": "00:06:34.160",
+      "issue": "A cheaper stock appears as the chapter stock; check audio."
+    }
+  ],
+  "caption_revision": "post-cut",
+  "owner_reported_final_duration_seconds": 398,
+  "owner_reported_final_duration": "6:38",
+  "caption_video_duration_mismatch": {
+    "status": "Caption track is inconsistent with the user-reported video duration; it does not establish a larger video cut.",
+    "supersedes": "Prior inference that about 85 seconds were removed from the video",
+    "reason_for_retraction": "That inference used only caption endpoints. Sam reports the actual edited video is 6:38.",
+    "supplied_mismatched_source": "videos/transcripts/video-3-youtube-post-cut.en.vtt",
+    "browser_verification": "Browser host unavailable; web reader unable to access YouTube. No independent video-duration verification claimed."
+  },
+  "alignment_repair": {
+    "method": "Untimed transcript reconstructed from original caption words; omit only user-confirmed removed sentence; use YouTube Auto-sync for actual alignment.",
+    "upload_file": "videos/transcripts/video-3-upload-without-timing.txt",
+    "removed_source_lines": [
+      {
+        "original_time": "00:01:45.520",
+        "text": "DCF uh or sorry the safe price falls um"
+      },
+      {
+        "original_time": "00:01:49.600",
+        "text": "below that and so it fails that gate. Um"
+      }
+    ],
+    "normalizations": {
+      "OpenAI codec": "OpenAI Codex",
+      "Purdue genai studio": "Purdue GenAI Studio"
+    },
+    "timestamps_guessed": false,
+    "recording_script_substituted": false,
+    "retained_demo_text": true,
+    "status": "Prepared locally; not uploaded or audio-verified"
+  },
+  "latest_caption_download_check": {
+    "source_filename": "captions (4).vtt",
+    "sha256": "2e2d7e6bd52960c949515625bb43877ce66887d8ea0b60f69ff4ca881aac88e4",
+    "identical_to_previous_mismatched_track": true,
+    "archived_source": "videos/transcripts/video-3-youtube-repeat-download.en.vtt",
+    "result": "Duplicate caption track; not evidence of newly aligned replacement captions. Current untimed reconstruction retained.",
+    "video_duration_basis": "Sam reports 6:38; caption endpoint is not video duration"
+  },
+  "actual_duration_seconds": 398,
+  "studio_observation": {
+    "duration": "6:38",
+    "visibility": "Unlisted",
+    "language_row": "English (United States) (video language), Published Dec 10, 2026 Automatic",
+    "route_to_import": "Click Published text > Options > Upload file > Without timing > Continue",
+    "state": "Windows file picker open; no file upload or publication completed"
+  }
+}

@@ -1,0 +1,123 @@
+SAM — START HERE AT 9 A.M. EASTERN, THURSDAY, DECEMBER 10
+Deadline: tonight at 11:59 p.m. Eastern. Nothing has been submitted to Brightspace.
+
+WHAT FINISHED WHILE YOU WERE AWAY
+
+1. Confirmed your prediction, first result and written answer are in GitHub's
+   validation folder and match your local files exactly. The GitHub timestamps
+   establish that the prediction was published before the test ran.
+2. Preserved all three original files without edits or another experiment run.
+3. Updated the validation record, status pages, recording cues and delivery
+   generator. Refreshed matching Brightspace attachments and the review ZIP.
+4. All 17 automated checks passed. A fresh-copy run in an empty Python environment
+   also passed and served the actual dashboard. This is automated evidence.
+5. Prepared only the changed files for one documentation upload:
+   Projects\Capstone_Morning_Update_20261210\01_UPLOAD_CONTENTS_TO_REPOSITORY_ROOT
+   Browser automation host was unavailable; these new documentation changes were
+   prepared locally and have NOT been published. Your three experiment files
+   are already published and verified.
+
+ONE DISCLOSURE TO REVIEW
+
+Your prediction records that AI was closed when you wrote it. After the run,
+you returned to chat and I displayed your saved prediction and before/after
+numbers before you wrote your own answer. The records now disclose this help.
+They verify the precommit chronology without claiming that the entire
+reconciliation was completed with AI closed. Your original answer is unchanged.
+Review that boundary against the course requirement. Preserve the existing
+files and history. A separate instructor-supplied AI-closed fresh-case return
+probe has not been performed or predicted by this work.
+
+FIRST: GET THE INDEPENDENT HUMAN COLD REVIEW STARTED
+
+Ask another person to use the PUBLIC REPOSITORY'S root README and a fresh copy:
+https://github.com/StewHubGit/Capstone-Project
+They should start the app, find its dashboard, and trace one memo claim to a
+dated source. Have them record their real first failure and response, even
+if unresolved. A blank form is in validation\HUMAN_COLD_REVIEW_BLANK.txt.
+Do not label the automated check as this person's review. If no one is
+available, leave the human review pending rather than filling in a success.
+
+NEXT: RECORD THE THREE VIDEOS
+
+Use the scripts already in Projects\Capstone\videos:
+  1. VIDEO_1_BUILD_WITH_AI.md  — maximum 6 minutes.
+  2. VIDEO_2_TECHNICAL.md     — maximum 10 minutes.
+  3. VIDEO_3_COMMITTEE.md     — maximum 8 minutes.
+Review each script's December 10 status cue before recording. These are drafts,
+not actual transcripts. Supply your own personal reflection. Show your face.
+Speak the opening AI/ownership/education disclosures printed in each guide.
+
+To open your app locally, double-click RUN_CAPSTONE_APP.cmd in the course
+workspace, keep its terminal open, and open http://127.0.0.1:8520.
+If that port is occupied, follow the README's alternative-port command.
+Video 3 must BEGIN with the live app already running on screen.
+
+Use the unchanged baseline when discussing the main decision:
+  Price $92.03; low/base/high $7.16 / $24.99 / $40.97;
+  conditional ceiling about 0.54%; actual Intel allocation $0;
+  DEFER INTEL ADDITION; REVISE SYSTEM / DEFER DECISION USE.
+These are historical October results, not a current valuation.
+
+For the separate working-capital experiment, use the locked record:
+  Working capital/revenue 12% -> 10%; base $24.988164 -> $25.294534;
+  conditional ceiling 0.542201% -> 0.543833%; allocation stays $0.
+Do not confuse the experiment's changed result with the main frozen baseline.
+
+AFTER RECORDING
+
+Upload the three ACTUAL capstone videos to YouTube, Unlisted or Public.
+Verify logged-out playback, face visibility, actual durations within caps,
+and corrected/enabled transcripts. Save the actual matching transcripts to:
+  videos\transcripts\transcript-video-1.txt
+  videos\transcripts\transcript-video-2.txt
+  videos\transcripts\transcript-video-3.txt
+Record real timestamp indices after editing. Old Project 2 recordings and
+the draft scripts are not substitutes.
+
+Fill the actual URLs/durations/checks in Projects\Capstone\delivery.json.
+Run from the COURSE workspace:
+  .\.venv\Scripts\python.exe Projects\Capstone\tools\prepare_delivery.py
+  .\.venv\Scripts\python.exe Projects\Capstone\tools\freeze_review_package.py
+This regenerates matching attachments and the review ZIP. It does not upload
+files, finalize videos, or submit the assignment.
+
+PUBLISH THE PREPARED DOCUMENTATION UPDATE
+
+Open https://github.com/StewHubGit/Capstone-Project/upload/main
+In File Explorer open:
+  Projects\Capstone_Morning_Update_20261210\01_UPLOAD_CONTENTS_TO_REPOSITORY_ROOT
+Select the CONTENTS and drag files AND folders onto GitHub's upload area.
+Do not upload the wrapper folder or the ZIP. The file picker does not preserve
+the folder upload used here. Commit message: Record validation chronology and
+update delivery status. Read the bundle's UPLOAD_INVENTORY.json for exact paths.
+If video links or transcripts are added later, publish those final changes too.
+
+FINAL SUBMISSION CHECKS
+
+Verify named instructional-team repository access separately from public access.
+Open every manifest link; the three video rows remain unresolved until filled.
+The fourteen-row mapping is provisional because the exact official row template
+was not supplied. Compare with the actual course student checklist if available.
+
+Brightspace attachments are in Projects\Capstone_Brightspace_Attachments:
+  decision-memo.md
+  validation-and-ai-use.md
+  launch-post.md
+  SUBMISSION_MANIFEST.md
+These should match the final GitHub versions exactly. ATTACHMENT_CHECKS.json
+records local byte equality. Follow the capstone-specific submission instructions,
+submit the actual links and required files, and save the FIRST successful receipt.
+
+WHAT STILL NEEDS YOU / ANOTHER PERSON
+
+Review the assistance disclosure and your personal reflection; independent human
+cold review; three recordings/transcripts/access checks; final repository updates
+and links; Brightspace submission and saved receipt. No capital is authorized.
+
+CREDITS
+
+This was a bounded pass, with no background agents, scheduled model calls or
+additional Purdue inference. I cannot reserve/reset credits or guarantee a full
+balance at 9 a.m. Check the app's usage dashboard for actual balance/reset times.
+Official pricing/usage reference: https://learn.chatgpt.com/docs/pricing

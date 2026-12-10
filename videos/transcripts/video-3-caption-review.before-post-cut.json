@@ -1,0 +1,38 @@
+{
+  "video": 3,
+  "youtube_url": "https://youtu.be/S3Gnh84FExA",
+  "source_filename": "captions (2).vtt",
+  "source_sha256": "4a78de97759369712d49ab93254cfad51db306b912f75fc93138403e84c6374d",
+  "preserved_vtt": "videos/transcripts/video-3-youtube-original.en.vtt",
+  "extracted_transcript": "videos/transcripts/transcript-video-3.txt",
+  "cue_count": 301,
+  "unique_display_lines": 151,
+  "last_caption_endpoint": "00:06:46.000",
+  "normalization": "WebVTT markup and adjacent repeated rolling display lines removed; remaining words retained.",
+  "audio_or_video_file_inspected": false,
+  "actual_duration_verified": false,
+  "corrected_and_enabled_on_youtube": false,
+  "publication_status": "Transcript prepared locally; YouTube URL supplied by Sam, not independently verified",
+  "confirmed_spoken_error": {
+    "time": "00:01:45.520",
+    "confirmation_source": "Sam confirmed in chat that he said it (safe price) falls below that, so it fails that gate.",
+    "correct_relationship": "The saved $92.03 price is ABOVE the approximately $19.99 entry-review threshold; the valuation gate fails.",
+    "recommended_resolution": "Cut only the mistaken sentence, preserving the preceding threshold statement and following reverse-DCF sentence, or replace it with a spoken correction. Preview exact boundaries in the actual video.",
+    "approximate_cut_window": "00:01:45.5 to 00:01:52.2; caption-based planning estimate, not an approved exact edit boundary",
+    "status": "Correction proposed; no video edit performed or verified",
+    "caption_followup": "After any edit, obtain captions matching the final video and update the transcript and timestamp index. Preserve the original caption source."
+  },
+  "review_required": [
+    {"time": "00:00:01.360", "issue": "OpenAI Codex and in-system qualitative review need audio-checked recognition corrections."},
+    {"time": "00:01:11.520", "issue": "Saved price is $92.03; caption says $92.3. Verify spoken number before editing."},
+    {"time": "00:01:17.040", "issue": "Low value is $7.16, caption says $716. Retain the speaker's explicit correction of the high value to $40.97."},
+    {"time": "00:01:36.479", "issue": "Margin of safety is 20%; caption omits the number. Do not insert an unspoken number."},
+    {"time": "00:01:45.520", "issue": "MATERIAL AUDIO CHECK: caption says saved price falls below the threshold and therefore fails the gate. Frozen $92.03 is ABOVE the $19.99 threshold. If this is spoken, correct the recording with a brief edit/insert and regenerate matching captions; do not conceal a spoken error by changing captions alone."},
+    {"time": "00:02:06.479", "issue": "Endpoint downside is about 92.22%; check decimal formatting against audio."},
+    {"time": "00:04:07.439", "issue": "Research mix is 65% SGOV / 35% VT; caption says ESG. Check whether recognition or speech needs correction."},
+    {"time": "00:04:19.600", "issue": "Retain spoken correction from losses to costs when normalizing actual captions."},
+    {"time": "00:04:45.680", "issue": "Annual VaR appears as annual V; check audio."},
+    {"time": "00:05:46.560", "issue": "Changed base value is $25.29 rounded; caption splits 25 uh29."},
+    {"time": "00:06:34.160", "issue": "A cheaper stock appears as the chapter stock; check audio."}
+  ]
+}

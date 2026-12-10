@@ -1,4 +1,4 @@
-"""Generate a provisional fourteen-row manifest and byte-identical attachments."""
+"""Generate checklist-aligned fourteen-row manifest and matching frozen attachments."""
 import hashlib
 import json
 from pathlib import Path
@@ -20,25 +20,20 @@ def main():
         if not repo:
             return 'UNRESOLVED — repository not published/identified'
         return f'[{path or "Repository"}]({repo+("/blob/"+ref+"/"+path if path else "")})'
-    specs=[
-      ('1','Repository',None,'Team access must be confirmed'),
-      ('2','README / startup','README.md','Root README controls the cold run'),
-      ('3','Dependency / environment','requirements.txt','Python standard library; .env.example also included'),
-      ('4','Runnable integrated source','app.py','Core numerical interface: engine.py::evaluate'),
-      ('5','Visible executed output','results/RESULTS.md','Material inputs, dates and action; JSON and HTML alongside'),
-      ('6','Decision memo','docs/decision-memo.md','Decision adopted by Sam; source-checked valuation-first revision'),
-      ('7','Validation and AI use','docs/validation-and-ai-use.md','Actual Purdue review challenged; Sam completed qualified disposition and retained BLOCK' if d.get('ai_review_completed') else 'Actual AI inference and human disposition pending'),
-      ('8','Locked Changed-Input Record','validation/LOCKED_CHANGED_INPUT_RECORD.md','Genuine fresh AI-off pre-run GitHub chronology pending'),
-      ('9','Cross-component test','validation/cross_component_results.json','Executed AI-assisted diagnostic; not AI-off evidence'),
-      ('10','Named AI component','ai_review.py','run_purdue_review; build_review_prompt; validate_review; reviewed_status'),
-      ('11','Launch-post draft','docs/launch-post.md','Approximately 800 words; publication optional'),
-    ]
-    lines=['# Capstone submission manifest — provisional', '',
-      '**Fourteen rows derived from the supplied requirements, not a claim to reproduce an unseen official template.** The Week 16 page explicitly calls for fourteen resolving rows. Confirm against any subsequently located student checklist.', '',
+    rows={
+      1:('Research evolution — not required',location('docs/development-checkpoints.md'),'Editions A/B are not submitted under the November 10 owner ruling; optional retrospective checkpoints are linked.'),
+      2:('Repository',location(),'README, app.py, requirements.txt, .env.example, source and evidence; public repository access and final update tracked below.'),
+      3:('Visible executed output',location('results/RESULTS.md'),'Material inputs, as-of dates and decision; JSON and HTML copies alongside.'),
+      8:('Decision memo',location('docs/decision-memo.md'),'Sam adopted defer Intel / $0 live / revise system; historical valuation boundary disclosed.'),
+      11:('Validation and AI use',location('docs/validation-and-ai-use.md'),'Includes sources, tests, AI dispositions and linked Locked Changed-Input Record. Reconciliation assistance and transcript qualifications are disclosed.'),
+      12:('Optional deployed output',location('results/RESULTS.html'),'No live deployment claimed; this GitHub HTML artifact is the offline visible-output alternative. Deployment is optional.'),
+      13:('Launch-post draft',location('docs/launch-post.md'),'Approximately 800 words; publication optional.'),
+      14:('Named AI-component pointer',location('ai_review.py'),'run_purdue_review; build_review_prompt; validate_review; reviewed_status. Evidence: ai/SAM_FINAL_DISPOSITION.md and captured ai/runs/.'),
+    }
+    lines=['# Capstone submission manifest', '',
+      'Fourteen-row mapping follows the shared seven-part submission architecture, its separate video/transcript rows and optional deployment row, and the two capstone extensions. The official checklist and capstone brief were checked December 10, 2026; any assignment-specific Brightspace fields control.', '',
       'Deadline: December 10, 2026 at 11:59 p.m. Eastern Time. Local assembly does not establish submission.', '',
       '| Row | Evidence | Location | Status / notes |','| --- | --- | --- | --- |']
-    for number,title,path,note in specs:
-        lines.append(f'| {number} | {title} | {location(path)} | {note} |')
     for video in d['videos']:
         n=video['number'];url=video.get('youtube_url')
         if url and not re.fullmatch(r'https://(?:www\.)?(?:youtube\.com/watch\?v=[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)',url):
@@ -46,38 +41,48 @@ def main():
         maximum={1:360,2:600,3:480}[n]
         duration=video.get('duration_seconds')
         duration_text='not measured' if duration is None else f'{duration//60}:{duration%60:02d}'
+        if duration is not None and video.get('duration_basis'):
+            duration_text += ' (Studio verified)' if video.get('duration_verified_in_studio') else ' (local recording metadata)' if video.get('local_media_duration_verified') else ' (reported by Sam)'
         if duration is not None and (type(duration) is not int or not 0<duration<=maximum):
             raise ValueError(f'Video {n} duration exceeds cap or is invalid')
         loc=f'[YouTube Video {n}]({url})' if url else 'UNRESOLVED — actual YouTube link required'
-        lines.append(f'| {11+n} | Video {n} | {loc} | Duration {duration_text}; cap {maximum//60}:00; face/access/transcripts must be verified |')
+        video_row={1:4,2:6,3:9}[n]
+        transcript_row={1:5,2:7,3:10}[n]
+        rows[video_row]=(f'Video {n}',loc,f"YouTube; {video.get('title',f'Capstone Video {n}')}; duration {duration_text}; cap {maximum//60}:00. Final face/access/caption checks tracked below.")
+        rows[transcript_row]=(f'Video {n} transcript',location(video['transcript_path']),'Actual caption-derived plain text with lexical corrections and explicit financial/timing qualifications; original sources preserved. Not a claim of complete audio verification.')
+    assert set(rows)==set(range(1,15))
+    for number,(title,loc,note) in sorted(rows.items()):
+        lines.append(f'| {number} | {title} | {loc} | {note} |')
     lines += ['', '## Transcripts and timestamp indices', '',
       'Actual transcripts must match actual recordings, be corrected and enabled on YouTube. Draft scripts are not transcripts. Do not substitute old Project 2 recordings.', '',
       '| Video | Actual transcript on GitHub | Timestamp index |','| --- | --- | --- |']
     for video in d['videos']:
-        lines.append(f"| {video['number']} | {location(video['transcript_path'])} | PENDING actual edit: opening; material evidence/demo; conclusion |")
+        index=video.get('timestamp_index','PENDING final caption alignment and recording review')
+        lines.append(f"| {video['number']} | {location(video['transcript_path'])} | {index} |")
     lines += ['', '## Access and freeze checks', '',
       f"- Repository instructional-team access verified: {d.get('github_access_verified',False)}.",
+      f"- Public repository file access verified: {d.get('public_repository_access_verified',False)}; this does not establish named instructional-team access.",
       f"- Ownership/decision personally confirmed: {d.get('ownership_confirmed',False)}.",
-      '- README-only human cold run: pending unless separately recorded; automated cold-run evidence is labeled.',
+      '- Human review: '+d.get('human_review_status','pending unless separately recorded; automated cold-run evidence is labeled')+'.',
       '- Check every material number/as-of date across output, memo, validation and actual transcripts.',
       '- Verify all videos logged out, Unlisted/Public, face on camera, within duration and with corrected transcripts enabled.',
       '- Verify opening AI/ownership/advice statements in README, memo, every video and launch draft.',
-      '- Actual AI output/challenge/disposition: '+('completed with qualifications; BLOCK retained' if d.get('ai_review_completed') else 'pending')+'. Immutable human pre-run GitHub prediction remains separately pending.',
+      '- Actual AI output/challenge/disposition: '+('completed with qualifications; BLOCK retained' if d.get('ai_review_completed') else 'pending')+'. Changed-input record: '+d.get('locked_validation_status','pending')+'.',
       '- Attach matching Markdown documents to Brightspace; do not upload video files.',
       f"- First successful Brightspace receipt saved: {d.get('brightspace_receipt_saved',False)}. Do not overwrite the first receipt.",
       '- Editions A/B and Research-Evolution.pdf are not required submissions under the supplied capstone-specific instructions.',
-      '- No repository publication, video completion or Brightspace receipt is asserted by generating this file.',
+      '- Publication verification is recorded separately; generating this file establishes no video completion or Brightspace receipt.',
     ]
     (ROOT/'SUBMISSION_MANIFEST.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     dest=ROOT.parent/'Capstone_Brightspace_Attachments'
     dest.mkdir(exist_ok=True)
     matches=[]
-    for source in ['docs/decision-memo.md','docs/validation-and-ai-use.md','docs/launch-post.md','SUBMISSION_MANIFEST.md']:
+    for source in ['docs/decision-memo.md','docs/validation-and-ai-use.md','docs/launch-post.md','SUBMISSION_MANIFEST.md']+[v['transcript_path'] for v in d['videos']]:
         origin=ROOT/source;target=dest/origin.name
         shutil.copy2(origin,target)
         matches.append({'source':source,'attachment':target.name,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'identical':origin.read_bytes()==target.read_bytes()})
     (dest/'ATTACHMENT_CHECKS.json').write_text(json.dumps(matches,indent=2)+'\n')
-    (dest/'READ_BEFORE_SUBMITTING.txt').write_text('REVIEW DRAFTS, NOT A COMPLETED SUBMISSION. Complete human, AI, recording and publication evidence; regenerate these matching attachments afterward. Read Projects/Capstone/START_HERE.md. The manifest currently has unresolved links.\n')
+    (dest/'READ_BEFORE_SUBMITTING.txt').write_text('REVIEW PACKAGE, NOT A COMPLETED SUBMISSION. Read Projects/Capstone/START_HERE.md for current status; MORNING_HANDOFF.txt is historical. Mihir review is recorded with qualifications. All three video links and actual caption sources are received; final caption corrections/alignment, publication/access checks and Brightspace submission remain open. The changed-input record discloses AI assistance during result presentation; do not describe the whole reconciliation as AI-off. Regenerate matching attachments after final changes.\n',encoding='utf-8')
     print(dest)
 
 if __name__ == '__main__':

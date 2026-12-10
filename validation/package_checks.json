@@ -1,15 +1,18 @@
 {
-  "checked_utc": "2026-12-10T05:27:19.198315+00:00",
+  "checked_utc": "2026-12-10T21:04:43.118143+00:00",
   "authored_local_link_gaps": [],
-  "launch_words": 858,
+  "launch_words": 873,
   "review_package_only": true,
   "not_submission_ready": true,
   "remaining": [
-    "genuine fresh human AI-off prediction published before run",
-    "independent cold run",
-    "three capstone videos and actual transcripts",
     "GitHub/manifest/access verification",
-    "Brightspace submission receipt"
+    "Brightspace submission receipt",
+    "strict AI-off reconciliation not established; assistance disclosed for human review",
+    "final caption corrections/alignment, timestamp indices, face/playback/access checks"
   ],
-  "ai_review_status": "COMPLETED WITH QUALIFICATIONS; BLOCK RETAINED"
+  "ai_review_status": "COMPLETED WITH QUALIFICATIONS; BLOCK RETAINED",
+  "locked_validation_status": "Precommit/first-run chronology verified; reconciliation has disclosed AI presentation assistance",
+  "human_review_status": "Mihir review received with qualifications; startup metadata limits disclosed",
+  "human_review_record": "validation/mihir_cold_review_intake.json",
+  "three_video_links_recorded": true
 }

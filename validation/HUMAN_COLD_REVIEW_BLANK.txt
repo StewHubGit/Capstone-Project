@@ -1,0 +1,22 @@
+BLANK FORM — NOT COMPLETED REVIEW EVIDENCE
+
+Reviewer name:
+Date/time and timezone:
+Operating system / Python version:
+Repository URL / immutable commit used:
+Fresh download/clone location:
+Instructions used (root README only; record any extra help):
+Exact startup command:
+Did the app start? Observed URL and result:
+Time to first working dashboard:
+FIRST failure or ambiguity, preserved verbatim (or explicitly none observed):
+Response/workaround and outcome; record if unresolved:
+Memo claim selected:
+Source file / URL / locator:
+Source date / availability date and what was actually checked:
+Could you trace the claim? Explain your own observation:
+Assistance received:
+Reviewer confirmation in their own words:
+
+Save the completed response separately with the actual date/reviewer identity.
+Do not fill this form on behalf of a person who has not performed the review.

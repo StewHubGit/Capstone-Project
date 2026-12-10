@@ -1,0 +1,47 @@
+VIDEO 3 — COMMITTEE PRESENTATION
+Recording script, not an actual transcript. Maximum 8:00.
+Target 5–7 minutes including live demonstration. Keep your face visible.
+FIRST FRAME MUST SHOW THE ACTUAL APP ALREADY RUNNING at http://127.0.0.1:8520.
+Reset to the frozen case before recording. Bracketed cues are not spoken.
+
+[OPEN: live app and face visible.]
+
+I used OpenAI Codex for implementation, calculation checks, evidence organization and drafting. Purdue GenAI Studio performed an in-system qualitative review. Two responses were rejected; a third passed citation and schema checks. I reviewed its findings, rejected or qualified unsupported claims, and retained BLOCK.
+
+The analysis and the decision are mine; education, not investment advice.
+
+Committee members, I recommend deferring the Intel addition, with zero live capital. Separately, I recommend revising the system and deferring its use for decisions until the evidence and implementation conditions are satisfied.
+
+[POINT: three headline cards and connection diagram.]
+
+The corporate model estimates Intel's value from operating cash flow. The investment component asks what position might fit a proposed portfolio risk budget and whether it may be admitted. The shared price-and-value interface connects those questions.
+
+This is a frozen October research review assembled in December. The saved price is ninety-two dollars and three cents. Low, base and high values are about seven sixteen, twenty-four ninety-nine and forty ninety-seven. Every modeled case values Intel below the saved price. Those are conditional model comparisons, not guaranteed realized losses.
+
+With a proposed twenty-percent margin of safety, the base entry-review threshold is about nineteen dollars and ninety-nine cents. The saved price fails that gate. The existing reverse DCF also requires an economically inconsistent margin-only solution under its fixed assumptions, which challenges the completeness of the forecast as well as the price.
+
+The low-case endpoint downside is about ninety-two point two-two percent. A proposed half-percent portfolio endpoint-loss budget gives a conditional Intel ceiling of about zero point five-four percent. The actual admitted weight is zero. Small size does not resolve missing evidence or approval.
+
+[DEMO: change comparison price to 18, recalculate and point to remaining WITHHOLD gates. Reset frozen case.]
+
+Even at this lower hypothetical price, the other conditions remain unsatisfied. The original mandate does allow corporate securities. The approval needed here concerns expanding the implemented four-ETF universe and adopting the proposed stock policy. It is not an original categorical stock ban.
+
+The cash-flow forecast also needs reconciliation with Intel's spending guidance. The August offering is already reflected in the financing and share bridge. A current analysis must rebuild the dated packet and explain the capex path, rather than simply adding cash again or relabeling October values as current.
+
+[POINT: ETF mix and estimates.]
+
+The retained research mix is sixty-five percent SGOV and thirty-five percent VT. Its historical arithmetic estimate is six point five-eight percent gross and six point three-three percent after assumed additional costs. Gross exceeds the six point five-zero planning proxy; after costs, it falls short. Neither proves rolling five-year inflation-plus-four performance.
+
+I do not add a DCF price gap to an ETF annual return estimate. I withhold combined return and volatility without the missing Intel return history and covariance. The endpoint stress is also not annual VaR or a guaranteed maximum loss. The mandate's calendar-year loss rule still needs defined measurement and a breach response.
+
+[SHOW: docs/failure-budget.md; discuss table, not its older pending-status footer.]
+
+The three principal failure areas are source and interface integrity, financial model validity, and judgment and delivery integrity. Missing or stale inputs stop admission. Reproducible calculations still require source-supported assumptions. Exact AI citations still require a person to assess what the sources mean.
+
+The actual Purdue review retained BLOCK after I rejected or qualified unsupported reasoning. In the precommitted working-capital experiment, base value rose from about twenty-four ninety-nine to twenty-five twenty-nine and Intel capital stayed zero. The prediction preceded the run; later AI presentation assistance during reconciliation is disclosed.
+
+[RETURN: live app, baseline.]
+
+To reconsider, I would need an updated price and valuation packet, spending reconciled to guidance, substantiated cash conversion and two consecutive quarters of execution evidence, approval of the expanded universe and risk policy, a defined annual-loss rule, portfolio checks at the actual proposed weight, and a verified AI dossier.
+
+A cheaper stock alone would not be enough. My request today is to revise the system and defer decision use. No live capital is requested.
