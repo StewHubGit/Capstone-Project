@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-10-22",
+  "portfolio_usd": 100000000,
+  "candidate_weight": 0.02,
+  "satellite_cap": 0.02,
+  "issuer_cap": 0.08,
+  "reserve_minimum": 0.03,
+  "scenario_loss_budget": 0.005,
+  "margin_of_safety": 0.20,
+  "annual_cost_bps": 25,
+  "mandate_amendment_approved": false,
+  "execution_evidence_approved": false,
+  "capex_guidance_reconciled": false,
+  "shared_input_available": true,
+  "price_date": "2026-10-19",
+  "maximum_price_age_days": 7,
+  "weight_units": "decimal",
+  "price_currency": "USD",
+  "decision_scope": "Frozen historical research review, not a December 2026 trading recommendation"
+}

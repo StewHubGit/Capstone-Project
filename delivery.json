@@ -1,0 +1,42 @@
+{
+  "repository_url": "https://github.com/StewHubGit/Capstone-Project",
+  "ref": "main",
+  "deadline_et": "2026-12-10T23:59:00-05:00",
+  "ownership_confirmed": true,
+  "videos": [
+    {
+      "number": 1,
+      "youtube_url": null,
+      "duration_seconds": null,
+      "face_on_camera_verified": false,
+      "logged_out_playback_verified": false,
+      "transcripts_enabled_and_corrected": false,
+      "transcript_path": "videos/transcripts/transcript-video-1.txt"
+    },
+    {
+      "number": 2,
+      "youtube_url": null,
+      "duration_seconds": null,
+      "face_on_camera_verified": false,
+      "logged_out_playback_verified": false,
+      "transcripts_enabled_and_corrected": false,
+      "transcript_path": "videos/transcripts/transcript-video-2.txt"
+    },
+    {
+      "number": 3,
+      "youtube_url": null,
+      "duration_seconds": null,
+      "face_on_camera_verified": false,
+      "logged_out_playback_verified": false,
+      "transcripts_enabled_and_corrected": false,
+      "transcript_path": "videos/transcripts/transcript-video-3.txt"
+    }
+  ],
+  "github_access_verified": false,
+  "brightspace_receipt_saved": false,
+  "decision_confirmed_by_user": true,
+  "ownership_confirmation_record": "evidence/owner_decision.json",
+  "ai_review_completed": true,
+  "ai_review_disposition": "COMPLETED WITH QUALIFICATIONS; BLOCK RETAINED",
+  "ai_review_record": "ai/SAM_FINAL_DISPOSITION.md"
+}
