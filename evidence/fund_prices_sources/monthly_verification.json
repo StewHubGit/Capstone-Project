@@ -1,0 +1,42 @@
+[
+  {
+    "ticker": "SGOV",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGOV?period1=1630454400&period2=1790812800&interval=1mo&events=div%2Csplits&includeAdjustedClose=true",
+    "interval": "1mo",
+    "checked_at_utc": "2026-10-22T17:48:36.441263+00:00",
+    "first_month": "2021-09",
+    "last_month": "2026-09",
+    "observations": 61,
+    "sha256": "fb4e6fe477a8e2e07b502d0bd99d0e5cbc532a8dca14f59ca35e0e02d1890874"
+  },
+  {
+    "ticker": "IEF",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1630454400&period2=1790812800&interval=1mo&events=div%2Csplits&includeAdjustedClose=true",
+    "interval": "1mo",
+    "checked_at_utc": "2026-10-22T17:48:36.586531+00:00",
+    "first_month": "2021-09",
+    "last_month": "2026-09",
+    "observations": 61,
+    "sha256": "6be7f5f410522a47ee5e189938478abed164d8de479f31f06939de4d8300faa4"
+  },
+  {
+    "ticker": "BND",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BND?period1=1630454400&period2=1790812800&interval=1mo&events=div%2Csplits&includeAdjustedClose=true",
+    "interval": "1mo",
+    "checked_at_utc": "2026-10-22T17:48:36.911390+00:00",
+    "first_month": "2021-09",
+    "last_month": "2026-09",
+    "observations": 61,
+    "sha256": "74e52c22e90bf5ffa49d093b9a11708d3b5f3fc03d189157d955986563c5c928"
+  },
+  {
+    "ticker": "VT",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VT?period1=1630454400&period2=1790812800&interval=1mo&events=div%2Csplits&includeAdjustedClose=true",
+    "interval": "1mo",
+    "checked_at_utc": "2026-10-22T17:48:37.098930+00:00",
+    "first_month": "2021-09",
+    "last_month": "2026-09",
+    "observations": 61,
+    "sha256": "8b1747c662255cf1c303948d5f355aa3166e1fa31c1da59658b0b591b0c644d8"
+  }
+]

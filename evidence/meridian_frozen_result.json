@@ -1,0 +1,203 @@
+{
+  "freeze_date": "2026-11-10",
+  "ai_announcement": "AI announcement: Prepared with OpenAI Codex assistance; education, not investment advice.",
+  "data_sha256": "6e3ea0aaf5d07a81e0453cadf71129ff85c60466c003ce21e1d661b1addfa9bc",
+  "tickers": [
+    "SGOV",
+    "IEF",
+    "BND",
+    "VT"
+  ],
+  "target_annual": 0.065,
+  "reserve_minimum": 0.03,
+  "all_months": {
+    "months": 60,
+    "price_start": "2021-09-30",
+    "price_end": "2026-09-30",
+    "weights": [
+      0.65,
+      0.0,
+      0.0,
+      0.35
+    ],
+    "expected_return": 0.06578122504617309,
+    "volatility": 0.05291762134026436,
+    "reserve_eligible_weight": 0.65
+  },
+  "last_36_months": {
+    "months": 36,
+    "price_start": "2023-09-29",
+    "price_end": "2026-09-30",
+    "weights": [
+      0.85,
+      0.0,
+      0.0,
+      0.15
+    ],
+    "expected_return": 0.06811042439864873,
+    "volatility": 0.01787196725679124,
+    "reserve_eligible_weight": 0.85
+  },
+  "baselines": {
+    "60/40 reference": {
+      "weights": [
+        0.0,
+        0.0,
+        0.4,
+        0.6
+      ],
+      "gross_arithmetic_estimate": 0.06968022806229243,
+      "volatility": 0.10958197492644633,
+      "reserve_weight": 0.0,
+      "after_assumed_cost_estimate": 0.06718022806229243,
+      "reserve_check": false
+    },
+    "Equal weight": {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "gross_arithmetic_estimate": 0.03349697070643773,
+      "volatility": 0.06652326422647283,
+      "reserve_weight": 0.25,
+      "after_assumed_cost_estimate": 0.03099697070643773,
+      "reserve_check": true
+    },
+    "Inverse volatility": {
+      "weights": [
+        0.850401648400619,
+        0.05543035203037927,
+        0.06572726340484773,
+        0.028440736164153924
+      ],
+      "gross_arithmetic_estimate": 0.033706675619780045,
+      "volatility": 0.013378340047224718,
+      "reserve_weight": 0.850401648400619,
+      "after_assumed_cost_estimate": 0.031206675619780046,
+      "reserve_check": true
+    }
+  },
+  "largest_window_weight_change_points": 20.0,
+  "cost_test": {
+    "id": "COST-01",
+    "single_changed_input": "additional annual cost drag, 0 -> 25 basis points",
+    "cost_bps": 25.0,
+    "cost_status": "Assumed common annual drag for one falsification test; not measured trading costs or a fee quote. Fund expenses already embedded; taxes not modeled.",
+    "gross_arithmetic_estimate": 0.06578122504617309,
+    "after_assumed_cost_estimate": 0.06328122504617309,
+    "headroom_bps": 7.812250461730896,
+    "baseline_after_assumed_cost_estimate": 0.06718022806229243,
+    "candidate_minus_baseline_bps": -38.9900301611934,
+    "net_target_claim": "FAIL",
+    "beats_reference_claim": "FAIL",
+    "interpretation": "A frozen in-sample arithmetic estimate under assumed common costs; not a realized, annual-rebalanced or out-of-sample performance test. No retuning."
+  },
+  "mandate": {
+    "long_only_full_investment": "PASS on the grid",
+    "reserve": "PASS: SGOV 65% versus selected minimum 3%",
+    "net_return_hurdle": "FAIL under COST-01 assumption; rolling five-year CPI+4 objective not established",
+    "liquidity_and_issuer": "Conditional on ETF eligibility assumptions; no live dealing or look-through audit",
+    "turnover": "NOT ESTABLISHED: starting holdings and trading path absent",
+    "calendar_year_loss_S9": "UNRESOLVED: CIO definition and breach response absent"
+  },
+  "decision": {
+    "action": "REDESIGN",
+    "live_capital_usd": 0,
+    "live_allocation_range_percent": [
+      0,
+      0
+    ],
+    "conditional_shadow_notional_range_usd": [
+      0,
+      1000000
+    ],
+    "proposed_shadow_notional_usd": 1000000,
+    "proposed_duration_months": 12,
+    "monitoring_owner": "Sam Stewart (proposed; committee acceptance pending)",
+    "condition": "Written CIO objective and S9 loss definition, documented implementation costs, and a preregistered point-in-time protocol before any prospective shadow trial.",
+    "monitor": "Monthly audit of source/vintage receipts, reserve coverage, modeled and observed costs, overrides and allocation changes; daily reserve check in any future implementation.",
+    "kill_rule": "Stop the shadow trial at the first unavailable required vintage, unexplained source mismatch, reserve below 3%, unapproved turnover above 25%, or breach of the CIO-approved loss rule.",
+    "reversal_trigger": "Committee may approve a new zero-live-capital shadow protocol only after the written conditions are met. Live adoption requires a separate decision and evidence; twelve months cannot validate a rolling five-year return objective."
+  },
+  "portfolio_comparison": [
+    {
+      "Portfolio": "Constrained portfolio",
+      "Weights": "SGOV 65.0% / IEF 0.0% / BND 0.0% / VT 35.0%",
+      "Net estimate": "6.33%",
+      "Volatility": "5.29%",
+      "Reserve": "65.00%",
+      "Modeled verdict": "FAIL: S2 net planning hurdle",
+      "Full mandate": "NOT CLEARED: S1 path, S2 realized CPI, S7 turnover, S9 loss rule; S6/S8 live eligibility conditional"
+    },
+    {
+      "Portfolio": "Equal weight",
+      "Weights": "SGOV 25.0% / IEF 25.0% / BND 25.0% / VT 25.0%",
+      "Net estimate": "3.10%",
+      "Volatility": "6.65%",
+      "Reserve": "25.00%",
+      "Modeled verdict": "FAIL: S2 net planning hurdle",
+      "Full mandate": "NOT CLEARED: S1 path, S2 realized CPI, S7 turnover, S9 loss rule; S6/S8 live eligibility conditional"
+    },
+    {
+      "Portfolio": "60/40 reference",
+      "Weights": "SGOV 0.0% / IEF 0.0% / BND 40.0% / VT 60.0%",
+      "Net estimate": "6.72%",
+      "Volatility": "10.96%",
+      "Reserve": "0.00%",
+      "Modeled verdict": "FAIL: S3 reserve",
+      "Full mandate": "NOT CLEARED: S1 path, S2 realized CPI, S7 turnover, S9 loss rule; S6/S8 live eligibility conditional"
+    },
+    {
+      "Portfolio": "Inverse volatility",
+      "Weights": "SGOV 85.0% / IEF 5.5% / BND 6.6% / VT 2.8%",
+      "Net estimate": "3.12%",
+      "Volatility": "1.34%",
+      "Reserve": "85.04%",
+      "Modeled verdict": "FAIL: S2 net planning hurdle",
+      "Full mandate": "NOT CLEARED: S1 path, S2 realized CPI, S7 turnover, S9 loss rule; S6/S8 live eligibility conditional"
+    }
+  ],
+  "sensitivity_runs": [
+    {
+      "Scenario": "Baseline current estimates",
+      "Weights": "SGOV 65% / IEF 0% / BND 0% / VT 35%",
+      "Net estimate": "6.33%",
+      "Verdict": "STOP: net planning hurdle fails"
+    },
+    {
+      "Scenario": "Estimates: VT mean -1 percentage point",
+      "Weights": "SGOV 60% / IEF 0% / BND 0% / VT 40%",
+      "Net estimate": "6.34%",
+      "Verdict": "STOP: net planning hurdle fails"
+    },
+    {
+      "Scenario": "Costs: additional drag 0 bp",
+      "Weights": "SGOV 65% / IEF 0% / BND 0% / VT 35%",
+      "Net estimate": "6.58%",
+      "Verdict": "PASS modeled screen"
+    },
+    {
+      "Scenario": "Constraints: reserve minimum 70% (severe diagnostic)",
+      "Weights": "INFEASIBLE",
+      "Net estimate": "N/A",
+      "Verdict": "STOP: gross target/reserve infeasible"
+    }
+  ],
+  "point_in_time_signal": {
+    "series": "DGS10",
+    "vintage_date": "2026-09-30",
+    "proposed_review_date": "2026-10-01",
+    "lookback_observations": 20,
+    "role": "Research context and data-admission gate only; does not change ETF weights",
+    "source": "labs/17_fred_asof/evidence/asof_dgs10/DGS10_asof_2026-09-30.csv",
+    "status": "ADMIT saved-vintage research context",
+    "measurement_date": "2026-09-29",
+    "yield_percent": 5.26,
+    "lookback_date": "2026-08-31",
+    "lookback_yield_percent": 4.75,
+    "change_bps": 50.99999999999998,
+    "direction": "RISING"
+  }
+}

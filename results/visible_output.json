@@ -1,0 +1,135 @@
+{
+  "review_date": "2026-10-22",
+  "prepared_date": "2026-12-09",
+  "scope": "Frozen historical research review, not a December 2026 trading recommendation",
+  "currency": "USD",
+  "price": 92.03,
+  "price_date": "2026-10-19",
+  "price_age_days": 3,
+  "valuation_date": "2026-10-19",
+  "etf_period_end": "2026-09-30",
+  "etf_months": 60,
+  "values_per_share": {
+    "low": 7.162906000099248,
+    "base": 24.98816407006398,
+    "high": 40.966193524564275
+  },
+  "entry_review_threshold": 19.990531256051185,
+  "scenario_loss_fraction": 0.9221677061816881,
+  "scenario_loss_budget": 0.005,
+  "maximum_conditional_weight": 0.00542200726232641,
+  "candidate_weight_after_caps": 0.00542200726232641,
+  "candidate_portfolio_loss_fraction": 0.005,
+  "admitted_weight": 0.0,
+  "admitted_usd": 0.0,
+  "portfolio_usd": 100000000,
+  "weights": {
+    "SGOV": 0.65,
+    "IEF": 0,
+    "BND": 0,
+    "VT": 0.35,
+    "INTC": 0.0
+  },
+  "gates": {
+    "shared_data_and_dates": true,
+    "price_with_margin_of_safety": false,
+    "mandate_amendment": false,
+    "human_approved_execution_evidence": false,
+    "portfolio_reserve": true,
+    "capex_guidance_reconciled": false,
+    "independently_reviewed_ai_dossier": false
+  },
+  "failed_gates": [
+    "price_with_margin_of_safety",
+    "mandate_amendment",
+    "human_approved_execution_evidence",
+    "capex_guidance_reconciled",
+    "independently_reviewed_ai_dossier"
+  ],
+  "action": "DEFER INTEL ADDITION; $0 LIVE",
+  "committee_ask": "REVISE SYSTEM; DEFER DECISION USE",
+  "meridian_gross_arithmetic_estimate": 0.06578122504617309,
+  "meridian_after_assumed_cost": 0.06328122504617309,
+  "planning_hurdle": 0.065,
+  "reserve_weight": 0.65,
+  "reserve_pass": true,
+  "full_loss_bound": 0.0,
+  "combined_return_estimate": null,
+  "combined_return_reason": "No INTC return series/covariance; DCF price gaps cannot be added to annual ETF returns.",
+  "config": {
+    "review_date": "2026-10-22",
+    "portfolio_usd": 100000000,
+    "candidate_weight": 0.02,
+    "satellite_cap": 0.02,
+    "issuer_cap": 0.08,
+    "reserve_minimum": 0.03,
+    "scenario_loss_budget": 0.005,
+    "margin_of_safety": 0.2,
+    "annual_cost_bps": 25,
+    "mandate_amendment_approved": false,
+    "execution_evidence_approved": false,
+    "capex_guidance_reconciled": false,
+    "shared_input_available": true,
+    "price_date": "2026-10-19",
+    "maximum_price_age_days": 7,
+    "weight_units": "decimal",
+    "price_currency": "USD",
+    "decision_scope": "Frozen historical research review, not a December 2026 trading recommendation"
+  },
+  "ai_review_status": "AI dossier identifies an unresolved block; human-reviewed interpretation retained",
+  "refresh_status": "REBUILD REQUIRED FOR CURRENT USE: capex outlook not reconciled; October values remain historical diagnostics.",
+  "frozen_valuation_diagnostics": {
+    "price": 92.03,
+    "price_to_base": 3.6829436425164452,
+    "price_to_high": 2.2464864826852096,
+    "model_implied_price_downside": {
+      "low": 0.9221677061816881,
+      "base": 0.7284780607403675,
+      "high": 0.5548604419801774
+    },
+    "fall_to_review_threshold": 0.782782448592294,
+    "reverse_dcf": {
+      "margin_shift": 0.5385633536557535,
+      "terminal_ebit_margin": 0.7970823684923168,
+      "terminal_ebit": 73.24662166954654,
+      "reproduced_price": 92.02999999999997,
+      "basis": "Uniform percentage-point EBIT margin uplift in all five forecast years; base revenue, capex, D&A, working capital, WACC, growth, ROIC and bridge fixed; diagnostic, not a fresh forecast"
+    },
+    "reinvestment_constraints": {
+      "terminal_growth": 0.03,
+      "terminal_roic": 0.12,
+      "terminal_reinvestment_fraction_of_nopat": 0.25,
+      "base_capex_to_revenue": [
+        0.22,
+        0.21,
+        0.2,
+        0.19,
+        0.18
+      ],
+      "terminal_gross_margin": 0.5
+    },
+    "funding_audit": {
+      "offering_included": {
+        "shares": 0.242105262,
+        "net_cash": 22.62
+      },
+      "diluted_claims_bn": 5.498105262,
+      "share_basis": "prospective claim estimate, not Q4 weighted-average diluted EPS shares",
+      "capex_2026_h2_bn": 7.5428500000000005,
+      "capex_2027_bn": 15.1459,
+      "2026_cash_capex_screen_bn": 15.15785,
+      "cash_capex_screen_limit": "H1 investing plus vendor-financing payments plus modeled H2 economic spending; not a fully reconciled gross-additions guidance comparison"
+    },
+    "refresh_disposition": "REBUILD REQUIRED FOR CURRENT USE. Existing funding inclusion confirmed; capital-spending guidance not reconciled. Preserve frozen October valuation as historical diagnostic.",
+    "not_claimed": [
+      "realized or guaranteed losses",
+      "unique market-implied operating plan",
+      "current fair value",
+      "completed guidance-consistent model rebuild"
+    ]
+  },
+  "input_hashes": {
+    "intel_inputs": "b331d197bf3b6d5adb54e1a837c04ac628eabc9e2ca450231099863c85188953",
+    "etf_prices": "6e3ea0aaf5d07a81e0453cadf71129ff85c60466c003ce21e1d661b1addfa9bc"
+  }
+}

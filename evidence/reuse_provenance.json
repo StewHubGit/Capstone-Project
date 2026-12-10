@@ -1,0 +1,37 @@
+[
+  {
+    "source": "Projects\\Meridian\\Project2_Final\\portfolio.py",
+    "copy": "components\\portfolio.py",
+    "sha256": "80aef6fa3495820c3129d72b0e843d83c3156de65a5345f7483902ab35fa863d"
+  },
+  {
+    "source": "Projects\\Meridian\\Project2_Final\\data\\prices.csv",
+    "copy": "data\\prices.csv",
+    "sha256": "6e3ea0aaf5d07a81e0453cadf71129ff85c60466c003ce21e1d661b1addfa9bc"
+  },
+  {
+    "source": "Projects\\Meridian\\Project2_Final\\results\\result.json",
+    "copy": "evidence\\meridian_frozen_result.json",
+    "sha256": "a07caf8a0c13aea0dbf59e4042185064960c39a5a8d1fdc72edd198858e47bb3"
+  },
+  {
+    "source": "Projects\\Meridian\\Project2_Final\\docs\\DATA_CARD.md",
+    "copy": "evidence\\meridian_original_data_card.md",
+    "sha256": "379be9751d0b6b373d9f2a71b2f3c8a94084ff7f6e50e425c47b24d44023937a"
+  },
+  {
+    "source": "Projects\\Meridian\\Project2_Final\\labs\\13_15_portfolio\\Lab_13_Meridian_Mandate.md",
+    "copy": "evidence\\original_meridian_mandate.md",
+    "sha256": "65bc63eedf903b49e133b039e92d61f99aee1905316d4bfc381de4b7103c7928"
+  },
+  {
+    "source": "Projects\\Intel\\Project1_Intel\\model.py",
+    "copy": "components/intel/model.py",
+    "sha256": "9f28cef0f17f32e4091122481db6c30f22cddcf6850cac121f314f3996c4d637"
+  },
+  {
+    "source": "Projects\\Intel\\Project1_Intel\\inputs.json",
+    "copy": "components/intel/inputs.json",
+    "sha256": "b331d197bf3b6d5adb54e1a837c04ac628eabc9e2ca450231099863c85188953"
+  }
+]

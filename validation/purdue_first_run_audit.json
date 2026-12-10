@@ -1,0 +1,29 @@
+{
+  "first_run_file": "ai\\runs\\20261210T043934796576Z.json",
+  "first_run_sha256": "c2b77d0178708f34d79170ef0aa21583f152b16f66edbbd7fd1ddbe822a7536d",
+  "actor": "OpenAI Codex verification; independent human disposition still pending",
+  "model": "gpt-oss:120b",
+  "version": "not exposed",
+  "guard_status": "GUARD REJECTED",
+  "citation_checks": [
+    {
+      "finding": 1,
+      "source_id": "I1",
+      "quote": "Conditional committee action: WATCH / DEFER. Causal DCF range $7–$41 per estimated diluted share, base reference $24.99, versus $92.03 observed close ...",
+      "exact_contiguous_match": false
+    },
+    {
+      "finding": 2,
+      "source_id": "M1",
+      "quote": "S6: No issuer above 8%. … The largest nonexempt company <= 8.0% … D is included … passes all five checkable rules … but the liquidity check cannot establish protection against a large calendar‑year loss.",
+      "exact_contiguous_match": false
+    },
+    {
+      "finding": 3,
+      "source_id": "E1",
+      "quote": "Capital spending: not reconciled; rebuild required … The model assumes $7.543bn H2 economic spending. Their simple sum is approximately $15.158bn, a diagnostic screen, not a reconciled gross‑additions total … Reconcile definitions, customer/partner funding, timing and growth‑linked capacity before replacing the forecast.",
+      "exact_contiguous_match": false
+    }
+  ],
+  "disposition": "Reject first response for decision use; preserve it; challenge and independently review correction"
+}

@@ -1,0 +1,50 @@
+{
+  "price": 92.03,
+  "price_to_base": 3.6829436425164452,
+  "price_to_high": 2.2464864826852096,
+  "model_implied_price_downside": {
+    "low": 0.9221677061816881,
+    "base": 0.7284780607403675,
+    "high": 0.5548604419801774
+  },
+  "fall_to_review_threshold": 0.782782448592294,
+  "reverse_dcf": {
+    "margin_shift": 0.5385633536557535,
+    "terminal_ebit_margin": 0.7970823684923168,
+    "terminal_ebit": 73.24662166954654,
+    "reproduced_price": 92.02999999999997,
+    "basis": "Uniform percentage-point EBIT margin uplift in all five forecast years; base revenue, capex, D&A, working capital, WACC, growth, ROIC and bridge fixed; diagnostic, not a fresh forecast"
+  },
+  "reinvestment_constraints": {
+    "terminal_growth": 0.03,
+    "terminal_roic": 0.12,
+    "terminal_reinvestment_fraction_of_nopat": 0.25,
+    "base_capex_to_revenue": [
+      0.22,
+      0.21,
+      0.2,
+      0.19,
+      0.18
+    ],
+    "terminal_gross_margin": 0.5
+  },
+  "funding_audit": {
+    "offering_included": {
+      "shares": 0.242105262,
+      "net_cash": 22.62
+    },
+    "diluted_claims_bn": 5.498105262,
+    "share_basis": "prospective claim estimate, not Q4 weighted-average diluted EPS shares",
+    "capex_2026_h2_bn": 7.5428500000000005,
+    "capex_2027_bn": 15.1459,
+    "2026_cash_capex_screen_bn": 15.15785,
+    "cash_capex_screen_limit": "H1 investing plus vendor-financing payments plus modeled H2 economic spending; not a fully reconciled gross-additions guidance comparison"
+  },
+  "refresh_disposition": "REBUILD REQUIRED FOR CURRENT USE. Existing funding inclusion confirmed; capital-spending guidance not reconciled. Preserve frozen October valuation as historical diagnostic.",
+  "not_claimed": [
+    "realized or guaranteed losses",
+    "unique market-implied operating plan",
+    "current fair value",
+    "completed guidance-consistent model rebuild"
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "ticker": "SGOV",
+    "source": "Yahoo Finance chart API",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGOV?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "history_url": "https://finance.yahoo.com/quote/SGOV/history/",
+    "downloaded_at_utc": "2026-10-22T17:39:32.611024+00:00",
+    "downloaded_date_indianapolis": "2026-10-22",
+    "sha256": "9902fa6e0d327378ba0228bae43656097dc34a57642bd2a9837388ac71f24091",
+    "field": "indicators.adjclose[0].adjclose",
+    "interval_downloaded": "1d",
+    "monthly_observations": 61,
+    "first_trading_date": "2021-09-30",
+    "last_trading_date": "2026-09-30"
+  },
+  {
+    "ticker": "IEF",
+    "source": "Yahoo Finance chart API",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IEF?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "history_url": "https://finance.yahoo.com/quote/IEF/history/",
+    "downloaded_at_utc": "2026-10-22T17:39:33.059956+00:00",
+    "downloaded_date_indianapolis": "2026-10-22",
+    "sha256": "1264aadd104fa9abc4fec67a83ff20c6fd54e8239cbf126f4ff765379d0b8de5",
+    "field": "indicators.adjclose[0].adjclose",
+    "interval_downloaded": "1d",
+    "monthly_observations": 61,
+    "first_trading_date": "2021-09-30",
+    "last_trading_date": "2026-09-30"
+  },
+  {
+    "ticker": "BND",
+    "source": "Yahoo Finance chart API",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BND?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "history_url": "https://finance.yahoo.com/quote/BND/history/",
+    "downloaded_at_utc": "2026-10-22T17:39:33.492377+00:00",
+    "downloaded_date_indianapolis": "2026-10-22",
+    "sha256": "dc012e1497802f4fb93240cefd5f74fad757fbf518d3df1afa0eff089044f4fa",
+    "field": "indicators.adjclose[0].adjclose",
+    "interval_downloaded": "1d",
+    "monthly_observations": 61,
+    "first_trading_date": "2021-09-30",
+    "last_trading_date": "2026-09-30"
+  },
+  {
+    "ticker": "VT",
+    "source": "Yahoo Finance chart API",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VT?period1=1630454400&period2=1790812800&interval=1d&events=div%2Csplits&includeAdjustedClose=true",
+    "history_url": "https://finance.yahoo.com/quote/VT/history/",
+    "downloaded_at_utc": "2026-10-22T17:39:33.927092+00:00",
+    "downloaded_date_indianapolis": "2026-10-22",
+    "sha256": "49790cc767697e24f3f151cfc0b632863cdbfbb30a266ce069df3ef4b9ffaeb1",
+    "field": "indicators.adjclose[0].adjclose",
+    "interval_downloaded": "1d",
+    "monthly_observations": 61,
+    "first_trading_date": "2021-09-30",
+    "last_trading_date": "2026-09-30"
+  }
+]
