@@ -1,0 +1,14 @@
+{
+  "human_author": "Sam Stewart",
+  "written_utc": "2026-12-10T05:38:23.583595+00:00",
+  "ai_closed_while_predicting": true,
+  "input_name": "nwc_ratio",
+  "old_value": 0.12,
+  "new_value": 0.1,
+  "units": "decimal fraction of annual revenue; not USD or percentage-point display",
+  "expected_finance_direction": "Increase, because cutting working capital from 12% to 10% of revenue means Intel has to tie up less cash as revenue grows. That raises free cash flow each year and in the terminal value. So I expect the base and high cases to go up.",
+  "expected_portfolio_direction": "Slight increase. The ceiling is the 0.50% loss budget divided by the low case's downside from the fixed $92.03 price, so only the low case matters here. As long as the low case still has revenue growing over the forecast, the lower working capital ratio lifts its value a little. That shrinks the downside and nudges the ceiling up from about 0.54%.",
+  "expected_action": "Hold. A two point change in working capital moves the values only a little. The saved $92.03 price is still far above the high case and the roughly $20 entry threshold, so every scenario still loses money.",
+  "reason_and_interface": "Lowering working capital from 12% to 10% of revenue means Intel ties up less cash as revenue grows. That raises free cash flow and nudges the low, base and high values per share up a little. The higher base value raises the entry threshold slightly. The higher low value shrinks the downside from $92.03, which lifts the position ceiling a bit above 0.54%. The admitted weight still stays at zero. The price is far above the threshold, and the other gates haven't changed. So the portfolio stays 65% SGOV and 35% VT, and the change stops at the admission gate.",
+  "as_of_state": "Frozen October 22 historical review; INTC price/valuation October 19, 2026; ETF endpoint September 30, acquired October 22. All other inputs held fixed."
+}
