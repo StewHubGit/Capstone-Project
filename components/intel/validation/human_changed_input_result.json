@@ -1,0 +1,102 @@
+{
+  "status": "EXECUTED; DIRECTION MATCH",
+  "executed_at_utc": "2026-10-20T02:30:52.474816+00:00",
+  "precommit_sha256": "f5660b6d0e3faad7df2ad1f843bb89788d714f17e6976270b3fdc65abb6b2c23",
+  "precommit_timestamp_utc": "2026-10-20T02:30:52.409460+00:00",
+  "record": {
+    "status": "SEALED BEFORE EXECUTION",
+    "prepared_at_utc": "2026-10-20T02:10:27.109342+00:00",
+    "ai_assisted_background_provided": true,
+    "background_disclosure": "At Sam's request, AI explained NWC definitions, baseline forecasts, model formulas, elapsed-period bridge and terminal convention before the human prediction. Sam then supplied the prediction and explicitly confirmed it was written by them with AI off. This discloses AI-assisted preparation separately from human prediction authorship.",
+    "prediction_author": "Sam Stewart (user)",
+    "ai_off_attestation": true,
+    "human_prediction_verbatim": "My prediction: NWC/revenue from 12% to 14%\n\nFCFF: lower every forecast year, but only slightly.\nThe model deducts the change in NWC, not the full balance, so each year\u2019s NWC investment rises from 12% to 14% of the revenue increase. That is about 1.17x the baseline amount. The bigger hit is the 2026 bridge.\nBecause the higher ratio also applies to the remaining 2026 estimate, the jump to the new balance level happens there. Revenue implied for 2026 is about $62.5B, so 2 points of revenue is up to about $1.25B more cash tied up. That lowers starting cash in the valuation. I expect this one time step up to matter more than the five forecast years combined.\n\nTerminal value: little to no change.\nTerminal reinvestment comes from growth and terminal ROIC, not the NWC ratio. So I don\u2019t expect the terminal value to move much.\n\nValue per share: down modestly.\nAbout $1.25B from the bridge plus about $0.45B in PV from the explicit years comes to roughly $1.7B of lost value. Spread across Intel\u2019s share count, that\u2019s a few tenths of a dollar. My estimate is about $24.5 to $24.7, down from $24.99.\n\nCommittee action: no change. Stay at watch/defer.\nA drop of well under 2% doesn\u2019t come close to the gap between roughly $25 of value and the $92.03 market price. The direction is negative, but it\u2019s too small to change the decision.\n\nOne caveat: this scenario only means less supplier and operating liability financing, with operating assets held at 44%. It isn\u2019t evidence that Intel is collecting from customers more slowly or building inventory, so I wouldn\u2019t read it as a view on how Intel actually operates.",
+    "test_input": "assumptions.nwc_ratio",
+    "old_value": 0.12,
+    "new_value": 0.14,
+    "units": "operating noncash NWC / annual revenue, fraction; 12% to 14%, +2 percentage points",
+    "other_independent_inputs": "all canonical independent inputs fixed; linked statements and elapsed H2 bridge recalculate",
+    "expected_annual_fcff_direction": "decrease",
+    "expected_per_share_direction": "decrease",
+    "expected_decision_effect": "No change. Stay at watch/defer.",
+    "human_reason": "My prediction: NWC/revenue from 12% to 14%\n\nFCFF: lower every forecast year, but only slightly.\nThe model deducts the change in NWC, not the full balance, so each year\u2019s NWC investment rises from 12% to 14% of the revenue increase. That is about 1.17x the baseline amount. The bigger hit is the 2026 bridge.\nBecause the higher ratio also applies to the remaining 2026 estimate, the jump to the new balance level happens there. Revenue implied for 2026 is about $62.5B, so 2 points of revenue is up to about $1.25B more cash tied up. That lowers starting cash in the valuation. I expect this one time step up to matter more than the five forecast years combined.\n\nTerminal value: little to no change.\nTerminal reinvestment comes from growth and terminal ROIC, not the NWC ratio. So I don\u2019t expect the terminal value to move much.\n\nValue per share: down modestly.\nAbout $1.25B from the bridge plus about $0.45B in PV from the explicit years comes to roughly $1.7B of lost value. Spread across Intel\u2019s share count, that\u2019s a few tenths of a dollar. My estimate is about $24.5 to $24.7, down from $24.99.\n\nCommittee action: no change. Stay at watch/defer.\nA drop of well under 2% doesn\u2019t come close to the gap between roughly $25 of value and the $92.03 market price. The direction is negative, but it\u2019s too small to change the decision.\n\nOne caveat: this scenario only means less supplier and operating liability financing, with operating assets held at 44%. It isn\u2019t evidence that Intel is collecting from customers more slowly or building inventory, so I wouldn\u2019t read it as a view on how Intel actually operates.",
+    "precommit_timestamp_utc": "2026-10-20T02:30:52.409460+00:00",
+    "precommit_sha256": null,
+    "actual_outputs": null,
+    "failure_diagnosis_or_no_change_reason": null,
+    "historical_record_note": "The September 29 OAT lock followed exploratory results and has no human AI-off authorship evidence. It is not used to satisfy this requirement.",
+    "ai_off_confirmation_verbatim": "Yes",
+    "ai_off_confirmation_context": "User answered the direct question whether they wrote this prediction themselves with AI off; prior AI-assisted background remains disclosed.",
+    "human_prediction_text_sha256": "081ca117bfc377e52f5bf7613493b86eb36131a99fe66be023c28d82096aba30",
+    "captured_at_utc": "2026-10-20T02:30:45.300597+00:00",
+    "expected_terminal_value_direction": "unchanged or negligible change",
+    "expected_value_per_share_range_usd": [
+      24.5,
+      24.7
+    ],
+    "expected_h2_extra_nwc_bn": 1.25,
+    "expected_explicit_pv_loss_approx_bn": 0.45,
+    "expected_total_value_loss_approx_bn": 1.7,
+    "inputs_sha256": "b331d197bf3b6d5adb54e1a837c04ac628eabc9e2ca450231099863c85188953",
+    "engine_sha256": "9f28cef0f17f32e4091122481db6c30f22cddcf6850cac121f314f3996c4d637",
+    "runner_sha256": "d8d4bd395ff17d2a772789ad77811c7d7f7dc774f67cae9328fb71ce1d7dbc19"
+  },
+  "actual_outputs": {
+    "old_value_per_share_usd": 24.98816407006398,
+    "new_value_per_share_usd": 24.681793743674174,
+    "per_share_direction": "decrease",
+    "annual_fcff": [
+      {
+        "year": 2027,
+        "old_fcff_bn": 3.6877999999999993,
+        "new_fcff_bn": 3.5608999999999984,
+        "change_fcff_bn": -0.1269000000000009,
+        "direction": "decrease"
+      },
+      {
+        "year": 2028,
+        "old_fcff_bn": 7.016416249999997,
+        "new_fcff_bn": 6.886211249999999,
+        "change_fcff_bn": -0.13020499999999835,
+        "direction": "decrease"
+      },
+      {
+        "year": 2029,
+        "old_fcff_bn": 10.425731925000001,
+        "new_fcff_bn": 10.306873874999999,
+        "change_fcff_bn": -0.11885805000000182,
+        "direction": "decrease"
+      },
+      {
+        "year": 2030,
+        "old_fcff_bn": 13.112599679875004,
+        "new_fcff_bn": 12.998677039375002,
+        "change_fcff_bn": -0.113922640500002,
+        "direction": "decrease"
+      },
+      {
+        "year": 2031,
+        "old_fcff_bn": 15.391382433405,
+        "new_fcff_bn": 15.293399804019996,
+        "change_fcff_bn": -0.0979826293850028,
+        "direction": "decrease"
+      }
+    ],
+    "old_terminal_value_bn": 195.92520561019217,
+    "new_terminal_value_bn": 195.92520561019217,
+    "old_terminal_fcff_bn": 13.763745694116,
+    "new_terminal_fcff_bn": 13.763745694116,
+    "h2_extra_nwc_bn": 1.25,
+    "equity_value_change_bn": -1.6844563036444526,
+    "per_share_change_usd": -0.306370326389807,
+    "per_share_percent_change": -0.012260617688069408,
+    "pv_explicit_fcff_change_bn": -0.4426953682396899,
+    "pv_remaining_2026_stub_change_bn": -0.4587939024377381,
+    "base_valuation_cash_bn": 48.88795265109891,
+    "changed_valuation_cash_bn": 48.10498561813188,
+    "decision_effect": "Watch/defer remains; no initiation at the dated price"
+  },
+  "expected_actual_direction_match": true,
+  "actual_inside_human_value_range": true,
+  "failure_diagnosis_or_no_change_reason": "Directions match the human precommit. Actual per-share direction reflects both operating cash investment and the elapsed-2026 cash bridge. Watch/defer remains because price exceeds revised value and operating evidence is still required. Terminal NOPAT, growth and ROIC are fixed, so total terminal reinvestment and terminal FCFF remain unchanged; only the working-capital/capex split changes. The 2026 step-up is split between elapsed cash in the equity bridge and remaining-stub FCFF, not charged twice."
+}

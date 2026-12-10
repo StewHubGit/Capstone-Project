@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "user": "Buy-side equity analyst group and portfolio manager; fund currently has no Intel position",
+    "horizon": "3-5 year investment decision; five explicit annual forecasts plus a remaining-2026 stub",
+    "security": "Intel Corporation, Nasdaq INTC common stock",
+    "valuation_date": "2026-10-19",
+    "market_close": 92.03,
+    "currency": "USD; financial statements and shares in billions; prices in dollars",
+    "share_basis": "Estimated prospective diluted claims, not GAAP loss-period weighted-average shares",
+    "prepared_date": "2026-10-19",
+    "forecast_years": [2027, 2028, 2029, 2030, 2031]
+  },
+  "sources": {
+    "K25": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm", "file": "intel_2025_10k.html", "as_of": "2025-12-27", "published": "2026-01-23", "locator": "Statements pp. 60-64; segment Note 3; Notes 5-7, 10 and 13"},
+    "Q26": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm", "file": "intel_q2_2026.html", "as_of": "2026-06-27", "published": "2026-07-24", "locator": "Statements pp. 3-8; Notes 2-6 and 10; Foundry MD&A p. 31"},
+    "OFFER": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526345221/d98483d424b5.htm", "file": "intel_offering.html", "as_of": "2026-08-10", "published": "2026-08-12", "locator": "Use of proceeds S-9 and capitalization S-10; full-option estimated net proceeds"},
+    "OPTION": {"url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm", "as_of": "2026-08-11", "published": "2026-08-12", "locator": "Item 8.01, option exercised in full"},
+    "PRICE": {"url": "https://stockanalysis.com/stocks/intc/history/", "file": "intc_prices.html", "as_of": "2026-10-19 16:00 EDT", "locator": "October 19 row, Close column; unadjusted common share close"},
+    "AMDPRICE": {"url": "https://stockanalysis.com/stocks/amd/history/", "file": "amd_prices.html", "as_of": "2026-10-19 16:00 EDT", "locator": "October 19 row, Close column"},
+    "AMDK": {"url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm", "file": "amd_2025_10k.html", "as_of": "2025-12-27", "published": "2026-02-04", "locator": "Annual statements; continuing operations EPS; equity and debt notes"},
+    "AMDQ": {"url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm", "file": "amd_q2_2026.html", "as_of": "2026-06-27", "published": "2026-08-05", "locator": "Statements pp. 3-6; 2026 and 2025 six-month columns"}
+  },
+  "history_2025": {
+    "revenue": 52.853, "cost_of_sales": 34.478, "gross_profit": 18.375,
+    "rd": 13.774, "sga": 4.624, "restructuring": 2.191, "ebit": -2.214,
+    "investment_gains": 0.514, "interest_and_other": 3.257, "pretax": 1.557,
+    "tax": 1.531, "net_income": 0.026, "nci_income": 0.293, "parent_income": -0.267,
+    "depreciation": 10.757, "amortization": 0.949, "cfo": 9.697,
+    "cfi": -14.821, "cff": 11.587, "cash_start": 8.249, "cash_restricted_end": 14.712,
+    "cash": 14.265, "restricted_cash": 0.447, "short_investments": 23.151,
+    "ar": 3.839, "inventory": 11.618, "other_ca": 10.815,
+    "ppe": 105.414, "equity_investments": 8.512, "goodwill": 23.912,
+    "intangibles": 2.772, "other_lta": 7.131, "assets": 211.429,
+    "ap": 9.882, "accrued_comp": 3.990, "short_debt": 2.499,
+    "tax_payable": 0.604, "other_cl": 14.600, "long_debt": 44.086,
+    "other_ltl": 9.408, "nci": 12.079, "equity": 114.281,
+    "capex_investing": 14.646, "capex_vendor_payments": 3.026,
+    "interest_expense": 1.091, "diluted_eps": -0.06
+  },
+  "june_2026": {
+    "cash": 12.874, "short_investments": 16.853, "ar": 4.033, "inventory": 12.492,
+    "other_ca": 10.961, "ppe": 105.741, "equity_investments": 8.410,
+    "goodwill": 20.465, "intangibles": 2.545, "other_lta": 8.065, "assets": 202.439,
+    "ap": 8.756, "accrued_comp": 3.748, "short_debt": 1.988,
+    "other_cl": 21.178, "long_debt": 48.549, "other_ltl": 15.077,
+    "nci": 15.601, "equity": 87.542,
+    "escrow_current": 8.800, "escrow_total": 15.570,
+    "restricted_current": 0.170, "restricted_long": 0.553,
+    "shares_outstanding": 5.043, "escrow_shares": 0.143, "employee_dilution": 0.070,
+    "h1_revenue": 29.705, "h1_ebit": -1.340, "h1_restructuring": 4.240,
+    "h1_escrow_loss": 13.619, "h1_net_income": -15.129,
+    "h1_depreciation": 5.891, "h1_amortization": 0.469,
+    "h1_cfo": 8.102, "h1_cfi": -0.669, "h1_cff": -8.548,
+    "h1_cash_restricted_start": 14.712, "h1_cash_restricted_end": 13.597,
+    "h1_2025_revenue": 25.526,
+    "h1_ccpg": 16.604, "h1_dcai": 11.314, "h1_external_foundry": 0.467,
+    "h1_other": 1.329, "h1_revenue_residual": -0.009
+  },
+  "offering": {"shares": 0.242105262, "net_cash": 22.620},
+  "assumptions": {
+    "tax": 0.25, "risk_free": 0.045, "beta": 1.3, "erp": 0.05,
+    "cost_debt": 0.06, "equity_weight": 0.85, "debt_weight": 0.15,
+    "terminal_growth": 0.03, "terminal_roic": 0.12,
+    "minimum_operating_cash": 5.0, "investment_haircut": 0.25,
+    "nci_value_multiplier": 1.0, "nci_income_share": 0.10, "finance_lease_claim_proxy": 0.133,
+    "annual_debt_repayment": 2.0,
+    "operating_ca_ratio": 0.44, "nwc_ratio": 0.12,
+    "base_2026_revenue": 62.5, "base_2026_ccpg": 35.0,
+    "base_2026_dcai": 24.0, "base_2026_external_foundry": 1.0,
+    "base_2026_other": 2.5, "h2_ebit_margin": 0.135,
+    "h2_gross_margin": 0.43, "h2_da_ratio": 0.18, "h2_capex_ratio": 0.23,
+    "annual_intangible_amortization": 0.4, "h2_intangible_amortization": 0.469,
+    "conditional_warrant_shares": 0.241, "conditional_warrant_strike": 20.0,
+    "initiate_margin_of_safety": 0.25
+  },
+  "cases": {
+    "low": {
+      "cause": "Server recovery fades and 18A yield progress stalls; external demand arrives late while capacity still needs cash",
+      "ccpg_growth": [0.0,0.01,0.02,0.02,0.02], "dcai_growth": [0.06,0.06,0.05,0.05,0.04],
+      "external_growth": [0.15,0.20,0.20,0.15,0.10], "other_growth": [0.02,0.02,0.02,0.02,0.02],
+      "ccpg_margin": [0.25,0.25,0.26,0.26,0.27], "dcai_margin": [0.28,0.28,0.29,0.30,0.30],
+      "foundry_ebit": [-8.0,-7.0,-6.0,-5.0,-4.0], "net_corporate_cost": [4.8,4.8,4.8,4.8,4.8],
+      "gross_margin": [0.38,0.39,0.40,0.41,0.42], "da_ratio": [0.18,0.18,0.18,0.17,0.17],
+      "capex_ratio": [0.25,0.24,0.23,0.22,0.21]
+    },
+    "base": {
+      "cause": "Moderate client growth, sustained server demand and gradually better yields reduce Foundry losses; external revenue grows from a small base",
+      "ccpg_growth": [0.04,0.04,0.03,0.03,0.02], "dcai_growth": [0.18,0.15,0.12,0.10,0.08],
+      "external_growth": [0.50,0.45,0.35,0.25,0.20], "other_growth": [0.05,0.05,0.05,0.05,0.05],
+      "ccpg_margin": [0.28,0.285,0.29,0.295,0.30], "dcai_margin": [0.35,0.36,0.37,0.38,0.38],
+      "foundry_ebit": [-6.0,-4.0,-2.0,-1.0,0.0], "net_corporate_cost": [4.5,4.6,4.7,4.8,5.0],
+      "gross_margin": [0.43,0.45,0.47,0.485,0.50], "da_ratio": [0.18,0.175,0.17,0.165,0.16],
+      "capex_ratio": [0.22,0.21,0.20,0.19,0.18]
+    },
+    "high": {
+      "cause": "Server share and pricing hold, client launches succeed and committed external orders lift factory utilization; capital discipline persists",
+      "ccpg_growth": [0.07,0.06,0.05,0.04,0.03], "dcai_growth": [0.25,0.22,0.18,0.14,0.10],
+      "external_growth": [0.80,0.70,0.60,0.40,0.30], "other_growth": [0.07,0.07,0.06,0.05,0.05],
+      "ccpg_margin": [0.30,0.31,0.32,0.33,0.33], "dcai_margin": [0.38,0.40,0.42,0.43,0.43],
+      "foundry_ebit": [-4.0,-1.0,1.0,3.0,4.0], "net_corporate_cost": [4.5,4.6,4.8,5.0,5.2],
+      "gross_margin": [0.45,0.48,0.50,0.52,0.53], "da_ratio": [0.18,0.175,0.17,0.165,0.16],
+      "capex_ratio": [0.22,0.21,0.20,0.19,0.18]
+    }
+  },
+  "amd": {"price": 538.05, "basic_shares": 1.632, "diluted_claim_shares": 1.659, "cash": 13.111, "debt": 3.226,
+    "fy2025_revenue": 34.639, "h12026_revenue": 21.789, "h12025_revenue": 15.123,
+    "fy2025_continuing_eps": 2.61, "h12026_continuing_eps": 2.22, "h12025_continuing_eps": 0.91},
+  "partner_challenges": [
+    {
+      "challenger": "Pete Meixner (assigned partner)",
+      "lab_date": "Week 5 exercise; generated October 19, 2026",
+      "authorship": "AI-generated fresh-eyes exercise under course instructions clarified by Sam Stewart; partner name supplied by Sam; not a quotation or a claim of Pete's personal words",
+      "driver": "Gross capex / revenue: base 22%, 21%, 20%, 19%, 18% in 2027-2031",
+      "challenge": "Does the forecast assume Intel can reduce capital intensity while improving manufacturing competitiveness and expanding external Foundry demand? Test gross capex five percentage points higher in every year, keeping product demand, operating margins, D&A, WACC and the equity bridge fixed.",
+      "response": "Accept the challenge. The Capex_overrun test raises the path to 27%, 26%, 25%, 24%, 23%. Value falls from $24.99 to $22.29 per diluted share. Keep the lower spending base path conditional on funded customer commitments and actual cash conversion; do not treat cost cutting alone as proof of sustainable free cash flow. This finite-period test still assumes terminal ROIC of 12%, so Week 6 separately challenges persistent capital inefficiency. Watch/defer is unchanged; the existing combined Foundry/funding stress changes the action to do not initiate.",
+      "evidence_that_changes_it": "Gross economic additions including vendor-financed spending; node yields and utilization; committed external customer volumes excluding Altera reclassification; and filings showing spending consistent with positive FCFF. Capex more than three percentage points above base triggers a model rebuild.",
+      "scenario_key": "Capex_overrun"
+    },
+    {
+      "challenger": "Pete Meixner (assigned partner)",
+      "lab_date": "Week 6 exercise; generated October 19, 2026",
+      "authorship": "AI-generated fresh-eyes exercise under course instructions clarified by Sam Stewart; partner name supplied by Sam; not a quotation or a claim of Pete's personal words",
+      "driver": "Terminal incremental ROIC: 12%; terminal growth: 3%; base WACC: 10.025%",
+      "challenge": "About 78% of base enterprise value comes from the terminal period. Why assume 12% incremental ROIC when Foundry is still recovering? Hold the five-year operating forecast, WACC and growth fixed, but test persistent terminal ROIC of 6% so growth requires twice as much reinvestment.",
+      "response": "Accept the challenge and add Persistent_low_terminal_returns as an explicit stress. Required reinvestment rises from $4.588bn to $9.176bn, terminal FCFF falls from $13.764bn to $9.176bn, and value falls from $24.99 to $17.75 per diluted share. Retain 12% only as a conditional recovery assumption, not a demonstrated return. The lower-return test reinforces watch/defer and the need for evidence before initiating; do not average the two outputs or silently change terminal growth to preserve value.",
+      "evidence_that_changes_it": "Sustained after-tax operating returns on incremental invested capital measured on a consistent gross-capex, subsidy and minority-ownership basis; mature-node utilization and yields; and external contracts that support adequate returns after reinvestment. Failure to improve returns invalidates the 12% base terminal assumption.",
+      "scenario_key": "Persistent_low_terminal_returns"
+    }
+  ]
+}

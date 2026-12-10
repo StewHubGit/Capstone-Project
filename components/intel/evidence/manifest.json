@@ -1,0 +1,44 @@
+[
+  {
+    "file": "amd_2025_10k.html",
+    "bytes": 2174698,
+    "sha256": "08bbc9f105f7055d3dd8f194f2d169c0eff0b01b4b9c171686c63b164ca1993b",
+    "retrieved": "2026-10-19"
+  },
+  {
+    "file": "amd_prices.html",
+    "bytes": 114663,
+    "sha256": "3f02b2c03784096b5be6a02f0a7dfb7910eff49a738077f19d03f3eb1a9a41dc",
+    "retrieved": "2026-10-19"
+  },
+  {
+    "file": "amd_q2_2026.html",
+    "bytes": 1348708,
+    "sha256": "9a14437cf85be7234831472de6d3473eead9b021ee6d0654928db3c8689fbf0f",
+    "retrieved": "2026-10-19"
+  },
+  {
+    "file": "intc_prices.html",
+    "bytes": 113949,
+    "sha256": "8281f1e5a0ed56acb23d237ffef32fd5f33a7d91796e6f981ee09ef9a1ab920a",
+    "retrieved": "2026-10-19"
+  },
+  {
+    "file": "intel_2025_10k.html",
+    "bytes": 3320826,
+    "sha256": "8eb4f3a1df7f75a5bfd7ed461d788fc1a7a9abdae57b3a20dcb23521a3e70571",
+    "retrieved": "2026-10-19"
+  },
+  {
+    "file": "intel_offering.html",
+    "bytes": 328232,
+    "sha256": "dd1cc8104dedd13435783adc0898404dc75d5d415d1916c881d05de18301263f",
+    "retrieved": "2026-10-19"
+  },
+  {
+    "file": "intel_q2_2026.html",
+    "bytes": 1716789,
+    "sha256": "766bbc471bda828759d97693ab939211834b912cfd9edbf207a987e431ee604c",
+    "retrieved": "2026-10-19"
+  }
+]

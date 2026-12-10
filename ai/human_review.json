@@ -1,0 +1,21 @@
+{
+  "run_file": "20261210T044727312692Z.json",
+  "run_sha256": "f3698ef84ca1ebf8989385729878a9e7cc4713fa950c5f0b70702a9f8256ec5b",
+  "reviewer": "Sam Stewart",
+  "reviewed_utc": "2026-12-10T05:02:58.548721+00:00",
+  "review_date_local": "2026-12-10",
+  "timezone": "America/Indianapolis",
+  "human_verified_quotes_and_interpretation": true,
+  "accepts_all_model_claims": false,
+  "disposition": "Retain BLOCK, $0 Intel/live and REVISE/DEFER system use. Accept the capex-reconciliation need, historical-only valuation boundary, lower-price insufficiency and current reserve pass. Reject the invented formal INITIATE requirement and the premise of an actual 2% stock trade. Qualify capex as unreconciled rather than irreproducible/wholly unsupported, and S9 as undefined rather than broken. Future turnover/liquidity remain unverified, not demonstrated failures. Reconsider only after a separately refreshed price/results/claims/capex packet, revised threshold, supported cash conversion/two quarters of execution, approved universe/risk rules, clarified S9, actual-weight portfolio checks and verified AI interpretation. Preserve the October packet.",
+  "verbatim_review_batches": [
+    "I'd keep the block and leave Intel at $0. At the price we saved, the stock was above even our best case, so the model loses money in every scenario. The rest of the packet just adds things that aren't ready yet. None of it shows a rule was broken.",
+    "What I accept. We need to reconcile capex. The source backs this up. Until the spending numbers are matched against what Intel has actually said, the old $7 to $41 range should be shown as an October snapshot, not a current valuation. A lower price alone doesn't reopen the case. The source says that directly. The reserve passes. We hold 65% in reserve, well above the minimum.",
+    "What I qualify or reject. The \"formal INITIATE\" requirement. I reject it. The source never asks for one, and the model made it up. Changing a label wouldn't fix anything. What would fix it is better evidence. The capex finding. I qualify it. The model calls the forecast \"unsupported,\" but it's really just unreconciled. The numbers are reproducible; we just haven't shown they line up with Intel's guidance. Different spending measures won't match exactly, and they don't have to. We just need to explain the gaps. The S9 finding. I qualify it. The source calls S9 a promise we can't test as written. It's undefined, not broken. The committee has to decide how losses get measured and what happens if the limit is crossed. No loss budget can guarantee a yearly limit on its own. The 2% Intel position. I reject the premise. 2% is only a proposed ceiling. We actually own zero Intel, and at the saved price the most we could hold is about 0.54%. Turnover and liquidity for a future trade haven't been checked yet, but nothing has failed.",
+    "What would change my decision. I'd want an updated packet with a current price, Intel's newer results, an updated share count and a spending forecast that's been matched to guidance. The October version should stay as is, for the record. After that, all of these would have to be true: The price is at or below the new entry threshold.Intel is turning profit into real cash.\nIntel shows two straight quarters of solid execution.\nThe committee approves adding individual stocks and sets the risk rules.\nThe committee defines S9.\nSomeone runs the portfolio checks at the actual weight we'd buy.\nA person verifies the AI review.\n\nA cheaper stock alone wouldn't do it, and neither would a new recommendation label."
+  ],
+  "completion_confirmation_verbatim": "That should be enough right?",
+  "authorship": "Sam authored the review in chat after viewing the source/model review packet. Codex transcribed and organized it; no claim this was AI-off.",
+  "status": "COMPLETED WITH QUALIFICATIONS; BLOCK RETAINED",
+  "meaning_of_verification_flag": "Human reviewed and disposed of the interpretation; false claims are explicitly rejected, not certified as true."
+}

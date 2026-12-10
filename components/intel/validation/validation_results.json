@@ -1,0 +1,687 @@
+{
+  "executed_at_utc": "2026-10-20T02:32:11.407184+00:00",
+  "independent_source_definition": {
+    "status": "PASS",
+    "source": "Q26 / Notes 5 and statements pp. 5-6",
+    "raw_html_sha256": "766bbc471bda828759d97693ab939211834b912cfd9edbf207a987e431ee604c",
+    "method": "Independent inline-XBRL concepts, consolidated instant contexts, explicit scaling; no shared table parser",
+    "facts": [
+      {
+        "concept": "CashAndCashEquivalentsAtCarryingValue",
+        "date": "2026-06-27",
+        "unit": "USD billions after XBRL scale conversion",
+        "value": 12.874,
+        "context": "c-6"
+      },
+      {
+        "concept": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+        "date": "2026-06-27",
+        "unit": "USD billions after XBRL scale conversion",
+        "value": 16.853,
+        "context": "c-6"
+      }
+    ],
+    "unrestricted_liquidity_bn": 29.727000000000004,
+    "definition": "Cash + liquid short-term investments = 29.727; exclude 0.723 restricted cash in other assets; do not substitute 13.597 cash-flow cash for 12.874 balance-sheet unrestricted cash."
+  },
+  "known_answer": {
+    "training_reconciliation": "PASS against previously captured answers; original weekly-starter key provenance pending",
+    "original_published_key_verified": false,
+    "reference": "../../Lab_09_Pro_Forma.md, Known-answer proof",
+    "training_code_sha256": "9e430469e8a4fd2bd9ba6c9a85dd06d4def0f32c65250d2e09d03b140031ed13",
+    "reconciliation": [
+      [
+        "2026",
+        "revenue",
+        18323.0,
+        18322.982,
+        "PASS at published-display precision"
+      ],
+      [
+        "2026",
+        "operating_income",
+        844.2,
+        844.16292,
+        "PASS at published-display precision"
+      ],
+      [
+        "2026",
+        "net_income",
+        413.6,
+        413.61299,
+        "PASS at published-display precision"
+      ],
+      [
+        "2026",
+        "fcfe",
+        211.4,
+        211.44144,
+        "PASS at published-display precision"
+      ],
+      [
+        "2026",
+        "cash",
+        101.8,
+        101.84144,
+        "PASS at published-display precision"
+      ],
+      [
+        "2030",
+        "revenue",
+        19678.3,
+        19678.28594,
+        "PASS at published-display precision"
+      ],
+      [
+        "2030",
+        "operating_income",
+        971.4,
+        971.39738,
+        "PASS at published-display precision"
+      ],
+      [
+        "2030",
+        "net_income",
+        527.5,
+        527.48854,
+        "PASS at published-display precision"
+      ],
+      [
+        "2030",
+        "fcfe",
+        342.3,
+        342.28138,
+        "PASS at published-display precision"
+      ],
+      [
+        "2030",
+        "cash",
+        719.8,
+        719.75869,
+        "PASS at published-display precision"
+      ],
+      [
+        "value",
+        "equity_value",
+        5237.34,
+        5237.34,
+        "PASS"
+      ],
+      [
+        "value",
+        "per_share",
+        291.75,
+        291.75,
+        "PASS"
+      ]
+    ],
+    "synthetic_fcff_known_answer": {
+      "status": "PASS",
+      "independent_math": "10 / 0.10 = 100 USD bn EV",
+      "engine_ev_bn": 99.99999999999997,
+      "limitation": "Synthetic exact case supplements, but does not authenticate, the original weekly-starter answer key."
+    }
+  },
+  "ai_directional_changed_input": {
+    "status": "PASS",
+    "author": "AI, not human AI-off",
+    "precommit_sha256": "6b039ba00ae9fda6cd1917ebe6cf8929c8ed1ec2a498948c0b27490e940d3882",
+    "hash_convention": "SHA256 of UTF-8 text with LF newlines, as printed before execution; original precommit retained",
+    "precommit_file_sha256": "8748b85cc076d058b99a02c84140ab1d4b34cce2a0ed38236518859ece4419c9",
+    "precommit_timestamp": "2026-10-20T02:10:26.752038+00:00",
+    "execution_started_utc": "2026-10-20T02:32:11.639195+00:00",
+    "old_input": 0.25,
+    "new_input": 0.4,
+    "units": "fraction of disclosed strategic equity investment book value; 25% to 40%, +15 percentage points",
+    "expected": {
+      "enterprise_value": "unchanged",
+      "annual_fcff": "unchanged",
+      "parent_equity_value": "decrease",
+      "per_share_value": "decrease"
+    },
+    "actual": {
+      "enterprise_value": "unchanged",
+      "annual_fcff": "unchanged",
+      "parent_equity_value": "decrease",
+      "per_share_value": "decrease"
+    },
+    "old_per_share_usd": 24.98816407006398,
+    "new_per_share_usd": 24.758721391198076,
+    "equity_delta_bn": -1.2615000000000123,
+    "decision_effect": "Watch/defer unchanged",
+    "failure_diagnosis_or_no_change_reason": "No failure. Operating FCFF and EV do not change because the haircut applies only to a nonoperating asset in the equity bridge."
+  },
+  "dcf_boundary_monotonicity_bridge": {
+    "status": "PASS",
+    "checks": [
+      [
+        "low",
+        "PASS",
+        "WACC up => value down; growth up => value up where terminal ROIC exceeds WACC; every EV bridge reconciles"
+      ],
+      [
+        "base",
+        "PASS",
+        "WACC up => value down; growth up => value up where terminal ROIC exceeds WACC; every EV bridge reconciles"
+      ],
+      [
+        "high",
+        "PASS",
+        "WACC up => value down; growth up => value up where terminal ROIC exceeds WACC; every EV bridge reconciles"
+      ],
+      [
+        "WACC = g",
+        "PASS: refused",
+        "Require 0 <= growth < WACC and growth < positive terminal ROIC"
+      ],
+      [
+        "WACC below g",
+        "PASS: refused",
+        "Require 0 <= growth < WACC and growth < positive terminal ROIC"
+      ],
+      [
+        "negative g",
+        "PASS: refused",
+        "Require 0 <= growth < WACC and growth < positive terminal ROIC"
+      ],
+      [
+        "g = ROIC",
+        "PASS: refused",
+        "Require 0 <= growth < WACC and growth < positive terminal ROIC"
+      ],
+      [
+        "Nonpositive terminal earnings",
+        "PASS: refused",
+        "Nonpositive terminal NOPAT: select a recovery path or explicit liquidation method"
+      ],
+      [
+        "Highest-risk silent failure: omitted NCI deduction",
+        "PASS: detected",
+        "Independent EV-to-equity ledger: 153.125319484 != 137.387556361; gap 15.737763122"
+      ]
+    ],
+    "grid": [
+      [
+        "low",
+        0.08,
+        0.02,
+        11.296372853839983
+      ],
+      [
+        "low",
+        0.09,
+        0.02,
+        8.743285996847755
+      ],
+      [
+        "low",
+        0.10025,
+        0.02,
+        6.806357747394394
+      ],
+      [
+        "low",
+        0.11,
+        0.02,
+        5.388912616954346
+      ],
+      [
+        "low",
+        0.12,
+        0.02,
+        4.23567844404509
+      ],
+      [
+        "low",
+        0.08,
+        0.025,
+        11.866175800048286
+      ],
+      [
+        "low",
+        0.09,
+        0.025,
+        9.058889001508213
+      ],
+      [
+        "low",
+        0.10025,
+        0.025,
+        6.975226519289644
+      ],
+      [
+        "low",
+        0.11,
+        0.025,
+        5.47489560951242
+      ],
+      [
+        "low",
+        0.12,
+        0.025,
+        4.269165105223102
+      ],
+      [
+        "low",
+        0.08,
+        0.03,
+        12.541851809810144
+      ],
+      [
+        "low",
+        0.09,
+        0.03,
+        9.420667479333758
+      ],
+      [
+        "low",
+        0.10025,
+        0.03,
+        7.162906000099248
+      ],
+      [
+        "low",
+        0.11,
+        0.03,
+        5.567241343519797
+      ],
+      [
+        "low",
+        0.12,
+        0.03,
+        4.3026517664011195
+      ],
+      [
+        "low",
+        0.08,
+        0.035,
+        13.358691904310051
+      ],
+      [
+        "low",
+        0.09,
+        0.035,
+        9.841214741187603
+      ],
+      [
+        "low",
+        0.10025,
+        0.035,
+        7.373720490723046
+      ],
+      [
+        "low",
+        0.11,
+        0.035,
+        5.667222367266327
+      ],
+      [
+        "low",
+        0.12,
+        0.035,
+        4.3361384275791375
+      ],
+      [
+        "low",
+        0.08,
+        0.04,
+        14.369632615324786
+      ],
+      [
+        "low",
+        0.09,
+        0.04,
+        10.338161422278219
+      ],
+      [
+        "low",
+        0.10025,
+        0.04,
+        7.613429744641748
+      ],
+      [
+        "low",
+        0.11,
+        0.04,
+        5.776474814267549
+      ],
+      [
+        "low",
+        0.12,
+        0.04,
+        4.36962508875715
+      ],
+      [
+        "base",
+        0.08,
+        0.02,
+        34.51893207172427
+      ],
+      [
+        "base",
+        0.09,
+        0.02,
+        28.662942183896984
+      ],
+      [
+        "base",
+        0.10025,
+        0.02,
+        24.189432544946627
+      ],
+      [
+        "base",
+        0.11,
+        0.02,
+        20.891198647390922
+      ],
+      [
+        "base",
+        0.12,
+        0.02,
+        18.186483325133967
+      ],
+      [
+        "base",
+        0.08,
+        0.025,
+        35.79539205375665
+      ],
+      [
+        "base",
+        0.09,
+        0.025,
+        29.369949068187434
+      ],
+      [
+        "base",
+        0.10025,
+        0.025,
+        24.567728640067987
+      ],
+      [
+        "base",
+        0.11,
+        0.025,
+        21.08381584929575
+      ],
+      [
+        "base",
+        0.12,
+        0.025,
+        18.26149940430669
+      ],
+      [
+        "base",
+        0.08,
+        0.03,
+        37.30902653567636
+      ],
+      [
+        "base",
+        0.09,
+        0.03,
+        30.180397228166033
+      ],
+      [
+        "base",
+        0.10025,
+        0.03,
+        24.98816407006398
+      ],
+      [
+        "base",
+        0.11,
+        0.03,
+        21.290686724141537
+      ],
+      [
+        "base",
+        0.12,
+        0.03,
+        18.336515483479417
+      ],
+      [
+        "base",
+        0.08,
+        0.035,
+        39.13889368411248
+      ],
+      [
+        "base",
+        0.09,
+        0.035,
+        31.122497920838615
+      ],
+      [
+        "base",
+        0.10025,
+        0.035,
+        25.460426038354054
+      ],
+      [
+        "base",
+        0.11,
+        0.035,
+        21.514662006516478
+      ],
+      [
+        "base",
+        0.12,
+        0.035,
+        18.411531562652144
+      ],
+      [
+        "base",
+        0.08,
+        0.04,
+        41.403580749008675
+      ],
+      [
+        "base",
+        0.09,
+        0.04,
+        32.23574690601338
+      ],
+      [
+        "base",
+        0.10025,
+        0.04,
+        25.99741741754255
+      ],
+      [
+        "base",
+        0.11,
+        0.04,
+        21.759406926605383
+      ],
+      [
+        "base",
+        0.12,
+        0.04,
+        18.486547641824867
+      ],
+      [
+        "high",
+        0.08,
+        0.02,
+        55.769355681030525
+      ],
+      [
+        "high",
+        0.09,
+        0.02,
+        46.67720415111807
+      ],
+      [
+        "high",
+        0.10025,
+        0.02,
+        39.7281563730783
+      ],
+      [
+        "high",
+        0.11,
+        0.02,
+        34.602094440594165
+      ],
+      [
+        "high",
+        0.12,
+        0.02,
+        30.396180499930647
+      ],
+      [
+        "high",
+        0.08,
+        0.025,
+        57.74787390705025
+      ],
+      [
+        "high",
+        0.09,
+        0.025,
+        47.773067731786576
+      ],
+      [
+        "high",
+        0.10025,
+        0.025,
+        40.31451687757135
+      ],
+      [
+        "high",
+        0.11,
+        0.025,
+        34.900651896353054
+      ],
+      [
+        "high",
+        0.12,
+        0.025,
+        30.512455731412206
+      ],
+      [
+        "high",
+        0.08,
+        0.03,
+        60.09401358409818
+      ],
+      [
+        "high",
+        0.09,
+        0.03,
+        49.02926571553277
+      ],
+      [
+        "high",
+        0.10025,
+        0.03,
+        40.966193524564275
+      ],
+      [
+        "high",
+        0.11,
+        0.03,
+        35.2213026038381
+      ],
+      [
+        "high",
+        0.12,
+        0.03,
+        30.628730962893783
+      ],
+      [
+        "high",
+        0.08,
+        0.035,
+        62.93031519585032
+      ],
+      [
+        "high",
+        0.09,
+        0.035,
+        50.489525666832364
+      ],
+      [
+        "high",
+        0.10025,
+        0.035,
+        41.698201519229436
+      ],
+      [
+        "high",
+        0.11,
+        0.035,
+        35.56846521339453
+      ],
+      [
+        "high",
+        0.12,
+        0.035,
+        30.74500619437535
+      ],
+      [
+        "high",
+        0.08,
+        0.04,
+        66.44058946782083
+      ],
+      [
+        "high",
+        0.09,
+        0.04,
+        52.21506617595141
+      ],
+      [
+        "high",
+        0.10025,
+        0.04,
+        42.530540367211394
+      ],
+      [
+        "high",
+        0.11,
+        0.04,
+        35.94782084689481
+      ],
+      [
+        "high",
+        0.12,
+        0.04,
+        30.861281425856927
+      ]
+    ],
+    "economic_qualification": "Growth monotonicity is conditional on incremental returns. At 6% ROIC below a 10.025% WACC, growth can destroy value; do not force a universally increasing-growth rule."
+  },
+  "peer_policy_definition": {
+    "status": "PASS with explicit qualifications",
+    "policy_date": "2026-09-10",
+    "policy_file": "SamStewart\\Intel-research\\Intel_2026-09-10_peer_PE.md",
+    "policy_sha256": "c9fb831160585cdf57d9b4bb53405aa5454b5767b4ea7ac20759827a4b8a4039",
+    "calculation_date": "2026-10-19",
+    "price_basis": "same-date unadjusted USD close",
+    "ev_definition": "price x estimated diluted claims + borrowing/finance claims + NCI - unrestricted cash/short-term investments; operating leases remain operating; no strategic-investment deduction in either raw comp EV",
+    "equity_multiple": "price / LTM reported continuing diluted EPS; Intel NM due to losses",
+    "qualifications": [
+      "AMD is fabless vs Intel integrated manufacturing",
+      "LTM EPS sums period ratios with different share denominators",
+      "Altera/AMD disposal/acquisition perimeters differ",
+      "AMD weighted Q2 diluted shares are a current-claim proxy",
+      "Intel finance-lease claim is a disclosed-basis reserve, not an October liability fact",
+      "Qualified peers are contextual; no mechanical averaging"
+    ]
+  },
+  "human_record_status": {
+    "status": "COMPLETE; precommit integrity and independent replay PASS",
+    "precommit_sha256": "f5660b6d0e3faad7df2ad1f843bb89788d714f17e6976270b3fdc65abb6b2c23",
+    "precommit_timestamp_utc": "2026-10-20T02:30:52.409460+00:00",
+    "first_execution_utc": "2026-10-20T02:30:52.474816+00:00",
+    "actual_value_per_share_usd": 24.681793743674174,
+    "inside_human_range": true,
+    "direction_match": true,
+    "decision_effect": "Watch/defer remains; no initiation at the dated price"
+  },
+  "engine_sha256": "9f28cef0f17f32e4091122481db6c30f22cddcf6850cac121f314f3996c4d637",
+  "inputs_sha256": "b331d197bf3b6d5adb54e1a837c04ac628eabc9e2ca450231099863c85188953"
+}

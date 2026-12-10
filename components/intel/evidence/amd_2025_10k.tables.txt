@@ -1,0 +1,781 @@
+☒ | ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934.
+For the fiscal year ended December 27 , 2025
+OR
+☐ | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934.
+For the transition period from to
+Delaware | 94-1692300
+(State or other jurisdiction of incorporation or organization) | (I.R.S. Employer Identification No.)
+(Title of each class) | (Trading symbol) | (Name of each exchange on which registered)
+Common Stock, $0.01 par value per share | AMD | The NASDAQ Global Select Market
+Large accelerated filer | ☑ | Accelerated filer | ☐ | Non-accelerated filer | ☐ | Smaller reporting company | ☐ | Emerging growth company | ☐
+PART I | 1
+ITEM 1. | Business | 1
+ITEM 1A. | Risk Factors | 14
+ITEM 1B. | Unresolved Staff Comments | 42
+ITEM 1C. | Cybersecurity | 42
+ITEM 2. | Properties | 44
+ITEM 3. | Legal Proceedings | 44
+ITEM 4. | Mine Safety Disclosures | 44
+PART II | 45
+ITEM 5. | Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities | 45
+ITEM 6. | [Reserved] | 46
+ITEM 7. | Management’s Discussion and Analysis of Financial Condition and Results of Operations | 47
+ITEM 7A. | Quantitative and Qualitative Disclosure About Market Risk | 57
+ITEM 8. | Financial Statements and Supplementary Data | 58
+ITEM 9. | Changes in and Disagreements with Accountants on Accounting and Financial Disclosure | 95
+ITEM 9A. | Controls and Procedures | 95
+ITEM 9B. | Other Information | 96
+ITEM 9C. | Disclosures Regarding Foreign Jurisdictions that Prevent Inspections | 96
+PART III | 97
+ITEM 10. | Directors, Executive Officers and Corporate Governance | 97
+ITEM 11. | Executive Compensation | 97
+ITEM 12. | Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters | 97
+ITEM 13. | Certain Relationships and Related Transactions and Director Independence | 97
+ITEM 14. | Principal Accountant Fees and Services | 97
+PART IV | 98
+ITEM 15. | Exhibits and Financial Statement Schedules | 98
+ITEM 16. | Form 10-K Summary | 105
+SIGNATURES . | 106
+Base Period | Years Ended
+Company / Index | 12/26/2020 | 12/25/2021 | 12/31/2022 | 12/30/2023 | 12/28/2024 | 12/27/2025
+Advanced Micro Devices, Inc. | $100 | $ | 159 | $ | 71 | $ | 161 | $ | 136 | $ | 234
+S&P 500 Index | $100 | $ | 129 | $ | 107 | $ | 135 | $ | 171 | $ | 201
+S&P 500 Semiconductors Index | $100 | $ | 153 | $ | 96 | $ | 201 | $ | 383 | $ | 547
+Year Ended
+December 27, 2025 | December 28, 2024
+(In millions)
+Net revenue:
+Data Center | $ | 16,635 | $ | 12,579
+Client and Gaming
+Client | 10,640 | 7,054
+Gaming | 3,910 | 2,595
+Total Client and Gaming | 14,550 | 9,649
+Embedded | 3,454 | 3,557
+Total net revenue | $ | 34,639 | $ | 25,785
+Cost of sales and operating expenses:
+Data Center | $ | 13,032 | $ | 9,097
+Client and Gaming | 11,695 | 8,462
+Embedded | 2,211 | 2,136
+All other | 4,007 | 4,190
+Total cost of sales and operating expenses | $ | 30,945 | $ | 23,885
+Operating income (loss):
+Data Center | $ | 3,603 | $ | 3,482
+Client and Gaming | 2,855 | 1,187
+Embedded | 1,243 | 1,421
+All other | (4,007) | (4,190)
+Total operating income | $ | 3,694 | $ | 1,900
+December 27, 2025 | December 28, 2024
+(In millions, except for percentages)
+Net revenue | $ | 34,639 | $ | 25,785
+Cost of sales | 16,456 | 12,114
+Amortization of acquisition-related intangibles | 1,031 | 946
+Gross profit | 17,152 | 12,725
+Gross margin | 50 | % | 49 | %
+Research and development | 8,091 | 6,456
+Marketing, general and administrative | 4,144 | 2,735
+Amortization of acquisition-related intangibles | 1,223 | 1,448
+Interest expense | (131) | (92)
+Other income (expense), net | 577 | 181
+Income tax provision (benefit) | (103) | 381
+Income from discontinued operations, net of tax | 66 | —
+December 27, 2025 | December 28, 2024
+(In millions)
+Net cash provided by (used in):
+Net cash provided by operating activities of continuing operations | $ | 6,493 | $ | 3,041
+Net cash provided by operating activities of discontinued operations | 1,216 | —
+Operating activities | 7,709 | 3,041
+Net cash (used in) provided by investing activities of continuing operations | (6,851) | (1,101)
+Net cash provided by investing activities of discontinued operations | 1,318 | —
+Investing activities | (5,533) | (1,101)
+Financing activities | (431) | (2,062)
+Net increase (decrease) in cash, cash equivalents and restricted cash | $ | 1,745 | $ | (122)
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions, except per share amounts)
+Net revenue | $ | 34,639 | $ | 25,785 | $ | 22,680
+Cost of sales | 16,456 | 12,114 | 11,278
+Amortization of acquisition-related intangibles | 1,031 | 946 | 942
+Total cost of sales | 17,487 | 13,060 | 12,220
+Gross profit | 17,152 | 12,725 | 10,460
+Research and development | 8,091 | 6,456 | 5,872
+Marketing, general and administrative | 4,144 | 2,735 | 2,318
+Amortization of acquisition-related intangibles | 1,223 | 1,448 | 1,869
+Restructuring charges | — | 186 | —
+Total operating expenses | 13,458 | 10,825 | 10,059
+Operating income | 3,694 | 1,900 | 401
+Interest expense | ( 131 ) | ( 92 ) | ( 106 )
+Other income (expense), net | 577 | 181 | 197
+Income from continuing operations before income taxes and equity income | 4,140 | 1,989 | 492
+Income tax provision (benefit) | ( 103 ) | 381 | ( 346 )
+Equity income in investee | 26 | 33 | 16
+Income from continuing operations, net of tax | 4,269 | 1,641 | 854
+Income from discontinued operations, net of tax | 66 | — | —
+Net income | $ | 4,335 | $ | 1,641 | $ | 854
+Earnings per share
+Earnings from continuing operations - basic | $ | 2.63 | $ | 1.01 | $ | 0.53
+Earnings from discontinued operations - basic | 0.04 | — | —
+Basic earnings per share | $ | 2.67 | $ | 1.01 | $ | 0.53
+Earnings from continuing operations - diluted | $ | 2.61 | $ | 1.00 | $ | 0.53
+Earnings from discontinued operations - diluted | 0.04 | — | —
+Diluted earnings per share | $ | 2.65 | $ | 1.00 | $ | 0.53
+Shares used in per share calculation
+Basic | 1,624 | 1,620 | 1,614
+Diluted | 1,636 | 1,637 | 1,625
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Net income | $ | 4,335 | $ | 1,641 | $ | 854
+Other comprehensive income (loss), net of tax
+Net change in unrealized gains (losses) on cash flow hedges | 66 | ( 59 ) | 31
+Total comprehensive income | $ | 4,401 | $ | 1,582 | $ | 885
+December 27, 2025 | December 28, 2024
+(In millions, except par value amounts)
+ASSETS
+Current assets:
+Cash and cash equivalents | $ | 5,539 | $ | 3,787
+Short-term investments | 5,013 | 1,345
+Accounts receivable, net | 6,315 | 6,192
+Inventories | 7,920 | 5,734
+Prepaid expenses and other current assets | 2,160 | 1,991
+Total current assets | 26,947 | 19,049
+Property and equipment, net | 2,312 | 1,802
+Goodwill | 25,126 | 24,839
+Acquisition-related intangibles, net | 16,705 | 18,930
+Deferred tax assets, net | 384 | 688
+Other non-current assets | 5,452 | 3,918
+Total assets | $ | 76,926 | $ | 69,226
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current liabilities:
+Accounts payable | $ | 2,929 | $ | 2,466
+Accrued liabilities | 5,250 | 4,260
+Current portion of long-term debt, net | 874 | —
+Other current liabilities | 402 | 555
+Total current liabilities | 9,455 | 7,281
+Long-term debt, net of current portion | 2,348 | 1,721
+Long-term operating lease liabilities | 625 | 491
+Deferred tax liabilities | 313 | 349
+Other long-term liabilities | 1,186 | 1,816
+Commitments and contingencies (see Note 12)
+Stockholders’ equity:
+Capital stock:
+Common stock, par value $ 0.01 ; shares authorized: 4,000 ; shares issued: 1,695 and 1,680 ; shares outstanding: 1,630 and 1,622 | 17 | 17
+Additional paid-in capital | 63,365 | 61,362
+Treasury stock, at cost (shares held: 65 and 58 ) | ( 7,079 ) | ( 6,106 )
+Retained earnings | 6,699 | 2,364
+Accumulated other comprehensive loss | ( 3 ) | ( 69 )
+Total stockholders’ equity | 62,999 | 57,568
+Total liabilities and stockholders’ equity | $ | 76,926 | $ | 69,226
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Capital stock
+Common stock
+Balance, beginning of period | $ | 17 | $ | 17 | $ | 16
+Common stock issued under employee equity plans | — | — | 1
+Balance, end of period | $ | 17 | $ | 17 | $ | 17
+Additional paid-in capital
+Balance, beginning of period | $ | 61,362 | $ | 59,676 | $ | 58,005
+Common stock issued under employee equity plans | 285 | 279 | 273
+Stock-based compensation | 1,638 | 1,407 | 1,384
+Issuance of common stock to settle convertible debt | — | — | 1
+Reissuance of treasury stock | 80 | — | —
+Issuance of common stock warrants | — | — | 13
+Balance, end of period | $ | 63,365 | $ | 61,362 | $ | 59,676
+Treasury stock
+Balance, beginning of period | $ | ( 6,106 ) | $ | ( 4,514 ) | $ | ( 3,099 )
+Repurchases of common stock | ( 1,316 ) | ( 862 ) | ( 985 )
+Reissuance of treasury stock | 968 | — | —
+Common stock repurchases for tax withholding on employee equity plans | ( 625 ) | ( 730 ) | ( 430 )
+Balance, end of period | $ | ( 7,079 ) | $ | ( 6,106 ) | $ | ( 4,514 )
+Retained earnings (accumulated deficit)
+Balance, beginning of period | $ | 2,364 | $ | 723 | $ | ( 131 )
+Net income | 4,335 | 1,641 | 854
+Balance, end of period | $ | 6,699 | $ | 2,364 | $ | 723
+Accumulated other comprehensive loss
+Balance, beginning of period | $ | ( 69 ) | $ | ( 10 ) | $ | ( 41 )
+Other comprehensive income (loss) | 66 | ( 59 ) | 31
+Balance, end of period | $ | ( 3 ) | $ | ( 69 ) | $ | ( 10 )
+Total stockholders' equity | $ | 62,999 | $ | 57,568 | $ | 55,892
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Cash flows from operating activities:
+Net income | $ | 4,335 | $ | 1,641 | $ | 854
+Income from discontinued operations, net of tax | ( 66 ) | — | —
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization | 750 | 671 | 642
+Amortization of acquisition-related intangibles | 2,254 | 2,393 | 2,811
+Stock-based compensation | 1,638 | 1,407 | 1,384
+(Gains) losses on long-term investments, net | ( 341 ) | — | ( 1 )
+Deferred income taxes | 248 | ( 1,163 ) | ( 1,019 )
+Inventory loss at (recovery from) contract manufacturer | ( 67 ) | 65 | —
+Other | 120 | 125 | 45
+Changes in operating assets and liabilities:
+Accounts receivable, net | ( 121 ) | ( 1,865 ) | ( 1,339 )
+Inventories | ( 2,189 ) | ( 1,458 ) | ( 580 )
+Prepaid expenses and other assets | ( 11 ) | 339 | ( 390 )
+Accounts payable | 410 | 3 | ( 519 )
+Accrued and other liabilities | ( 467 ) | 883 | ( 221 )
+Net cash provided by operating activities of continuing operations | 6,493 | 3,041 | 1,667
+Net cash provided by operating activities of discontinued operations | 1,216 | — | —
+Net cash provided by operating activities | 7,709 | 3,041 | 1,667
+Cash flows from investing activities:
+Purchases of property and equipment | ( 974 ) | ( 636 ) | ( 546 )
+Purchases of short-term investments | ( 5,470 ) | ( 1,493 ) | ( 3,722 )
+Proceeds from maturity of short-term investments | 1,765 | 1,416 | 2,687
+Proceeds from sale of short-term investments | 80 | 616 | 300
+Acquisitions, net of cash acquired | ( 1,760 ) | ( 548 ) | ( 131 )
+Related party loan and equity method investment | — | ( 117 ) | —
+Purchases of long-term investments | ( 502 ) | ( 341 ) | ( 11 )
+Other | 10 | 2 | —
+Net cash used in investing activities of continuing operations | ( 6,851 ) | ( 1,101 ) | ( 1,423 )
+Proceeds from divestiture, net of cash divested | 1,356 | — | —
+Purchases of property and equipment | ( 38 ) | — | —
+Net cash provided by investing activities of discontinued operations | 1,318 | — | —
+Net cash used in investing activities | ( 5,533 ) | ( 1,101 ) | ( 1,423 )
+Cash flows from financing activities:
+Proceeds from debt and commercial paper issuance, net of issuance costs | 2,441 | — | —
+Repayment of debt and commercial paper | ( 950 ) | ( 750 ) | —
+Proceeds from sales of common stock through employee equity plans | 285 | 279 | 268
+Repurchases of common stock | ( 1,316 ) | ( 862 ) | ( 985 )
+Stock repurchases for tax withholding on employee equity plans | ( 607 ) | ( 728 ) | ( 427 )
+Settlement of contingent consideration liability | ( 284 ) | — | —
+Other | — | ( 1 ) | ( 2 )
+Net cash used in financing activities | ( 431 ) | ( 2,062 ) | ( 1,146 )
+Net increase (decrease) in cash, cash equivalents and restricted cash | 1,745 | ( 122 ) | ( 902 )
+Cash, cash equivalents and restricted cash at beginning of year | 3,811 | 3,933 | 4,835
+Cash, cash equivalents and restricted cash at end of year | $ | 5,556 | $ | 3,811 | $ | 3,933
+Advanced Micro Devices, Inc. Consolidated Statements of Cash Flows
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Supplemental cash flow information:
+Cash paid during the year for:
+Interest | $ | 91 | $ | 72 | $ | 84
+Income taxes, net of refund | $ | 884 | $ | 1,386 | $ | 523
+Non-cash investing and financing activities:
+Purchases of property and equipment, accrued but not paid | $ | 129 | $ | 144 | $ | 106
+Reissuance of treasury stock for acquisition | $ | 860 | $ | — | $ | —
+Reissuance of treasury stock to settle contingent consideration liability from acquisition | $ | 188 | $ | — | $ | —
+Non-cash consideration and earn-out receivable from divestiture | $ | 486 | $ | — | $ | —
+Non-cash activities for leases:
+Operating lease right-of-use assets acquired by assuming related liabilities | $ | 285 | $ | 102 | $ | 273
+Reconciliation of cash, cash equivalents, and restricted cash
+Cash and cash equivalents | $ | 5,539 | $ | 3,787 | $ | 3,933
+Restricted cash included in Prepaid expenses and other current assets | 17 | 24 | —
+Total cash, cash equivalents, and restricted cash | $ | 5,556 | $ | 3,811 | $ | 3,933
+Inventories | December 27, 2025 | December 28, 2024
+(In millions)
+Raw materials | $ | 909 | $ | 351
+Work in process | 4,768 | 4,289
+Finished goods | 2,243 | 1,094
+Total inventories | $ | 7,920 | $ | 5,734
+Property and Equipment, net | December 27, 2025 | December 28, 2024
+(In millions)
+Land, building and leasehold improvements | $ | 967 | $ | 853
+Equipment | 3,453 | 2,798
+Construction in progress | 508 | 324
+Property and equipment, gross | 4,928 | 3,975
+Accumulated depreciation | ( 2,616 ) | ( 2,173 )
+Total property and equipment, net | $ | 2,312 | $ | 1,802
+Accrued Liabilities | December 27, 2025 | December 28, 2024
+(In millions)
+Accrued marketing programs | $ | 1,454 | $ | 1,063
+Accrued compensation and benefits | 1,645 | 1,174
+Customer-related liabilities | 1,194 | 1,349
+Other accrued expenses and liabilities | 957 | 674
+Total accrued liabilities | $ | 5,250 | $ | 4,260
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Net revenue:
+Data Center | $ | 16,635 | $ | 12,579 | $ | 6,496
+Client and Gaming
+Client | 10,640 | 7,054 | 4,651
+Gaming | 3,910 | 2,595 | 6,212
+Total Client and Gaming | 14,550 | 9,649 | 10,863
+Embedded | 3,454 | 3,557 | 5,321
+Total net revenue | $ | 34,639 | $ | 25,785 | $ | 22,680
+Cost of sales and operating expenses:
+Data Center | $ | 13,032 | $ | 9,097 | $ | 5,229
+Client and Gaming | 11,695 | 8,462 | 9,938
+Embedded | 2,211 | 2,136 | 2,693
+All Other | 4,007 | 4,190 | 4,419
+Total cost of sales and operating expenses | $ | 30,945 | $ | 23,885 | $ | 22,279
+Operating income (loss):
+Data Center | $ | 3,603 | $ | 3,482 | $ | 1,267
+Client and Gaming | 2,855 | 1,187 | 925
+Embedded | 1,243 | 1,421 | 2,628
+All Other | ( 4,007 ) | ( 4,190 ) | ( 4,419 )
+Total operating income | $ | 3,694 | $ | 1,900 | $ | 401
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Operating loss:
+Amortization of acquisition-related intangibles | $ | 2,254 | $ | 2,394 | $ | 2,811
+Stock-based compensation expense | 1,638 | 1,407 | 1,384
+Acquisition-related and other costs | 228 | 186 | 258
+Restructuring charges | — | 186 | —
+Inventory loss at (recovery from) contract manufacturer | ( 67 ) | 65 | —
+Licensing gain | ( 67 ) | ( 48 ) | ( 34 )
+Other expense | 21 | — | —
+Total operating loss | $ | 4,007 | $ | 4,190 | $ | 4,419
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+United States | $ | 11,363 | $ | 8,693 | $ | 7,837
+China (including Hong Kong) | 7,751 | 6,231 | 3,417
+Taiwan | 5,186 | 3,301 | 1,841
+Singapore | 4,284 | 3,614 | 2,231
+Other regions | 6,055 | 3,946 | 7,354
+Total sales to external customers | $ | 34,639 | $ | 25,785 | $ | 22,680
+December 27, 2025 | December 28, 2024
+(In millions)
+United States | $ | 1,717 | $ | 1,312
+Singapore | 157 | 140
+Canada | 142 | 104
+Other countries | 296 | 246
+Total property and equipment, net | $ | 2,312 | $ | 1,802
+Cash paid on Acquisition Date | $ | 3,188
+Fair value of 8,335,849 shares (1) issued on Acquisition Date | 860
+Fair value of contingent consideration (2) on Acquisition Date | 361
+Total purchase consideration | $ | 4,409
+Cash and cash equivalents | $ | 1,500
+Assets held for sale | 5,965
+Other assets | 81
+Total assets acquired | 7,546
+Liabilities held for sale | 3,221
+Other liabilities | 124
+Total liabilities assumed | 3,345
+Fair value of net assets acquired | 4,201
+Goodwill | 208
+Total purchase consideration | $ | 4,409
+Initial valuation of contingent consideration liability on Acquisition Date | $ | 361
+Change in fair value | 121
+Settlement in October 2025 | ( 482 )
+Contingent consideration liability, December 27, 2025 | $ | —
+Before segment change | After segment change
+(in millions) | Data Center | Embedded | Client | Gaming | Client and Gaming | Total
+December 28, 2024 | $ | 3,403 | $ | 21,072 | $ | 126 | $ | 238 | $ | — | $ | 24,839
+Reassignment due to segment change | — | — | (126) | (238) | 364 | —
+Acquisitions | 287 | — | — | — | — | 287
+December 27, 2025 | $ | 3,690 | $ | 21,072 | $ | — | $ | — | $ | 364 | $ | 25,126
+December 27, 2025 | December 28, 2024
+Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount | Gross Carrying Amount | Accumulated Amortization | Net Carrying Amount
+(In millions) | (In millions)
+Developed technology | $ | 13,599 | $ | ( 3,560 ) | $ | 10,039 | $ | 13,408 | $ | ( 2,529 ) | $ | 10,879
+Customer relationships | 12,324 | ( 6,267 ) | 6,057 | 12,324 | ( 5,124 ) | 7,200
+Product trademarks | 914 | ( 305 ) | 609 | 914 | ( 225 ) | 689
+Acquisition-related intangible assets subject to amortization | 26,837 | ( 10,132 ) | 16,705 | 26,646 | ( 7,878 ) | 18,768
+In-process research and development (IPR&D) not subject to amortization | — | — | — | 162 | — | 162
+Total acquisition-related intangible assets, net | $ | 26,837 | $ | ( 10,132 ) | $ | 16,705 | $ | 26,808 | $ | ( 7,878 ) | $ | 18,930
+Fiscal Year | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 and thereafter | Total
+(In millions)
+Future annual amortization | $ | 2,153 | $ | 2,036 | $ | 1,923 | $ | 1,691 | $ | 1,454 | $ | 7,448 | $ | 16,705
+December 27, 2025 | December 28, 2024
+(In millions) | Level 1 | Level 2 | Level 3 | Total | Level 1 | Level 2 | Level 3 | Total
+Cash equivalents
+Money market funds | $ | 620 | $ | — | $ | — | $ | 620 | $ | 1,496 | $ | — | $ | — | $ | 1,496
+Corporate debt securities | — | 1,869 | — | 1,869 | — | 806 | — | 806
+U.S. government and agency securities | 1,148 | 300 | — | 1,448 | 130 | — | — | 130
+Non-U.S. government and agency securities | — | 245 | — | 245 | — | 116 | — | 116
+Time deposits and certificates of deposits | — | 173 | — | 173 | — | 107 | — | 107
+Short-term investments
+Corporate debt securities | — | 3,107 | — | 3,107 | — | 814 | — | 814
+U.S. government and agency securities | 901 | 718 | — | 1,619 | 332 | 82 | — | 414
+Non-U.S. government and agency securities | — | 256 | — | 256 | — | 79 | — | 79
+Time deposits and certificates of deposits | — | 10 | — | 10 | — | 10 | — | 10
+Asset-backed and mortgage-backed securities | — | 22 | — | 22 | — | 28 | — | 28
+Other non-current assets
+Long-term investments | 198 | — | 202 | 400 | — | — | 25 | 25
+Deferred compensation plan investments | 257 | — | — | 257 | 197 | — | — | 197
+Total assets measured at fair value | $ | 3,124 | $ | 6,700 | $ | 202 | $ | 10,026 | $ | 2,155 | $ | 2,042 | $ | 25 | $ | 4,222
+December 27, 2025 | December 28, 2024
+Cost/ Amortized Cost | Gross Unrealized Gains | Gross Unrealized Losses | Estimated Fair Value | Cost/ Amortized Cost | Gross Unrealized Gains | Gross Unrealized Losses | Estimated Fair Value
+(in millions) | (in millions)
+Money market funds | $ | 620 | $ | — | $ | — | $ | 620 | $ | 1,496 | $ | — | $ | — | $ | 1,496
+Corporate debt securities | 4,974 | 2 | — | 4,976 | 1,621 | — | ( 1 ) | 1,620
+U.S. government and agency securities | 3,065 | 2 | — | 3,067 | 544 | — | — | 544
+Non-U.S. government and agency securities | 501 | — | — | 501 | 195 | — | — | 195
+Time deposits and certificates of deposits | 183 | — | — | 183 | 117 | — | — | 117
+Asset-backed and mortgage-backed securities | 23 | — | ( 1 ) | 22 | 30 | — | ( 2 ) | 28
+$ | 9,366 | $ | 4 | $ | ( 1 ) | $ | 9,369 | $ | 4,003 | $ | — | $ | ( 3 ) | $ | 4,000
+December 27, 2025 | December 28, 2024
+Amortized Cost | Fair Value | Amortized Cost | Fair Value
+(In millions) | (In millions)
+Due within 1 year | $ | 6,528 | $ | 6,528 | $ | 2,073 | $ | 2,073
+Due in 1 year through 5 years | 2,195 | 2,199 | 406 | 405
+Due in 5 years and later | 23 | 22 | 27 | 26
+$ | 8,746 | $ | 8,749 | $ | 2,506 | $ | 2,504
+December 27, 2025 | December 28, 2024
+Carrying Amount | Estimated Fair Value | Carrying Amount | Estimated Fair Value
+(In millions) | (In millions)
+Current portion of long-term debt, net | $ | 874 | $ | 879 | $ | — | $ | —
+Long-term debt, net of current portion | $ | 2,348 | $ | 2,246 | $ | 1,721 | $ | 1,543
+December 27, 2025 | December 28, 2024
+(In millions)
+4.212% Senior Notes Due 2026 (4.212% Notes) | $ | 875 | $ | —
+4.319% Senior Notes Due 2028 (4.319% Notes) | 625 | —
+2.375% Senior Notes Due 2030 (2.375% Notes) | 750 | 750
+3.924% Senior Notes Due 2032 (3.924% Notes) | 500 | 500
+4.393% Senior Notes Due 2052 (4.393% Notes) | 500 | 500
+Total debt (principal amount) | 3,250 | 1,750
+Unamortized debt discount and issuance costs | ( 28 ) | ( 29 )
+Total debt (net) | 3,222 | 1,721
+Less: current portion of long-term debt and related unamortized debt issuance costs | ( 874 ) | —
+Total long-term debt | $ | 2,348 | $ | 1,721
+Fiscal Year | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 and thereafter | Total
+(In millions)
+Term Debt (Principal only) | $ | 875 | $ | — | $ | 625 | $ | — | $ | 750 | $ | 1,000 | $ | 3,250
+December 27, 2025 | December 28, 2024
+Weighted-average remaining lease term in years – operating leases | 6.95 | 7.28
+Weighted-average discount rate – operating leases | 4.74 | % | 4.63 | %
+Fiscal Year | 2026 | 2027 | 2028 | 2029 | 2031 | 2031 and thereafter | Total
+(In millions)
+Minimum lease payments | $ | 192 | $ | 149 | $ | 120 | $ | 113 | $ | 100 | $ | 263 | $ | 937
+Less: interest | ( 153 )
+Present value of net minimum lease payments | 784
+Less: current portion | 159
+Total long-term operating lease liabilities | $ | 625
+Fiscal Year | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 and thereafter | Total
+(In millions)
+Unconditional commitments | $ | 8,498 | $ | 1,099 | $ | 1,216 | $ | 1,197 | $ | 156 | $ | — | $ | 12,166
+December 27, 2025 | December 28, 2024
+(In millions)
+Beginning balance | $ | 188 | $ | 85
+Provisions during the period | 358 | 213
+Settlements during the period | ( 238 ) | ( 110 )
+Ending balance | $ | 308 | $ | 188
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions, except per share amounts)
+Numerator
+Income from continuing operations | $ | 4,269 | $ | 1,641 | $ | 854
+Income from discontinued operations | 66 | — | —
+Net income | $ | 4,335 | $ | 1,641 | $ | 854
+Denominator
+Basic weighted average shares | 1,624 | 1,620 | 1,614
+Potentially dilutive shares from employee equity plans | 12 | 17 | 11
+Diluted weighted average shares | 1,636 | 1,637 | 1,625
+Earnings per share:
+Earnings per share from continuing operations - basic | $ | 2.63 | $ | 1.01 | $ | 0.53
+Earnings per share from discontinued operations - basic | 0.04 | — | —
+Basic earnings per share | $ | 2.67 | $ | 1.01 | $ | 0.53
+Earnings per share from continuing operations - diluted | $ | 2.61 | $ | 1.00 | $ | 0.53
+Earnings per share from discontinued operations - diluted | 0.04 | — | —
+Diluted earnings per share | $ | 2.65 | $ | 1.00 | $ | 0.53
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Balance, beginning of period | 1,622 | 1,616 | 1,612
+Common stock issued in the acquisition of ZT Systems | 9 | — | —
+Common stock issued under employee equity plans | 15 | 17 | 17
+Repurchases of common stock | ( 12 ) | ( 6 ) | ( 10 )
+Common stock repurchases for tax withholding on equity awards | ( 4 ) | ( 5 ) | ( 4 )
+Issuance of common stock upon warrant exercise | — | — | 1
+Balance, end of period | 1,630 | 1,622 | 1,616
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Cost of sales | $ | 26 | $ | 21 | $ | 30
+Research and development | 1,287 | 1,079 | 1,002
+Marketing, general, and administrative | 325 | 307 | 352
+Total stock-based compensation expense before income taxes | 1,638 | 1,407 | 1,384
+Income tax benefit | ( 293 ) | ( 251 ) | ( 249 )
+Total stock-based compensation expense, net of income taxes | $ | 1,345 | $ | 1,156 | $ | 1,135
+December 27, 2025 | December 28, 2024 | December 30, 2023
+Expected volatility | 52.25 | % | 54.34 | % | 52.36 % - 52.42 %
+Risk-free interest rate | 3.82 | % | 3.80 | % | 3.93 % - 4.11 %
+Expected dividends | — | % | — | % | — | %
+Expected life (in years) | 4.97 | 4.98 | 4.96 - 5.04
+Outstanding Number of Shares | Weighted- Average Exercise Price | Aggregate Intrinsic Value | Weighted-Average Remaining Contractual Life (in years)
+(In millions, except share price)
+Balance as of December 28, 2024 | 2 | $ | 89.73
+Granted | — | $ | 177.51
+Forfeited | — | $ | 110.30
+Exercised | — | $ | 43.04
+Balance as of December 27, 2025 | 2 | $ | 117.60 | $ | 77 | 4.17
+Exercisable December 27, 2025 | 1 | $ | 98.94 | $ | 58 | 3.06
+Number of Shares | Weighted- Average Grant Date Fair Value
+(In millions)
+Unvested shares as of December 28, 2024 | 30 | $ | 116.77
+Granted | 16 | $ | 158.26
+Forfeited | ( 2 ) | $ | 120.12
+Vested | ( 11 ) | $ | 113.34
+Unvested shares as of December 27, 2025 | 33 | $ | 138.14
+December 27, 2025 | December 28, 2024 | December 30, 2023
+Expected volatility | 50.74 % - 51.77 % | 52.68 % - 53.19 % | 51.12 % - 56.22 %
+Risk-free interest rate | 3.70 %- 4.22 % | 3.82 % - 4.41 % | 4.30 %- 4.36 %
+Expected dividends | — | % | — | % | — | %
+Expected term (in years) | 3.00 | 2.48 - 3.00 | 2.17 - 3.00
+Number of Shares | Weighted-Average Grant Date Fair Value
+(In millions)
+Unvested shares as of December 28, 2024 | 2 | $ | 139.31
+Granted | 1 | $ | 263.71
+Forfeited | — | $ | 142.51
+Vested | ( 1 ) | $ | 120.06
+Unvested shares as of December 27, 2025 | 2 | $ | 180.93
+December 27, 2025 | December 28, 2024 | December 30, 2023
+Expected volatility | 56.47 % - 56.79 % | 48.14 % - 49.38 % | 45.74 % - 49.40 %
+Risk-free interest rate | 3.79 % - 4.28 % | 4.42 % - 5.41 % | 5.13 % - 5.46 %
+Expected dividends | — | % | — | % | — | %
+Expected term (in years) | 0.50 | 0.50 | 0.50
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+U.S. | $ | 4,588 | $ | 2,369 | $ | 454
+Non-U.S. | ( 422 ) | ( 347 ) | 54
+Total pre-tax income including equity income in investee | $ | 4,166 | $ | 2,022 | $ | 508
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Current:
+U.S. federal | $ | ( 493 ) | $ | 1,338 | $ | 496
+U.S. state and local | 32 | 64 | 27
+Non-U.S. | 106 | 142 | 150
+Total | ( 355 ) | 1,544 | 673
+Deferred:
+U.S. federal | 308 | ( 311 ) | ( 860 )
+U.S. state and local | ( 16 ) | 6 | ( 29 )
+Non-U.S. | ( 40 ) | ( 858 ) | ( 130 )
+Total | 252 | ( 1,163 ) | ( 1,019 )
+Income tax provision (benefit) | $ | ( 103 ) | $ | 381 | $ | ( 346 )
+Year Ended
+December 27, 2025
+Amount | Percentage
+(In millions)
+Statutory federal income tax expense at 21% | $ | 875 | 21.0 | %
+State taxes, net of federal benefit* | 8 | 0.2 | %
+Foreign tax effects
+Canada
+Scientific Research and Experimental Development investment tax credits | ( 55 ) | ( 1.3 ) | %
+Valuation allowance | 51 | 1.2 | %
+Other | 25 | 0.6 | %
+Singapore
+Development and expansion incentive | 70 | 1.7 | %
+Other | 31 | 0.7 | %
+Other foreign jurisdictions | 43 | 1.0 | %
+Effect of changes in tax laws or rates enacted in the current period | ( 18 ) | ( 0.4 ) | %
+Effect of cross-border tax laws
+Global Intangible Low-Taxed Income (GILTI) | 157 | 3.8 | %
+Foreign-Derived Intangible Income (FDII) deduction | ( 195 ) | ( 4.7 ) | %
+Other | ( 27 ) | ( 0.6 ) | %
+Tax credits
+Research credits | ( 211 ) | ( 5.1 ) | %
+Other tax credits | ( 31 ) | ( 0.7 ) | %
+Nontaxable or nondeductible items
+Stock-based and non-deductible employee compensation | ( 88 ) | ( 2.1 ) | %
+Tax effect from post-acquisition transaction | 47 | 1.1 | %
+Other | 8 | 0.2 | %
+Changes in unrecognized tax benefits (including interest and penalties) | ( 793 ) | ( 19.0 ) | %
+Income tax (benefit) | $ | ( 103 ) | ( 2.5 ) | %
+December 28, 2024 | December 30, 2023
+(in millions)
+Statutory federal income tax expense at 21% | $ | 425 | $ | 107
+Tax effect from intercompany integration transaction | 373 | —
+Foreign rate detriment (benefit) | 153 | ( 11 )
+Interest and penalty | 136 | 53
+State income taxes, net of federal benefit | 22 | ( 2 )
+Foreign-Derived Intangible Income (FDII) deduction | ( 275 ) | ( 185 )
+Research credits | ( 232 ) | ( 169 )
+GILTI and other foreign inclusion | ( 133 ) | ( 138 )
+Stock-based and non-deductible compensation | ( 101 ) | ( 17 )
+Other | 13 | 16
+Income tax provision (benefit) | $ | 381 | $ | ( 346 )
+December 27, 2025 | December 28, 2024
+(In millions)
+Deferred tax assets:
+Capitalized R&D | $ | 2,556 | $ | 2,892
+Net operating loss carryovers | 61 | 962
+Accruals and reserves not currently deductible | 727 | 829
+Federal and state tax credit carryovers | 709 | 679
+Foreign R&D and investment tax credits | 631 | 579
+Employee benefits not currently deductible | 402 | 334
+Lease liability | 231 | 182
+Foreign tax credits | 91 | 77
+Other | 85 | 111
+Total deferred tax assets | 5,493 | 6,645
+Less: valuation allowance | ( 1,338 ) | ( 2,136 )
+Total deferred tax assets, net of valuation allowance | 4,155 | 4,509
+Deferred tax liabilities:
+Acquired intangibles | ( 3,227 ) | ( 3,614 )
+GILTI | ( 348 ) | ( 222 )
+Right-of-use assets | ( 228 ) | ( 182 )
+Depreciation | ( 101 ) | ( 75 )
+Other | ( 180 ) | ( 77 )
+Total deferred tax liabilities | ( 4,084 ) | ( 4,170 )
+Net deferred tax assets | $ | 71 | $ | 339
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Balance at beginning of year | $ | 2,136 | $ | 2,124 | $ | 2,078
+Charges to income tax expense and other accounts | ( 798 ) | 9 | 41
+Acquisition-related | — | 3 | 5
+Balance at end of year | $ | 1,338 | $ | 2,136 | $ | 2,124
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Balance at beginning of year | $ | 1,498 | $ | 1,463 | $ | 1,361
+Increases for tax positions taken in the current year | 50 | 57 | 53
+Increases for tax positions taken in prior years | 10 | 24 | 57
+Decreases for tax positions taken in prior years | ( 4 ) | ( 18 ) | ( 8 )
+Decreases for settlements with taxing authorities | ( 685 ) | — | —
+Decreases for lapses in statutes of limitation | ( 63 ) | ( 28 ) | —
+Balance at end of year | $ | 806 | $ | 1,498 | $ | 1,463
+Year Ended
+December 27, 2025
+Cash paid for income taxes, net of refunds: | (In millions)
+Federal | $ | 578
+State | 149
+Foreign | 157
+Total cash paid for income taxes, net of refunds | $ | 884
+Year Ended
+December 27, 2025 | December 28, 2024 | December 30, 2023
+(In millions)
+Interest income | $ | 215 | $ | 182 | $ | 206
+Gains (losses) on long-term investments, net | 366 | ( 2 ) | 1
+Other income (expense) | ( 4 ) | 1 | ( 10 )
+Other income (expense), net | $ | 577 | $ | 181 | $ | 197
+Inventory Valuation
+Description of the Matter | At December 27, 2025, the Company’s net inventory balance was $7,920 million. As discussed in Note 2 to the consolidated financial statements, the Company adjusts the inventory carrying value to the lower of actual cost or the estimated net realizable value after completing ongoing reviews of on-hand inventory quantities exceeding forecasted demand, and by considering recent historical activity as well as anticipated demand. Auditing management’s inventory excess and obsolescence reserves involved significant judgment because the estimates are based on several factors that are affected by market, industry, and competitive conditions outside the Company's control. In estimating excess and obsolescence reserves, management developed certain assumptions, including forecasted demand which are sensitive to the competitiveness of product offerings, customer requirements, and product life cycles. These significant assumptions are forward-looking and could be affected by future economic and market conditions.
+How We Addressed the Matter in Our Audit | We obtained an understanding, evaluated the design and tested the operating effectiveness of internal controls over the Company's inventory excess and obsolescence reserves estimation process, including the basis for developing the above-described assumptions and management’s judgments. Our audit procedures included, among others, testing the reasonableness of management’s key assumptions and judgments and testing the accuracy and completeness of the underlying data used to determine the amount of excess and obsolescence reserves. We compared the quantities and carrying value of on-hand inventories to related unit sales, both historical and forecasted, and evaluated the appropriateness and adequacy of management’s adjustments to such sales forecasts by analyzing potential technological changes in line with product life cycles. We also assessed the accuracy of forecasts underlying management's estimates by comparing management’s historical forecasts to actual results, evaluated industry and market factors and performed sensitivity analyses over the forecasted demand used by management to determine inventory excess and obsolescence reserves.
+Consolidated Statements of Operations | 58
+Consolidated Statements of Comprehensive Income | 59
+Consolidated Balance Sheets | 60
+Consolidated Statements of Stockholders’ Equity | 61
+Consolidated Statements of Cash Flows | 62
+Notes to Consolidated Financial Statements | 64
+Reports of Independent Registered Public Accounting Firm (PCAOB ID: 42 ) | 92
+Exhibit | Description of Exhibits
+2.1 | Agreement and Plan of Merger by and among Advanced Micro Devices, Inc., Thrones Merger Sub, Inc., and Xilinx, Inc. dated October 26, 2020, filed as E xhibit 2.1 to AMD’s Current Report on Form 8-K dated October 26, 2020, is hereby incorporated by reference.
+2.2 | Stock Purchase Agreement dated as of August 17, 2024, by and among Advanced Micro Devices, Inc., ZT Group Int’l, Inc., the Sellers listed therein and Frank Zhang, as the representative of the Sellers, filed as Exhibit 2.1 to AMD’s Current Report on Form 8-K dated August 19, 2024, is hereby incorporated by reference.
+2.3 | Equity Purchase Agreement dated as of May 18, 2025, by and among Advanced Micro Designs, Inc., AMD Design, LLC, ZT Group Int’l, Inc. and Sanmina Corporation , fi led as Exhibit 2.1 to AMD ’ s Current Report on Form 8-K on May 1 8, 2025, is her eby incorporated by re ference.
+3.1 | Amended and Restated Certificate of Incorporation of Advanced Micro Devices, Inc., filed as Exhibit 3.1 to AMD’s Current Report on Form 8-K/A dated May 14, 2025, is hereby incorporated by reference.
+3.2 | Advanced Micro Devices, Inc. Amended and Restated Bylaws, as amended on February 13, 2024 filed as Exhibit 3.1 to AMD’s Current Report on Form 8-K dated February 20, 2024, is hereby incorporated by reference.
+4.1 | Description of Advanced Micro Devices, Inc. C apital Stock
+4.2 | Indenture by and among Advanced Micro Devices, Inc. and Wells Fargo Bank N.A., dated September 14, 2016, filed as Exhibit 4.1 to AMD's Current Report on Form 8-K dated September 14, 2016, is hereby incorporated by reference.
+4.3 | First Supplemental Indenture governing 2.125% Convertible Senior Notes due 2026, including Form of 2.125% Note, between Advanced Micro Devices, Inc. and Wells Fargo Bank, N.A. dated September 14, 2016, filed as Exhibit 4.2 to AMD's Current Report on Form 8-K dated September 14, 2016, is hereby incorporated by reference.
+4.4 | First Supplemental Indenture by and among Advanced Micro Devices, Inc. and Wells Fargo Bank N.A., dated September 23, 2016, filed as Exhibit 4.1 to AMD's Quarterly Report on Form 10-Q for the fiscal quarter ended September 24, 2016, is hereby incorporated by reference.
+4.5 | Second Supplemental Indenture governing the Xilinx 2.2375% Senior Notes due 2030, by and among Xilinx, Inc., Advanced Micro Devices, Inc. and U.S. Bank Trust Company, National Association, dated February 14, 2022, filed as Exhibit 4.2 to AMD’s Current Report on Form 8-K dated February 14, 2022, is hereby incorporated by reference.
+4.6 | Indenture, dated as of June 9, 2022, by and between Advanced Micro Devices, Inc. and U.S. Bank Trust Company, National Association, as trustee, filed as E xhibit 4.1 to AMD’s Current Report on Form 8-K dated June 9, 2022, is hereby incorporated by reference.
+4.7 | First Supplemental Indenture, dated as of June 9, 2022, by and between the Company and U.S. Bank Trust Company, National Association, as trustee, including the Form of 2032 Note and Form of 2052 Note, filed as E xhibit 4.2 to AMD’s Current Report on Form 8-K dated June 9, 2022, is hereby incorporated by reference .
+4.8 | Second Supplemental Indenture, dated as of March 24, 2025, by and between the Company and U.S. Bank Trust Company, National Association, as trustee , filed as E xhib it 4.1 to AMD ’ s Current Report on Form 8-K dated March 24, 2025, is hereby incorp orated by reference.
+4.9 | Warrant to Purchase Shares of Common Stock, dated October 5, 2025, between Advanced Micro Devices, Inc. and OpenAI OpCo, LLC , filed as E xhibit 4.1 to AMD ’ s Current Report on Form 8 -K dated October 5, 2025, is hereby incorporated by reference .
+*10.1 | 2011 Executive Incentive Plan, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the period ended April 2, 2011, is hereby incorporated by reference.
+*10.2 | AMD Executive Severance Plan and Summary Plan Description for Senior Vice Presidents, effective June 1, 2013, filed as Exhibit 10.1 to AMD’s Current Report on Form 8-K dated June 7, 2013, is hereby incorporated by reference.
+*10.3 | AMD Deferred Income Account Plan, as amended and restated, effective January 1, 2008, filed as Exhibit 10.18 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 29, 2007, is hereby incorporated by reference.
+*10.4 | Amendment No. 1 to the AMD Deferred Income Account Plan, as amended and restated, effective July 1, 2012, filed as Exhibit 10.16(a) to AMD’s Annual Report on Form 10-K for the period ended December 29, 2012, is hereby incorporated by reference.
+*10.5 | Form of Indemnity Agreement, between Advanced Micro Devices, Inc. and its officers and directors, filed as Exhibit 10.1 to AMD’s Current Report on Form 8-K dated October 6, 2008, is hereby incorporated by reference.
+*10.6 | Form of Management Continuity Agreement, as amended and restated, filed as Exhibit 10.13(b) to AMD’s Annual Report on Form 10-K for the fiscal year ended December 29, 2007, is hereby incorporated by reference.
+*10.7 | Form of Change in Control Agreement, filed as Exhibit 10.11 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 26, 2009, is hereby incorporated by reference.
+*10.8 | Offer Letter, between Advanced Micro Devices, Inc. and Mark D. Papermaster, dated October 7, 2011, filed as Exhibit 10.63 to AMD’s Annual Report on Form 10-K for the period ended December 31, 2011, is hereby incorporated by reference.
+10.9 | Settlement Agreement, between Advanced Micro Devices, Inc. and Intel Corporation, dated November 11, 2009, filed as Exhibit 10.1 to AMD’s Current Report on Form 8-K dated November 11, 2009, is hereby incorporated by reference.
+**10.10 | Patent Cross License Agreement, between Advanced Micro Devices, Inc. and Intel Corporation filed, dated November 11, 2009, as Exhibit 10.2 to AMD’s Current Report on Form 8-K dated November 17, 2009, is hereby incorporated by reference.
+10.11 | Sublease Agreement, between Lantana HP, LTD and Advanced Micro Devices, Inc., dated March 26, 2013, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the period ended March 30, 2013, is hereby incorporated by reference.
+10.12 | Master Landlord’s Consent to Sublease, between 7171 Southwest Parkway Holdings, L.P., Lantana HP, Ltd. and Advanced Micro Devices, Inc., dated March 26, 2013, filed as Exhibit 10.3 to AMD’s Quarterly Report on Form 10-Q for the period ended March 30, 2013, is hereby incorporated by reference.
+10.13 | Lease Agreement, between 7171 Southwest Parkway Holdings, L.P. and Lantana HP, Ltd., dated March 26, 2013, filed as Exhibit 10.4 to AMD’s Quarterly Report on Form 10-Q for the period ended March 30, 2013, is hereby incorporated by reference.
+*10.14 | Employment Agreement by and between Lisa T. Su and Advanced Micro Devices, Inc. effective October 8, 2014, filed as Exhibit 10.2 to AMD’s Current Report on Form 8-K/A dated October 14, 2014, is hereby incorporated by reference.
+*10.15 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 27, 2014, is hereby incorporated by reference.
+*10.16 | Offer Letter, between Advanced Micro Devices, Inc. and Forrest E. Norrod, dated October 20, 2014, filed as Exhibit 10.66 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 27, 2014, is hereby incorporated by reference.
+*10.17 | Advanced Micro Devices, Inc. Executive Severance Plan and Summary Plan Description for Senior Vice Presidents effective December 31, 2014, filed as Exhibit 10.68 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 27, 2014, is hereby incorporated by reference.
+*10.18 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 26, 2015, is hereby incorporated by reference.
+10.19 | Equity Interest Purchase Agreement by and between Advanced Micro Devices, Inc. and Nantong Fujitsu Microelectronics Co., Ltd. dated as of October 15, 2015, filed as Exhibit 10.1 to AMD’s Current Report on Form 8-K dated October 15, 2015, is hereby incorporated by reference.
+*10.20 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.78 to AMD's Annual Report on Form 10-K for the fiscal year ended December 26, 2015, is hereby incorporated by reference.
+*10.21 | Form of Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.79 to AMD's Annual Report on Form 10-K for the fiscal year ended December 26, 2015, is hereby incorporated by reference.
+*10.22 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.80 to AMD's Annual Report on Form 10-K for the fiscal year ended December 26, 2015, is hereby incorporated by reference.
+*10.23 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.88 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 31, 2016, is hereby incorporated by reference.
+*10.24 | Form of Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Plan, filed as Exhibit 10.89 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 31, 2016, is hereby incorporated by reference.
+*10.25 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.90 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 31, 2016, is hereby incorporated by reference.
+*10.26 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended April 4, 2017, is hereby incorporated by reference.
+*10.27 | Amended and Restated 2017 Employee Stock Purchase Plan dated August 23, 2018, filed as Exhibit 10.1 to AMD's Quarterly Report on Form 10-Q for the fiscal quarter ended September 29, 2018, is hereby incorporated by reference.
+*10.28 | 2017 Employee Stock Purchase Plan, as amended and restated October 12, 2017, filed as Exhibit 10.98 to AMD's Annual Report on Form 10-K for the fiscal year ended December 30, 2017, is hereby incorporated by reference.
+*10.29 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.99 to AMD's Annual Report on Form 10-K for the fiscal year ended December 30, 2017, is hereby incorporated by reference.
+*10.30 | Form of Restricted Stock Unit Award Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.100 to AMD's Annual Report on Form 10-K for the fiscal year ended December 30, 2017, is hereby incorporated by reference.
+*10.31 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan filed as Exhibit 10.101 to AMD's Annual Report on Form 10-K for the fiscal year ended December 30, 2017, is hereby incorporated by reference.
+*10.32 | Amendment to Advanced Micro Devices, Inc. Executive Incentive Plan dated as of February 8, 2018, filed as Exhibit 10.1 to AMD's Quarterly Report on Form 10-Q for the fiscal quarter ended March 31, 2018, is hereby incorporated by reference.
+*10.33 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive plan, filed as Exhibit 10.103 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 29, 2018, is hereby incorporated by reference.
+*10.34 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.104 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 29, 2018, is hereby incorporated by reference.
+*10.35 | Form of Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.105 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 29, 2018, is hereby incorporated by reference.
+*10.36 | Value Creation Performance-Based Restricted Stock Unit Grant Notice between Advanced Micro Devices, Inc. and Lisa T. Su, dated August 9, 2019, filed as Exhibit 10.3 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 28, 2019, is hereby incorporated by reference.
+*10.37 | Value Creation Performance-Based Restricted Stock Unit Grant Notice between Advanced Micro Devices, Inc. and Mark Papermaster, dated August 9, 2019, filed as Exhibit 10.4 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 28, 2019, is hereby incorporated by reference.
+*10.38 | Amendment to Advanced Micro Devices, Inc. Executive Incentive Plan dated as of August 21, 2019, filed as Exhibit 10.6 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 28, 2019, is hereby incorporated by reference.
+*10.39 | 2004 Equity Incentive Plan, as amended and restated, dated August 21, 2019, filed as Exhibit 10.7 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 28, 2019, is hereby incorporated by reference.
+*10.40 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 27, 2020, is hereby incorporated by reference.
+*10.41 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive plan, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 27, 2020, is hereby incorporated by reference.
+*10.42 | Form of Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.3 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 27, 2020, is hereby incorporated by reference.
+10.43 | Company-Provided Business Aircraft Usage and Commercial Travel by Personal Guests Policy revised as of January 25, 2021, filed as Exhibit 10.58 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 26, 2020, is hereby incorporated by reference.
+*10.44 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 26, 2021, is hereby incorporated by reference.
+*10.45 | Form of Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive Plan, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 26, 2021, is hereby incorporated by reference.
+*10.46 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2004 Equity Incentive plan, filed as Exhibit 10.3 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 26, 2021, is hereby incorporated by reference.
+10.47 | Credit Agreement dated as of April 29, 2022 by and among Advanced Micro Devices, Inc. as borrower, the lenders referred to therein, as lenders, and Wells Fargo Bank, National Association, as administrative agent, swingline lender and an issuing lender, filed as Exhibit 10.1 to AMD’s Current Report on Form 8-K dated April 29, 2022, is hereby incorporated by reference.
+*10.48 | Xilinx, Inc. 2007 Equity Incentive Plan, effective as of January 1, 2007, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended March 26, 2022, is hereby incorporated by reference.
+*10.49 | 2004 Equity Incentive Plan, as amended and restated, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended March 26, 2022, is hereby incorporated by reference.
+*10.50 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the Xilinx, Inc. 2007 Equity Incentive Plan, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 25, 2022, is hereby incorporated by reference.
+*10.51 | Form of Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the Xilinx, Inc. 2007 Equity Incentive Plan, filed as Exhibit 10.3 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 25, 2022, is hereby incorporated by reference.
+*10.52 | Offer Letter between Advanced Micro Devices, Inc. and Jean Hu, dated as of January 6, 2023, filed as Exhibit 10.1 to AMD’s Current Report on Form 8-K dated January 8, 2023, is hereby incorporated by reference.
+*10.53 | Sign-On Bonus Agreement between Advanced Micro Devices, Inc. and Jean Hu, dated as of January 8, 2023, filed as Exhibit 10.2 to AMD’s Current Report on Form 8-K dated January 8, 2023, is hereby incorporated by reference.
+*10.54 | Advanced Micro Devices, Inc. 2023 Equity Incentive Plan, filed as Exhibit A to AMD’s Definitive Proxy Statement on Schedule 14A dated March 31, 2023, is hereby incorporated by reference.
+*10.55 | Form of Stock Option Agreement for Senior Vice Presidents and Above under the 2023 Equity Incentive plan, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended July 1, 2023, is hereby incorporated by reference.
+*10.56 | Form of Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2023 Equity Incentive Plan, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended July 1, 2023, is hereby incorporated by reference.
+*10.57 | Form of Performance-Based Restricted Stock Unit Agreement for Senior Vice Presidents and Above under the 2023 Equity Incentive Plan, filed as Exhibit 10.3 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended July 1, 2023, is hereby incorporated by reference.
+10.58 | First Amendment to Credit Agreement, dated as of September 22, 2023, among Advanced Micro Devices, Inc. as borrower, the lenders referred to therein, as lenders, Wells Fargo Securities, LLC, as sustainability structuring agent, and Wells Fargo Bank, National Association, as administrative agent, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2023, is hereby incorporated by reference.
+10.59 | Seventh Amendment to Lease between Summit Lantana Owner, LP and Advanced Micro Devices, Inc., dated as of October 27, 2023, filed as Exhibit 10.2 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2023, is hereby incorporated by reference.
+*10.60 | Amendment to Advanced Micro Devices, Inc. Executive Incentive Plan dated as of February 23, 2022, filed as Exhibit 10.76 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 30, 2023, is hereby incorporated by reference.
+*10.61 | Form of Change of Control Agreement, filed as Exhibit 10.77 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 30, 2023, is hereby incorporated by reference,
+**10.62 | Intellectual Property Cross-License Agreement between Advanced Micro Devices, Inc. and Broadcom Corporation, effective as of August 25, 2008, filed as Exhibit 10.78 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 30, 2023, is hereby incorporated by reference .
+**10.63 | IP Core License Agreement between Advanced Micro Devices, Inc. and Broadcom Corporation, effective as of August 25, 2008, filed as Exhibit 10.79 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 30, 2023, is hereby incorporated by reference .
+*10.64 | Offer Letter and Sign-on Bonus Agreement between Advanced Micro Devices, Inc. and Philip Guido, dated April 10, 2023, filed as Exhibit 10.1 to AMD’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 29, 2024, is hereby incorporated by reference.
+*10.65 | Offer Letter, dated October 9, 2024 by and between Advanced Micro Devices, Inc. and Philip Carter, filed as Exhibit 10.1 to AMD’s Current Report on Form 8-K dated November 18, 2024, is hereby incorporated by reference .
+*10.66 | Advanced Micro Devices, Inc. Executive Severance Plan and Summary Plan Description for Executive and Senior Vice Presidents effective February 3, 2025 , filed as Exhibit 10.73 to AMD ’ s Annual Report on Form 10-K for the fiscal year ended December 28, 2024, is hereby incorporat ed by reference .
+*10.67 | Offer Letter and Sign-on Bonus Agreement between Advanced Micro Devices, Inc. and Ava Hahn, dated December 13, 2023 , filed as E xhib it 10.1 to AMD ’ s Quart erly Report on Form 10-Q for the fiscal quarter ended March 29, 2025, is her eby incorp orated by reference.
+*10.68 | Advanced Micro Devices, Inc. Executive Retirement Plan effective as of March 26, 2025 , filed as Exhibit 10.2 to AMD ’ s Quarterly Report on Form 10-Q for the fiscal quarter ended March 29, 2025, is hereby inc orporated by reference.
+*10.69 | Form of Stock Option Award Agreement for Senior Vice Presidents and Above under the 2023 Equity Incentive Plan , filed as E xhibit 10. 1 to AMD ’ s Quarterly Report on Form 10-Q for the fiscal quarter ended Ju ne 28, 2025, is hereby inc orporated by reference.
+*10.70 | Form of Restricted Stock Unit Grant Agreement for Senior Vice Presidents and Above under the 2023 Equity Incentive Plan , fi led as E xhibit 10.2 to AMD ’ s Quarterly Report on Form 10-Q for th e fiscal quarter ended June 28, 2025, is hereby inc orporated by reference .
+10.71 | Form of Performance-Based Restricted Stock Unit Grant Notice for Senior Vice Presidents and Above under the 2023 Equity Incentive Plan , filed as Exhibit 10. 3 to AMD ’ s Quarterly Report on Form 10-Q for the fiscal quarter ended June 28, 2025, is hereby i ncorporated by reference.
+10.72 | Registration Rights Agreement, dated October 5, 2025, between Advanced Micro Devices, Inc. and OpenAI OpCo, LLC , filed as E xhibit 10.1 to AMD ’ s Current Report on Form 8 -K dated October 5, 2025, is here by incorporated by reference.
+*10.73 | Offer Letter dated November 12, 2025, by and between Advanced Micro Devices, Inc. and Emily Ellis , filed as Exhibit 10. 1 to AMD ’ s Current Report on Form 8-K dated December 12, 2025, is hereby inc orporated by reference.
+*10.74 | Outside Director Equity Compensation Policy, as amended and restated, dated as of August 20, 2025 , filed as Exhibit 10.2 to AMD ’ s Quarterly Report on Form 10-Q for the fiscal quarter ended September 27, 2025, is hereby inc orporated by reference.
+*10.75 | Advanced M icro Devices, Inc. Executive Severance and Change of Control Plan and Summary Plan Description for Executive and Senior Vice P residents Amended and Restated Effective August 19, 2025 .
+19.1 | Advanced Micro Devices, Inc. Stock Trading Policy.
+21 | List of AMD subsidiaries.
+23 | Consent of Independent Registered Public Accounting Firm.
+24 | Power of Attorney.
+31.1 | Certification of the Chief Executive Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002.
+31.2 | Certification of the Chief Financial Officer pursuant to Section 302 of the Sarbanes-Oxley Act of 2002.
+32.1 | Certification of the Principal Executive Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.
+32.2 | Certification of the Principal Financial Officer pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.
+97 | Compensation Recovery Policy adopted by the Board of Directors of Advanced Micro Devices, Inc., effective as of November 17, 2023, filed as Exhibit 97 to AMD’s Annual Report on Form 10-K for the fiscal year ended December 30, 2023, is hereby incorporated by reference.
+101.INS | XBRL Instance Document -the instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document
+101.SCH | XBRL Taxonomy Extension Schema Document
+101.CAL | XBRL Taxonomy Extension Calculation Linkbase Document
+101.DEF | XBRL Taxonomy Extension Definition Linkbase Document
+101.LAB | XBRL Taxonomy Extension Label Linkbase Document
+101.PRE | XBRL Taxonomy Extension Presentation Linkbase Document
+104 | Cover Page Interactive Data File -the Cover Page Interactive Data File does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document
+February 3, 2026 | A DVANCED M ICRO D EVICES , I NC .
+By: | /s/ Jean Hu
+Jean Hu
+Executive Vice President, Chief Financial Officer and Treasurer
+Signature | Title | Date
+/s/Lisa T. Su | President and Chief Executive Officer (Principal Executive Officer), Director | February 3, 2026
+Lisa T. Su
+/s/Jean Hu | Executive Vice President, Chief Financial Officer and Treasurer (Principal Financial Officer) | February 3, 2026
+Jean Hu
+/s/Emily Ellis | Corporate Vice President, Chief Accounting Officer (Principal Accounting Officer) | February 3, 2026
+Emily Ellis
+* | Lead Independent Director | February 3, 2026
+Nora M. Denzel
+* | Director | February 3, 2026
+Mike P. Gregoire
+* | Director | February 3, 2026
+Joe A. Householder
+* | Director | February 3, 2026
+John W. Marren
+* | Director | February 3, 2026
+KC McClure
+* | Director | February 3, 2026
+Jon A. Olson
+* | Director | February 3, 2026
+Abhi Y. Talwalkar
+* | Director | February 3, 2026
+Beth W. Vanderslice
+*By: | /s/Jean Hu
+Jean Hu, Attorney-in-Fact

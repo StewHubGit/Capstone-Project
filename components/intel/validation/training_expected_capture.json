@@ -1,0 +1,13 @@
+{
+  "case": "ABG weekly pro-forma training case",
+  "units": "USD millions except per-share USD",
+  "reference": "../../Lab_09_Pro_Forma.md, Known-answer proof",
+  "provenance": "Previously recorded required answers in the student's saved lab. Original published weekly-starter answer key is not present; provenance remains qualified until it is supplied.",
+  "original_published_key_verified": false,
+  "expected": {
+    "2026": {"revenue": 18323.0, "operating_income": 844.2, "net_income": 413.6, "fcfe": 211.4, "cash": 101.8},
+    "2030": {"revenue": 19678.3, "operating_income": 971.4, "net_income": 527.5, "fcfe": 342.3, "cash": 719.8}
+  },
+  "equity_value": 5237.34,
+  "per_share": 291.75
+}

@@ -1,0 +1,21 @@
+{
+  "authorship": "Codex AI; does not satisfy the separate human-authored AI-off requirement",
+  "recorded_at_utc": "2026-10-20T02:10:26.752038+00:00",
+  "test": "Raise the strategic-investment valuation haircut only",
+  "input": "assumptions.investment_haircut",
+  "old_value": 0.25,
+  "new_value": 0.4,
+  "units": "fraction of disclosed strategic equity investment book value; 25% to 40%, +15 percentage points",
+  "other_independent_inputs": "fixed at canonical base",
+  "expected_directions": {
+    "enterprise_value": "unchanged",
+    "annual_fcff": "unchanged",
+    "parent_equity_value": "decrease",
+    "per_share_value": "decrease"
+  },
+  "expected_decision_effect": "Watch/defer remains; a larger haircut cannot establish an initiation case at the same market price",
+  "diagnosis_if_failed": "If EV or FCFF changes, a nonoperating asset adjustment leaked into operations. If parent value does not fall, the investment claim may be omitted or signed incorrectly.",
+  "execution_status": "NOT EXECUTED when this record was created",
+  "inputs_sha256": "b331d197bf3b6d5adb54e1a837c04ac628eabc9e2ca450231099863c85188953",
+  "engine_sha256": "9f28cef0f17f32e4091122481db6c30f22cddcf6850cac121f314f3996c4d637"
+}

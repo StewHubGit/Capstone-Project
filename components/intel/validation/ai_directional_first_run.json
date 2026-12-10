@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "author": "AI, not human AI-off",
+  "precommit_sha256": "6b039ba00ae9fda6cd1917ebe6cf8929c8ed1ec2a498948c0b27490e940d3882",
+  "hash_convention": "SHA256 of UTF-8 text with LF newlines, as printed before execution; original precommit retained",
+  "precommit_file_sha256": "8748b85cc076d058b99a02c84140ab1d4b34cce2a0ed38236518859ece4419c9",
+  "precommit_timestamp": "2026-10-20T02:10:26.752038+00:00",
+  "execution_started_utc": "2026-10-20T02:13:02.545141+00:00",
+  "old_input": 0.25,
+  "new_input": 0.4,
+  "units": "fraction of disclosed strategic equity investment book value; 25% to 40%, +15 percentage points",
+  "expected": {
+    "enterprise_value": "unchanged",
+    "annual_fcff": "unchanged",
+    "parent_equity_value": "decrease",
+    "per_share_value": "decrease"
+  },
+  "actual": {
+    "enterprise_value": "unchanged",
+    "annual_fcff": "unchanged",
+    "parent_equity_value": "decrease",
+    "per_share_value": "decrease"
+  },
+  "old_per_share_usd": 24.98816407006398,
+  "new_per_share_usd": 24.758721391198076,
+  "equity_delta_bn": -1.2615000000000123,
+  "decision_effect": "Watch/defer unchanged",
+  "failure_diagnosis_or_no_change_reason": "No failure. Operating FCFF and EV do not change because the haircut applies only to a nonoperating asset in the equity bridge."
+}

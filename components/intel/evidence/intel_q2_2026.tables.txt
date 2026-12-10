@@ -1,0 +1,619 @@
+☑ | QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+For the quarterly period ended June 27, 2026
+☐ | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+For the transition period from to
+Delaware | 94-1672743
+(State or other jurisdiction of incorporation or organization) | (I.R.S. Employer Identification No.)
+2200 Mission College Boulevard , Santa Clara , California | 95054-1549
+(Address of principal executive offices) | (Zip Code)
+Title of each class | Trading symbol(s) | Name of each exchange on which registered
+Common stock, $0.001 par value | INTC | Nasdaq Global Select Market
+Large accelerated filer | Accelerated filer | Non-accelerated filer | Smaller reporting company | Emerging growth company
+☑ | ¨ | ¨ | ☐ | ☐
+Page
+Forward-Looking Statements | 1
+Availability of Company Information | 2
+Consolidated Condensed Financial Statements and Supplemental Details
+Consolidated Condensed Statements of Operations | 3
+Consolidated Condensed Statements of Comprehensive Income (Loss) | 4
+Consolidated Condensed Balance Sheets | 5
+Consolidated Condensed Statements of Cash Flows | 6
+Consolidated Condensed Statements of Stockholders' Equity | 8
+Notes to Consolidated Condensed Financial Statements | 9
+Key Terms | 26
+Management's Discussion and Analysis (MD&A)
+Operating Segments Trends and Results | 30
+Consolidated Condensed Results of Operations | 33
+Liquidity and Capital Resources | 39
+Risk Factors and Other Key Information
+Risk Factors | 41
+Quantitative and Qualitative Disclosures About Market Risk | 41
+Controls and Procedures | 41
+Issuer Purchases of Equity Securities | 41
+Rule 10b5-1 Trading Arrangements | 41
+Disclosure Pursuant to Section 13(r) of the Securities Exchange Act of 1934 | 42
+Exhibits | 43
+Form 10-Q Cross-Reference Index | 44
+1
+2
+Consolidated Condensed Statements of Operations
+Three Months Ended | Six Months Ended
+(In Millions, Except Per Share Amounts; Unaudited) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Net revenue | $ | 16,128 | $ | 12,859 | $ | 29,705 | $ | 25,526
+Cost of sales | 9,619 | 9,317 | 17,849 | 17,312
+Gross profit | 6,509 | 3,542 | 11,856 | 8,214
+Research and development | 3,368 | 3,684 | 6,743 | 7,324
+Marketing, general, and administrative | 1,175 | 1,144 | 2,213 | 2,321
+Restructuring and other charges | 170 | 1,890 | 4,240 | 2,046
+Operating expenses | 4,713 | 6,718 | 13,196 | 11,691
+Operating income (loss) | 1,796 | ( 3,176 ) | ( 1,340 ) | ( 3,477 )
+Gains (losses) on equity investments, net | ( 39 ) | 502 | ( 111 ) | 390
+Interest and other, net | ( 12,576 ) | ( 95 ) | ( 13,314 ) | ( 268 )
+Income (loss) before taxes | ( 10,819 ) | ( 2,769 ) | ( 14,765 ) | ( 3,355 )
+Provision for (benefit from) taxes | 29 | 255 | 364 | 556
+Net income (loss) | ( 10,848 ) | ( 3,024 ) | ( 15,129 ) | ( 3,911 )
+Less: net income (loss) attributable to non-controlling interests | 185 | ( 106 ) | ( 368 ) | ( 172 )
+Net income (loss) attributable to Intel | $ | ( 11,033 ) | $ | ( 2,918 ) | $ | ( 14,761 ) | $ | ( 3,739 )
+Earnings (loss) per share attributable to Intel—basic | $ | ( 2.16 ) | $ | ( 0.67 ) | $ | ( 2.89 ) | $ | ( 0.86 )
+Earnings (loss) per share attributable to Intel—diluted | $ | ( 2.16 ) | $ | ( 0.67 ) | $ | ( 2.89 ) | $ | ( 0.86 )
+Weighted average shares of common stock outstanding:
+Basic | 5,104 | 4,369 | 5,108 | 4,356
+Diluted | 5,104 | 4,369 | 5,108 | 4,356
+Financial Statements | Consolidated Condensed Statements of Operations | 3
+Consolidated Condensed Statements of Comprehensive Income (Loss)
+Three Months Ended | Six Months Ended
+(In Millions; Unaudited) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Net income (loss) | $ | ( 10,848 ) | $ | ( 3,024 ) | $ | ( 15,129 ) | $ | ( 3,911 )
+Changes in other comprehensive income (loss), net of tax:
+Net unrealized holding gains (losses) on derivatives | ( 44 ) | 550 | ( 200 ) | 775
+Actuarial valuation and other pension benefits (expenses), net | ( 1 ) | — | ( 1 ) | 1
+Translation adjustments and other | 9 | 1 | 8 | —
+Other comprehensive income (loss) | ( 36 ) | 551 | ( 193 ) | 776
+Total comprehensive income (loss) | ( 10,884 ) | ( 2,473 ) | ( 15,322 ) | ( 3,135 )
+Less: comprehensive income (loss) attributable to non-controlling interests | 185 | ( 106 ) | ( 368 ) | ( 172 )
+Total comprehensive income (loss) attributable to Intel | $ | ( 11,069 ) | $ | ( 2,367 ) | $ | ( 14,954 ) | $ | ( 2,963 )
+Financial Statements | Consolidated Condensed Statements of Comprehensive Income (Loss) | 4
+Consolidated Condensed Balance Sheets
+(In Millions; Unaudited) | Jun 27, 2026 | Dec 27, 2025
+Assets
+Current assets:
+Cash and cash equivalents | $ | 12,874 | $ | 14,265
+Short-term investments | 16,853 | 23,151
+Accounts receivable, net | 4,033 | 3,839
+Inventories | 12,492 | 11,618
+Other current assets | 10,961 | 10,815
+Total current assets | 57,213 | 63,688
+Property, plant, and equipment, net of accumulated depreciation of $ 109,918 ( $ 106,464 as of December 27, 2025) | 105,741 | 105,414
+Equity investments | 8,410 | 8,512
+Goodwill | 20,465 | 23,912
+Identified intangible assets, net | 2,545 | 2,772
+Other long-term assets | 8,065 | 7,131
+Total assets | $ | 202,439 | $ | 211,429
+Liabilities and stockholders’ equity
+Current liabilities:
+Accounts payable | $ | 8,756 | $ | 9,882
+Accrued compensation and benefits | 3,748 | 3,990
+Short-term debt | 1,988 | 2,499
+Other accrued liabilities | 21,178 | 15,204
+Total current liabilities | 35,670 | 31,575
+Debt | 48,549 | 44,086
+Other long-term liabilities | 15,077 | 9,408
+Contingencies (Note 14)
+Stockholders’ equity:
+Common stock and capital in excess of par value , 5,043 issued and outstanding ( 4,994 issued and outstanding as of December 27, 2025) | 53,780 | 65,185
+Accumulated other comprehensive income (loss) | ( 80 ) | 113
+Retained earnings | 33,842 | 48,983
+Total Intel stockholders' equity | 87,542 | 114,281
+Non-controlling interests | 15,601 | 12,079
+Total stockholders' equity | 103,143 | 126,360
+Total liabilities and stockholders’ equity | $ | 202,439 | $ | 211,429
+Financial Statements | Consolidated Condensed Balance Sheets | 5
+Consolidated Condensed Statements of Cash Flows
+Six Months Ended
+(In Millions; Unaudited) | Jun 27, 2026 | Jun 28, 2025
+Cash, cash equivalents, and restricted cash, beginning of period | $ | 14,712 | $ | 8,249
+Cash flows provided by (used for) operating activities:
+Net income (loss) | ( 15,129 ) | ( 3,911 )
+Adjustments to reconcile net income (loss) to net cash provided by operating activities:
+Depreciation | 5,891 | 5,213
+Share-based compensation | 1,307 | 1,348
+Restructuring and other charges | 3,967 | 382
+Amortization of intangibles | 469 | 474
+(Gains) losses on equity investments, net | 111 | ( 390 )
+Mark-to-market (gains) losses on Escrowed Shares | 13,619 | —
+Deferred taxes | ( 27 ) | 106
+Impairments and net (gain) loss on retirement of property, plant, and equipment | 165 | 482
+Changes in assets and liabilities:
+Accounts receivable | ( 221 ) | 1,004
+Inventories | ( 874 ) | 99
+Accounts payable | 310 | 114
+Accrued compensation and benefits | ( 372 ) | 1,022
+Income taxes | ( 477 ) | ( 1,338 )
+Other assets and liabilities | ( 637 ) | ( 1,742 )
+Total adjustments | 23,231 | 6,774
+Net cash provided by (used for) operating activities | 8,102 | 2,863
+Cash flows provided by (used for) investing activities:
+Additions to property, plant, and equipment | ( 6,192 ) | ( 8,733 )
+Proceeds from capital-related government incentives | 167 | 964
+Acquisitions, net of cash acquired | ( 596 ) | —
+Purchases of short-term investments | ( 12,737 ) | ( 5,730 )
+Sales of short-term investments | 11,009 | 1,948
+Maturities of short-term investments | 7,724 | 6,627
+Proceeds from divestitures, net | — | 1,935
+Other investing | ( 44 ) | 984
+Net cash provided by (used for) investing activities | ( 669 ) | ( 2,005 )
+Cash flows provided by (used for) financing activities:
+Issuance of commercial paper, net of issuance costs | — | 3,493
+Repayment of commercial paper | — | ( 1,496 )
+Payments on finance leases | ( 832 ) | ( 9 )
+Partner contributions | 4,082 | 2,238
+Partner distributions | ( 14,339 ) | ( 91 )
+Additions to property, plant, and equipment | ( 1,423 ) | ( 1,962 )
+Issuance of term debt, net of issuance costs | 13,000 | —
+Repayment of term debt | ( 9,000 ) | ( 1,500 )
+Proceeds from sales of common stock through employee equity incentive plans | 427 | 491
+Restricted stock unit withholdings | ( 617 ) | ( 181 )
+Other financing | 154 | ( 397 )
+Net cash provided by (used for) financing activities | ( 8,548 ) | 586
+Net increase (decrease) in cash, cash equivalents, and restricted cash | ( 1,115 ) | 1,444
+Cash, cash equivalents, and restricted cash, end of period 1 | $ | 13,597 | $ | 9,693
+Financial Statements | Consolidated Condensed Statements of Cash Flows | 6
+Six Months Ended
+(In Millions; Unaudited) | Jun 27, 2026 | Jun 28, 2025
+Non-cash supplemental disclosures:
+Acquisition of property, plant, and equipment 2 | $ | 3,148 | $ | 5,155
+Recognition of capital-related government incentives | $ | 632 | $ | 1,452
+Cash paid during the period for:
+Interest, net of capitalized interest | $ | 531 | $ | 514
+Income taxes, net of refunds | $ | 904 | $ | 1,793
+Financial Statements | Consolidated Condensed Statements of Cash Flows | 7
+Consolidated Condensed Statements of Stockholders' Equity
+(In Millions, Except Per Share Amounts; Unaudited) | Common Stock and Capital in Excess of Par Value | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Non-Controlling Interests | Total
+Number of Shares | Amount
+Three Months Ended
+Balance as of March 28, 2026 | 5,023 | $ | 66,259 | $ | ( 44 ) | $ | 45,179 | $ | 13,595 | $ | 124,989
+Net income (loss) | — | — | — | ( 11,033 ) | 185 | ( 10,848 )
+Other comprehensive income (loss) | — | — | ( 36 ) | — | — | ( 36 )
+Net proceeds attributed to Escrowed Shares issued | 7 | 688 | — | — | — | 688
+Partner contributions | — | — | — | — | 2,019 | 2,019
+Partner distributions declared and repurchase of subsidiary shares | — | ( 13,545 ) | — | — | ( 285 ) | ( 13,830 )
+Employee equity incentive plans | 17 | — | — | — | — | —
+Share-based compensation | — | 470 | — | — | 87 | 557
+Restricted stock unit withholdings | ( 4 ) | ( 92 ) | — | ( 304 ) | — | ( 396 )
+Balance as of June 27, 2026 | 5,043 | $ | 53,780 | $ | ( 80 ) | $ | 33,842 | $ | 15,601 | $ | 103,143
+Balance as of March 29, 2025 | 4,362 | $ | 51,920 | $ | ( 486 ) | $ | 48,322 | $ | 6,657 | $ | 106,413
+Net income (loss) | — | — | — | ( 2,918 ) | ( 106 ) | ( 3,024 )
+Other comprehensive income (loss) | — | — | 551 | — | — | 551
+Net proceeds from partner contributions | — | — | — | — | 1,283 | 1,283
+Partner distributions declared | — | — | — | — | ( 33 ) | ( 33 )
+Employee equity incentive plans and other | 20 | — | — | — | — | —
+Share-based compensation | — | 597 | — | — | 67 | 664
+Restricted stock unit withholdings | ( 5 ) | ( 183 ) | — | 80 | — | ( 103 )
+Balance as of June 28, 2025 | 4,377 | $ | 52,334 | $ | 65 | $ | 45,484 | $ | 7,868 | $ | 105,751
+Six Months Ended
+Balance as of December 27, 2025 | 4,994 | $ | 65,185 | $ | 113 | $ | 48,983 | $ | 12,079 | $ | 126,360
+Net income (loss) | — | — | — | ( 14,761 ) | ( 368 ) | ( 15,129 )
+Other comprehensive income (loss) | — | — | ( 193 ) | — | — | ( 193 )
+Net proceeds attributed to Escrowed Shares issued | 13 | 949 | — | — | — | 949
+Partner contributions and issuance of subsidiary shares | — | — | — | — | 4,109 | 4,109
+Partner distributions declared and repurchase of subsidiary shares | — | ( 13,545 ) | — | — | ( 390 ) | ( 13,935 )
+Employee equity incentive plans | 45 | 427 | — | — | — | 427
+Share-based compensation | — | 1,001 | — | — | 171 | 1,172
+Restricted stock unit withholdings | ( 9 ) | ( 237 ) | — | ( 380 ) | — | ( 617 )
+Balance as of June 27, 2026 | 5,043 | $ | 53,780 | $ | ( 80 ) | $ | 33,842 | $ | 15,601 | $ | 103,143
+Balance as of December 28, 2024 | 4,330 | $ | 50,949 | $ | ( 711 ) | $ | 49,032 | $ | 5,762 | $ | 105,032
+Opening balance adjustment 1 | — | — | — | 49 | — | 49
+Net income (loss) | — | — | — | ( 3,739 ) | ( 172 ) | ( 3,911 )
+Other comprehensive income (loss) | — | — | 776 | — | — | 776
+Net proceeds from partner contributions | — | ( 2 ) | — | — | 2,240 | 2,238
+Partner distributions declared | — | — | — | — | ( 91 ) | ( 91 )
+Employee equity incentive plans and other | 56 | 491 | — | — | — | 491
+Share-based compensation | — | 1,219 | — | — | 129 | 1,348
+Restricted stock unit withholdings | ( 9 ) | ( 323 ) | — | 142 | — | ( 181 )
+Balance as of June 28, 2025 | 4,377 | $ | 52,334 | $ | 65 | $ | 45,484 | $ | 7,868 | $ | 105,751
+Financial Statements | Consolidated Condensed Statements of Stockholders' Equity | 8
+Notes to Consolidated Condensed Financial Statements
+Note 1 : | Basis of Presentation
+Note 2 : | Operating Segments
+Financial Statements | Notes to Financial Statements | 9
+Financial Statements | Notes to Financial Statements | 10
+Three Months Ended
+(In Millions) | Jun 27, 2026
+Intel Products
+CCPG | DCAI | Total Intel Products | Intel Foundry | All Other | Corporate Unallocated | Intersegment Eliminations | Total Consolidated
+Revenue | $ | 8,877 | $ | 6,262 | $ | 15,139 | $ | 5,765 | $ | 701 | $ | — | $ | ( 5,477 ) | $ | 16,128
+Cost of sales and operating expenses | 6,534 | 3,788 | 10,322 | 7,854 | 471 | 1,416 | ( 5,731 ) | 14,332
+Operating income (loss) | $ | 2,343 | $ | 2,474 | $ | 4,817 | $ | ( 2,089 ) | $ | 230 | $ | ( 1,416 ) | $ | 254 | $ | 1,796
+Three Months Ended
+(In Millions) | Jun 28, 2025
+Intel Products
+CCPG | DCAI | Total Intel Products | Intel Foundry | All Other | Corporate Unallocated | Intersegment Eliminations | Total Consolidated
+Revenue | $ | 7,871 | $ | 3,939 | $ | 11,810 | $ | 4,417 | $ | 1,053 | $ | — | $ | ( 4,421 ) | $ | 12,859
+Cost of sales and operating expenses | 5,818 | 3,306 | 9,124 | 7,585 | 984 | 2,755 | ( 4,413 ) | 16,035
+Operating income (loss) | $ | 2,053 | $ | 633 | $ | 2,686 | $ | ( 3,168 ) | $ | 69 | $ | ( 2,755 ) | $ | ( 8 ) | $ | ( 3,176 )
+Six Months Ended
+(In Millions) | Jun 27, 2026
+Intel Products
+CCPG | DCAI | Total Intel Products | Intel Foundry | All Other | Corporate Unallocated | Intersegment Eliminations | Total Consolidated
+Revenue | $ | 16,604 | $ | 11,314 | $ | 27,918 | $ | 11,186 | $ | 1,329 | $ | — | $ | ( 10,728 ) | $ | 29,705
+Cost of sales and operating expenses | 11,745 | 7,298 | 19,043 | 15,712 | 997 | 6,496 | ( 11,203 ) | 31,045
+Operating income (loss) | $ | 4,859 | $ | 4,016 | $ | 8,875 | $ | ( 4,526 ) | $ | 332 | $ | ( 6,496 ) | $ | 475 | $ | ( 1,340 )
+Six Months Ended
+(In Millions) | Jun 28, 2025
+Intel Products
+CCPG | DCAI | Total Intel Products | Intel Foundry | All Other | Corporate Unallocated | Intersegment Eliminations | Total Consolidated
+Revenue | $ | 15,500 | $ | 8,065 | $ | 23,565 | $ | 9,084 | $ | 1,996 | $ | — | $ | ( 9,119 ) | $ | 25,526
+Cost of sales and operating expenses | 11,086 | 6,857 | 17,943 | 14,572 | 1,824 | 4,015 | ( 9,351 ) | 29,003
+Operating income (loss) | $ | 4,414 | $ | 1,208 | $ | 5,622 | $ | ( 5,488 ) | $ | 172 | $ | ( 4,015 ) | $ | 232 | $ | ( 3,477 )
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Restructuring and other charges 1 | $ | 170 | $ | 1,890 | $ | 4,240 | $ | 2,046
+Share-based compensation | 687 | 664 | 1,307 | 1,348
+Acquisition-related costs | 117 | 119 | 230 | 270
+Other | 442 | 82 | 719 | 351
+Total corporate unallocated expenses | $ | 1,416 | $ | 2,755 | $ | 6,496 | $ | 4,015
+Financial Statements | Notes to Financial Statements | 11
+Note 3 : | Non-Controlling Interests
+Non-Controlling Ownership %
+Jun 27, 2026 | Jun 28, 2025
+Ireland SCIP | — | % | 49 | %
+Arizona SCIP | 49 | % | 49 | %
+Mobileye | 23 | % | 13 | %
+IMS | 32 | % | 32 | %
+(In Millions) | Ireland SCIP | Arizona SCIP | Mobileye | IMS | Total
+Non-controlling interests as of Dec 27, 2025 | $ | 112 | $ | 9,106 | $ | 2,748 | $ | 113 | $ | 12,079
+Partner contributions | — | 4,082 | — | — | 4,082
+Partner distributions declared | ( 105 ) | ( 119 ) | — | — | ( 224 )
+Changes in equity of non-controlling interest holders | ( 142 ) | — | 174 | — | 32
+Net income (loss) attributable to non-controlling interests | 135 | 359 | ( 872 ) | 10 | ( 368 )
+Non-controlling interests as of Jun 27, 2026 | $ | — | $ | 13,428 | $ | 2,050 | $ | 123 | $ | 15,601
+(In Millions) | Ireland SCIP | Arizona SCIP | Mobileye | IMS | Total
+Non-controlling interests as of Dec 28, 2024 | $ | 61 | $ | 3,888 | $ | 1,672 | $ | 141 | $ | 5,762
+Partner contributions | — | 2,240 | — | — | 2,240
+Partner distributions declared | ( 91 ) | — | — | — | ( 91 )
+Changes in equity of non-controlling interest holders | — | — | 129 | — | 129
+Net income (loss) attributable to non-controlling interests | 98 | ( 232 ) | ( 19 ) | ( 19 ) | ( 172 )
+Non-controlling interests as of Jun 28, 2025 | $ | 68 | $ | 5,896 | $ | 1,782 | $ | 122 | $ | 7,868
+Financial Statements | Notes to Financial Statements | 12
+Note 4 : | Earnings (Loss) Per Share and Stockholders' Equity
+Three Months Ended | Six Months Ended
+(In Millions, Except Per Share Amounts) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Net income (loss) | $ | ( 10,848 ) | $ | ( 3,024 ) | $ | ( 15,129 ) | $ | ( 3,911 )
+Less: net income (loss) attributable to non-controlling interests | 185 | ( 106 ) | ( 368 ) | ( 172 )
+Net income (loss) attributable to Intel | $ | ( 11,033 ) | $ | ( 2,918 ) | $ | ( 14,761 ) | $ | ( 3,739 )
+Weighted average shares of common stock outstanding—basic | 5,104 | 4,369 | 5,108 | 4,356
+Weighted average shares of common stock outstanding—diluted | 5,104 | 4,369 | 5,108 | 4,356
+Earnings (loss) per share attributable to Intel—basic | $ | ( 2.16 ) | $ | ( 0.67 ) | $ | ( 2.89 ) | $ | ( 0.86 )
+Earnings (loss) per share attributable to Intel—diluted | $ | ( 2.16 ) | $ | ( 0.67 ) | $ | ( 2.89 ) | $ | ( 0.86 )
+Financial Statements | Notes to Financial Statements | 13
+Note 5 : | Other Financial Statement Details
+(In Millions) | Jun 27, 2026 | Dec 27, 2025
+Raw materials | $ | 1,046 | $ | 993
+Work in process | 8,685 | 7,840
+Finished goods | 2,761 | 2,785
+Total inventories | $ | 12,492 | $ | 11,618
+Financial Statements | Notes to Financial Statements | 14
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Interest income | $ | 334 | $ | 210 | $ | 667 | $ | 455
+Interest expense | ( 321 ) | ( 227 ) | ( 585 ) | ( 526 )
+Gain (loss) on mark-to-market of Escrowed Shares | ( 12,529 ) | — | ( 13,619 ) | —
+Other, net | ( 60 ) | ( 78 ) | 223 | ( 197 )
+Total interest and other, net | $ | ( 12,576 ) | $ | ( 95 ) | $ | ( 13,314 ) | $ | ( 268 )
+Note 6 : | Restructuring and Other Charges
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Employee severance and benefit arrangements | $ | 161 | $ | 1,466 | $ | 235 | $ | 1,607
+Litigation charges and other | 7 | 8 | 38 | 20
+Asset impairment charges | 2 | 416 | 3,967 | 419
+Total restructuring and other charges | $ | 170 | $ | 1,890 | $ | 4,240 | $ | 2,046
+Financial Statements | Notes to Financial Statements | 15
+(In Millions) | 2025 Restructuring Plan
+Accrued balance as of December 27, 2025 | $ | 417
+Accruals and adjustments | 173
+Cash payments | ( 288 )
+Accrued restructuring balance as of June 27, 2026 | $ | 302
+Note 7 : | Income Taxes
+Three Months Ended | Six Months Ended
+($ In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Income (loss) before taxes | $ | ( 10,819 ) | $ | ( 2,769 ) | $ | ( 14,765 ) | $ | ( 3,355 )
+Provision for (benefit from) taxes | $ | 29 | $ | 255 | $ | 364 | $ | 556
+Effective tax rate | ( 0.3 ) | % | ( 9.2 ) | % | ( 2.5 ) | % | ( 16.6 ) | %
+Financial Statements | Notes to Financial Statements | 16
+Note 8 : | Investments
+(In Millions) | Fair Value
+Due in 1 year or less | $ | 6,723
+Due in 1–2 years | 2,723
+Due in 2–5 years | 7,629
+Due after 5 years | 1,848
+Instruments not due at a single maturity date 1 | 3,240
+Total | $ | 22,163
+(In Millions) | Jun 27, 2026 | Dec 27, 2025
+Marketable equity investments 1 | $ | 250 | $ | 484
+Non-marketable equity investments | 8,160 | 8,028
+Total | $ | 8,410 | $ | 8,512
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Unrealized gains (losses) on marketable equity investments, net | $ | ( 60 ) | $ | ( 58 ) | $ | ( 216 ) | $ | ( 350 )
+Unrealized gains (losses) on non-marketable equity investments, net 1 | 10 | 473 | 112 | 473
+Impairment charges on non-marketable equity investments | ( 92 ) | ( 51 ) | ( 154 ) | ( 156 )
+Unrealized gains (losses) on equity investments, net | ( 142 ) | 364 | ( 258 ) | ( 33 )
+Realized gains (losses) on sales of equity investments, net | 103 | 138 | 147 | 423
+Gains (losses) on equity investments, net | $ | ( 39 ) | $ | 502 | $ | ( 111 ) | $ | 390
+Financial Statements | Notes to Financial Statements | 17
+Note 9 : | Acquisitions and Divestitures
+Financial Statements | Notes to Financial Statements | 18
+Note 10 : | Goodwill
+Note 11 : | Borrowings
+Financial Statements | Notes to Financial Statements | 19
+Note 12 : | Fair Value
+Jun 27, 2026 | Dec 27, 2025
+Fair Value Measured and Recorded at Reporting Date Using | Fair Value Measured and Recorded at Reporting Date Using
+(In Millions) | Level 1 | Level 2 | Level 3 | Total | Level 1 | Level 2 | Level 3 | Total
+Assets
+Cash equivalents:
+Corporate debt | $ | — | $ | 561 | $ | — | $ | 561 | $ | — | $ | 150 | $ | — | $ | 150
+Financial institution instruments¹ | 3,144 | 1,605 | — | 4,749 | 7,292 | 1,800 | — | 9,092
+Reverse repurchase agreements | — | 6,707 | — | 6,707 | — | 4,262 | — | 4,262
+Short-term investments:
+Corporate debt | — | 8,092 | — | 8,092 | — | 7,248 | — | 7,248
+Financial institution instruments¹ | 96 | 5,049 | — | 5,145 | 183 | 3,991 | — | 4,174
+Government debt² | 1,456 | 2,160 | — | 3,616 | 5,296 | 6,433 | — | 11,729
+Other current assets:
+Derivative assets | 135 | 477 | — | 612 | 431 | 608 | — | 1,039
+Marketable equity investments | 250 | — | — | 250 | 484 | — | — | 484
+Other long-term assets:
+Derivative assets | — | 40 | — | 40 | — | 2 | — | 2
+Total assets measured and recorded at fair value | $ | 5,081 | $ | 24,691 | $ | — | $ | 29,772 | $ | 13,686 | $ | 24,494 | $ | — | $ | 38,180
+Liabilities
+Other accrued liabilities:
+Derivative liabilities³ | $ | 5 | $ | 9,156 | $ | 127 | $ | 9,288 | $ | 6 | $ | 1,524 | $ | 304 | $ | 1,834
+Other long-term liabilities:
+Derivative liabilities³ | — | 6,932 | — | 6,932 | — | 1,714 | 576 | 2,290
+Total liabilities measured and recorded at fair value | $ | 5 | $ | 16,088 | $ | 127 | $ | 16,220 | $ | 6 | $ | 3,238 | $ | 880 | $ | 4,124
+Financial Statements | Notes to Financial Statements | 20
+Note 13 : | Derivative Financial Instruments
+(In Millions) | Jun 27, 2026 | Dec 27, 2025
+Foreign currency contracts | $ | 18,583 | $ | 22,740
+Interest rate contracts | 22,920 | 21,796
+Equity contracts 1 | 2,544 | 2,689
+Total | $ | 44,047 | $ | 47,225
+Jun 27, 2026 | Dec 27, 2025
+(In Millions) | Assets 1 | Liabilities 2 | Assets 1 | Liabilities 2
+Derivatives designated as hedging instruments:
+Foreign currency contracts | $ | 117 | $ | 128 | $ | 173 | $ | 49
+Interest rate contracts | 39 | 321 | — | 266
+Total derivatives designated as hedging instruments | 156 | 449 | 173 | 315
+Derivatives not designated as hedging instruments:
+Foreign currency contracts | 248 | 168 | 351 | 278
+Interest rate contracts | 113 | 28 | 86 | 116
+Equity contracts 3 | 135 | 5 | 431 | 6
+Escrowed Shares | — | 15,570 | — | 2,654
+Ireland SCIP arrangement | — | — | — | 755
+Total derivatives not designated as hedging instruments | 496 | 15,771 | 868 | 3,809
+Total derivatives | 652 | 16,220 | 1,041 | 4,124
+Netted cash and non-cash collateral received or pledged | ( 588 ) | ( 628 ) | ( 907 ) | ( 571 )
+Net derivatives | $ | 64 | $ | 15,592 | $ | 134 | $ | 3,553
+Financial Statements | Notes to Financial Statements | 21
+Gains (Losses) on Derivatives Recognized in Consolidated Condensed Statements of Operations
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Interest rate contracts | $ | 43 | $ | 106 | $ | ( 16 ) | $ | 247
+Hedged items | ( 43 ) | ( 106 ) | 16 | ( 247 )
+Total | $ | — | $ | — | $ | — | $ | —
+Line Item in the Consolidated Condensed Balance Sheets in Which the Hedged Item is Included | Carrying Amount of the Hedged Item Assets/(Liabilities) | Cumulative Amount of Fair Value Hedging Adjustment Included in the Carrying Amount Assets/(Liabilities)
+(In Millions) | Jun 27, 2026 | Dec 27, 2025 | Jun 27, 2026 | Dec 27, 2025
+Short-term debt | $ | ( 982 ) | $ | ( 993 ) | $ | 18 | $ | 7
+Long-term debt | ( 13,483 ) | ( 8,488 ) | 264 | 259
+Total | $ | ( 14,465 ) | $ | ( 9,481 ) | $ | 282 | $ | 266
+Three Months Ended | Six Months Ended
+(In Millions) | Location of Gains (Losses) Recognized in Income on Derivatives | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Foreign currency contracts | Interest and other, net | $ | 139 | $ | ( 19 ) | $ | 314 | $ | ( 104 )
+Interest rate contracts | Interest and other, net | 28 | ( 28 ) | 136 | ( 85 )
+Escrowed Shares | Interest and other, net | ( 12,529 ) | — | ( 13,619 ) | —
+Other | Various | 261 | 199 | 296 | 42
+Total | $ | ( 12,101 ) | $ | 152 | $ | ( 12,873 ) | $ | ( 147 )
+Note 14 : | Contingencies
+Financial Statements | Notes to Financial Statements | 22
+Financial Statements | Notes to Financial Statements | 23
+Financial Statements | Notes to Financial Statements | 24
+Financial Statements | Notes to Financial Statements | 25
+Key Terms
+Term | Definition
+2024 Restructuring Plan | Cost and capital reduction initiatives approved by management, the board of directors or the Audit & Finance Committee of the board of directors designed to adjust spending to current business trends and achieve objectives announced in Q3 2024 with respect to reducing operating expenses, reducing capital expenditures and reducing cost of sales while enabling Intel's new operating model and continuing to fund investments in Intel's core strategy
+2025 Form 10-K | Annual Report on Form 10-K for the year ended December 27, 2025
+2025 Restructuring Plan | Transformational initiative announced and subsequently approved in Q2 2025 by our management to lower expenses, streamline our organizational structure and reduce management layers across functions while reallocating resources toward our core client and server businesses by reducing investment in lower-priority programs and initiatives
+AI | Artificial intelligence
+Altera | Altera Corporation, a business offering programmable semiconductors, primarily FPGAs, and related products for a broad range of applications
+AMIC | Advanced Manufacturing Investment Credit
+Apollo | Apollo Global Management, Inc.
+ASIC | Application-specific integrated circuit
+ASP | Average selling price
+Brookfield | Brookfield Asset Management
+CCPG | Client Computing and Physical AI Group operating segment, formerly the Client Computing Group (CCG)
+CEO | Chief executive officer
+CHIPS Act | Creating Helpful Incentives to Produce Semiconductors for America Act
+CODM | Chief operating decision maker
+CPU | Processor or central processing unit
+DCAI | Data Center and Artificial Intelligence operating segment
+DOC | U.S. Department of Commerce
+EC | European Commission
+EPS | Earnings per share
+Escrowed Shares | Shares of Intel common stock held in escrow to be released to the U.S. Department of Commerce (DOC) as we perform and receive cash proceeds in connection with our CHIPS Act Secure Enclave agreement with the U.S. Government. If Escrowed Shares are not released from escrow at the end of the performance period, half of the shares will be released to the DOC with no consideration and the other half will be forfeited and cancelled
+Exchange Act | Securities Exchange Act of 1934
+Fab | Semiconductor manufacturing / wafer-fabrication facility
+FPGA | Field-programmable gate array
+FSB | Federal Security Service of the Russian Federation
+HPC | High-performance computing
+IMS | IMS Nanofabrication GmbH, a business within Intel Foundry that develops and produces electron-beam systems for the semiconductor industry
+Intel | Intel Corporation
+IP | Intellectual property
+IPU | Infrastructure processing unit, a programmable networking device designed to enable cloud and communication service providers to reduce overhead and free up performance for CPUs
+IT | Information Technology
+MD&A | Management's Discussion and Analysis
+Mentee Robotics | Mentee Robotics Ltd.
+MG&A | Marketing, general, and administrative
+Mobileye | Mobileye Global Inc.
+NAND | NAND flash memory
+Financial Statements | Notes to Financial Statements | 26
+NIC | Network interface controller
+OFAC | Office of Foreign Assets Control
+PC | Personal computer
+Q1 2026 Form 10-Q | Quarterly Report on Form 10-Q for the quarter ended March 28, 2026
+R&D | Research and development
+RSU | Restricted stock unit
+SCIP | Semiconductor Co-Investment Program
+SEC | U.S. Securities and Exchange Commission
+Secure Enclave | Secure Enclave program under the CHIPS Act
+Semiconductor Process Technology | Processes and technologies applied in the production of semiconductor logic chips
+SK hynix | SK hynix Inc.
+SLP | Silver Lake Partners
+SoC | System on a chip, which integrates most of the components of a computer or other electronic system into a single silicon chip. We offer a range of SoC products across many market segments for a variety of applications
+U.S. | United States
+U.S. GAAP | U.S. Generally Accepted Accounting Principles
+VIE | Variable interest entity
+Financial Statements | Notes to Financial Statements | 27
+Management's Discussion and Analysis
+MD&A | 28
+MD&A | 29
+Operating Segments Trends and Results
+Three Months Ended | Six Months Ended
+Jun 27, 2026 | Jun 27, 2026
+($ In Millions) | CCPG | DCAI | Total | CCPG | DCAI | Total
+Revenue | $ | 8,877 | $ | 6,262 | $ | 15,139 | $ | 16,604 | $ | 11,314 | $ | 27,918
+Cost of sales and operating expenses | 6,534 | 3,788 | 10,322 | 11,745 | 7,298 | 19,043
+Operating income | $ | 2,343 | $ | 2,474 | $ | 4,817 | $ | 4,859 | $ | 4,016 | $ | 8,875
+Operating margin % | 26% | 40% | 32% | 29% | 35% | 32%
+Three Months Ended | Six Months Ended
+Jun 28, 2025 | Jun 28, 2025
+($ In Millions) | CCPG | DCAI | Total | CCPG | DCAI | Total
+Revenue | $ | 7,871 | $ | 3,939 | $ | 11,810 | $ | 15,500 | $ | 8,065 | $ | 23,565
+Cost of sales and operating expenses | 5,818 | 3,306 | 9,124 | 11,086 | 6,857 | 17,943
+Operating income | $ | 2,053 | $ | 633 | $ | 2,686 | $ | 4,414 | $ | 1,208 | $ | 5,622
+Operating margin % | 26% | 16% | 23% | 28% | 15% | 24%
+MD&A | 30
+Three Months Ended | Six Months Ended
+($ In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Revenue | $ | 5,765 | $ | 4,417 | $ | 11,186 | $ | 9,084
+Cost of sales and operating expenses | 7,854 | 7,585 | 15,712 | 14,572
+Operating loss | $ | (2,089) | $ | (3,168) | $ | (4,526) | $ | (5,488)
+Operating loss % | (36)% | (72)% | (40)% | (60)%
+MD&A | 31
+Three Months Ended | Six Months Ended
+($ In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Revenue | $ | 701 | $ | 1,053 | $ | 1,329 | $ | 1,996
+Cost of sales and operating expenses | 471 | 984 | 997 | 1,824
+Operating income | $ | 230 | $ | 69 | $ | 332 | $ | 172
+Operating margin % | 33% | 7% | 25% | 9%
+MD&A | 32
+Consolidated Condensed Results of Operations
+Three Months Ended | Six Months Ended
+Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+(In Millions, Except Per Share Amounts) | Amount | % of Net Revenue 1 | Amount | % of Net Revenue 1 | Amount | % of Net Revenue 1 | Amount | % of Net Revenue 1
+Net revenue | $ | 16,128 | 100.0 | % | $ | 12,859 | 100.0 | % | $ | 29,705 | 100.0 | % | $ | 25,526 | 100.0 | %
+Cost of sales | 9,619 | 59.6 | % | 9,317 | 72.5 | % | 17,849 | 60.1 | % | 17,312 | 67.8 | %
+Gross profit | 6,509 | 40.4 | % | 3,542 | 27.5 | % | 11,856 | 39.9 | % | 8,214 | 32.2 | %
+Research and development | 3,368 | 20.9 | % | 3,684 | 28.6 | % | 6,743 | 22.7 | % | 7,324 | 28.7 | %
+Marketing, general, and administrative | 1,175 | 7.3 | % | 1,144 | 8.9 | % | 2,213 | 7.4 | % | 2,321 | 9.1 | %
+Restructuring and other charges | 170 | 1.1 | % | 1,890 | 14.7 | % | 4,240 | 14.3 | % | 2,046 | 8.0 | %
+Operating income (loss) | 1,796 | 11.1 | % | (3,176) | (24.7) | % | (1,340) | (4.5) | % | (3,477) | (13.6) | %
+Gains (losses) on equity investments, net | (39) | (0.2) | % | 502 | 3.9 | % | (111) | (0.4) | % | 390 | 1.5 | %
+Interest and other, net | (12,576) | (78.0) | % | (95) | (0.7) | % | (13,314) | (44.8) | % | (268) | (1.0) | %
+Income (loss) before taxes | (10,819) | (67.1) | % | (2,769) | (21.5) | % | (14,765) | (49.7) | % | (3,355) | (13.1) | %
+Provision for (benefit from) taxes | 29 | 0.2 | % | 255 | 2.0 | % | 364 | 1.2 | % | 556 | 2.2 | %
+Net income (loss) | (10,848) | (67.3) | % | (3,024) | (23.5) | % | (15,129) | (50.9) | % | (3,911) | (15.3) | %
+Less: net income (loss) attributable to non-controlling interests | 185 | 1.1 | % | (106) | (0.8) | % | (368) | (1.2) | % | (172) | (0.7) | %
+Net income (loss) attributable to Intel | $ | (11,033) | (68.4) | % | $ | (2,918) | (22.7) | % | $ | (14,761) | (49.7) | % | $ | (3,739) | (14.6) | %
+Earnings (loss) per share attributable to Intel—diluted | $ | (2.16) | $ | (0.67) | $ | (2.89) | $ | (0.86)
+MD&A | 33
+Consolidated Revenue Walk $B 1
+MD&A | 34
+Gross Profit $B 1
+(Percentages in chart indicate gross profit as a percentage of total revenue)
+MD&A | 35
+Research and Development $B | Marketing, General, and Administrative $B
+MD&A | 36
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Employee severance and benefit arrangements | $ | 161 | $ | 1,466 | $ | 235 | $ | 1,607
+Litigation charges and other | 7 | 8 | 38 | 20
+Asset impairment charges | 2 | 416 | 3,967 | 419
+Total restructuring and other charges | $ | 170 | $ | 1,890 | $ | 4,240 | $ | 2,046
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Unrealized gains (losses) on marketable equity investments, net | $ | (60) | $ | (58) | $ | (216) | $ | (350)
+Unrealized gains (losses) on non-marketable equity investments, net 1 | 10 | 473 | 112 | 473
+Impairment charges on non-marketable equity investments | (92) | (51) | (154) | (156)
+Unrealized gains (losses) on equity investments, net | (142) | 364 | (258) | (33)
+Realized gains (losses) on sales of equity investments, net | 103 | 138 | 147 | 423
+Gains (losses) on equity investments, net | $ | (39) | $ | 502 | $ | (111) | $ | 390
+Interest and other, net | $ | (12,576) | $ | (95) | $ | (13,314) | $ | (268)
+MD&A | 37
+Three Months Ended | Six Months Ended
+($ In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Income (loss) before taxes | $ | (10,819) | $ | (2,769) | $ | (14,765) | $ | (3,355)
+Provision for (benefit from) taxes | $ | 29 | $ | 255 | $ | 364 | $ | 556
+Effective tax rate | (0.3) | % | (9.2) | % | (2.5) | % | (16.6) | %
+Three Months Ended | Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025 | Jun 27, 2026 | Jun 28, 2025
+Ireland SCIP | $ | — | $ | 59 | $ | 135 | $ | 98
+Arizona SCIP | 176 | (140) | 359 | (232)
+Mobileye | (5) | (7) | (872) | (19)
+IMS | 14 | (18) | 10 | (19)
+Total net income (loss) attributable to non-controlling interests | $ | 185 | $ | (106) | $ | (368) | $ | (172)
+MD&A | 38
+(In Millions) | Jun 27, 2026 | Dec 27, 2025
+Cash and cash equivalents | $ | 12,874 | $ | 14,265
+Short-term investments | 16,853 | 23,151
+Total cash and short-term investments | $ | 29,727 | $ | 37,416
+Total debt | $ | 50,537 | $ | 46,585
+MD&A | 39
+Six Months Ended
+(In Millions) | Jun 27, 2026 | Jun 28, 2025
+Net cash provided by (used for) operating activities | $ | 8,102 | $ | 2,863
+Net cash provided by (used for) investing activities | (669) | (2,005)
+Net cash provided by (used for) financing activities | (8,548) | 586
+Net increase (decrease) in cash, cash equivalents, and restricted cash | $ | (1,115) | $ | 1,444
+MD&A | 40
+Risk Factors and Other Key Information
+Other Key Information | 41
+Other Key Information | 42
+Incorporated by Reference
+Exhibit Number | Exhibit Description | Form | File Number | Exhibit | Filing Date | Filed or Furnished Herewith
+3.1 | Corrected Third Restated Certificate of Incorporation of Intel Corporation, dated October 23, 2023 | 10-Q | 000-06217 | 3.1 | 10/27/2023
+3.2 | Intel Corporation Bylaws, as amended and restated on November 29, 2023 | 8-K | 000-06217 | 3.2 | 12/5/2023
+4.1 | Twenty-First Supplemental Indenture, dated as of April 30, 2026, between Intel Corporation and Computershare Trust Company, National Association (as successor to Wells Fargo Bank, National Association), as trustee | 8-K | 000-06217 | 4.1 | 4/30/2026
+10.1 † | Intel Corporation 2006 Equity Incentive Plan, as amended and restated, effective May 13, 2026 | X
+10.2 † | Intel Corporation 2006 Employee Stock Purchase Plan, as amended and restated, effective May 13, 2026 | X
+31.1 | Certification of the Chief Executive Officer pursuant to Rule 13a-14(a) of the Exchange Act | X
+31.2 | Certification of the Chief Financial Officer pursuant to Rule 13a-14(a) of the Exchange Act | X
+32.1 | Certification of the Chief Executive Officer and the Chief Financial Officer pursuant to Rule 13a-14(b) of the Exchange Act and 18 U.S.C. Section 1350 | X
+101 | Inline XBRL Document Set for the consolidated condensed financial statements and accompanying notes in Consolidated Condensed Financial Statements and Supplemental Details | X
+104 | Cover Page Interactive Data File - formatted in Inline XBRL and included as Exhibit 101 | X
+Other Key Information | 43
+Item Number | Item
+Part I - Financial Information
+Item 1. | Financial Statements | Pages 3 - 27
+Item 2. | Management's Discussion and Analysis of Financial Condition and Results of Operations
+Results of operations | Pages 30 - 38
+Liquidity and capital resources | Pages 39 - 40
+Critical accounting estimates | Not applicable
+Item 3. | Quantitative and Qualitative Disclosures About Market Risk | Page 41
+Item 4. | Controls and Procedures | Page 41
+Part II - Other Information
+Item 1. | Legal Proceedings | Pages 22 - 25
+Item 1A. | Risk Factors | Page 41
+Item 2. | Unregistered Sales of Equity Securities and Use of Proceeds | Page 41
+Item 3. | Defaults Upon Senior Securities | Not applicable
+Item 4. | Mine Safety Disclosures | Not applicable
+Item 5. | Other Information
+Rule 10b5-1 Trading Arrangements | Page 41
+Disclosure Pursuant to Section 13(r) of the Securities Exchange Act of 1934 | Page 42
+Item 6. | Exhibits | Page 43
+Signatures | Page 45
+Other Key Information | 44
+INTEL CORPORATION (Registrant)
+Date: July 23, 2026 | By: | /s/ DAVID ZINSNER
+David Zinsner
+Executive Vice President and Chief Financial Officer (Principal Financial Officer and Principal Accounting Officer)
+45

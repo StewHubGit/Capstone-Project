@@ -1,0 +1,16 @@
+My prediction: NWC/revenue from 12% to 14%
+
+FCFF: lower every forecast year, but only slightly.
+The model deducts the change in NWC, not the full balance, so each year’s NWC investment rises from 12% to 14% of the revenue increase. That is about 1.17x the baseline amount. The bigger hit is the 2026 bridge.
+Because the higher ratio also applies to the remaining 2026 estimate, the jump to the new balance level happens there. Revenue implied for 2026 is about $62.5B, so 2 points of revenue is up to about $1.25B more cash tied up. That lowers starting cash in the valuation. I expect this one time step up to matter more than the five forecast years combined.
+
+Terminal value: little to no change.
+Terminal reinvestment comes from growth and terminal ROIC, not the NWC ratio. So I don’t expect the terminal value to move much.
+
+Value per share: down modestly.
+About $1.25B from the bridge plus about $0.45B in PV from the explicit years comes to roughly $1.7B of lost value. Spread across Intel’s share count, that’s a few tenths of a dollar. My estimate is about $24.5 to $24.7, down from $24.99.
+
+Committee action: no change. Stay at watch/defer.
+A drop of well under 2% doesn’t come close to the gap between roughly $25 of value and the $92.03 market price. The direction is negative, but it’s too small to change the decision.
+
+One caveat: this scenario only means less supplier and operating liability financing, with operating assets held at 44%. It isn’t evidence that Intel is collecting from customers more slowly or building inventory, so I wouldn’t read it as a view on how Intel actually operates.

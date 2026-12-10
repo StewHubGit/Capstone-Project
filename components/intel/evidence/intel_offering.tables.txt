@@ -1,0 +1,269 @@
+Per Share | Total
+Public offering price | $ | 95.00 | $ | 19,999,999,925
+Underwriting discounts and commissions (1) | $ | 1.5675 | $ | 329,999,999
+Proceeds, before expenses, to Intel Corporation | $ | 93.4325 | $ | 19,669,999,926
+(1) | See “Underwriting” for a description of the compensation payable to the underwriters.
+J.P. Morgan | Goldman Sachs & Co. LLC | Morgan Stanley | Citigroup
+Barclays | BofA Securities | BNP PARIBAS | Credit Agricole CIB | Deutsche Bank Securities
+Mizuho | RBC Capital Markets | TD Securities | Wells Fargo Securities | Cantor
+Academy Securities | COMMERZBANK | PJT Partners
+Blaylock Van, LLC | C.L. King & Associates | Ramirez & Co., Inc.
+ABOUT THIS PROSPECTUS SUPPLEMENT | S-iii
+WHERE YOU CAN FIND MORE INFORMATION | S-iv
+INFORMATION INCORPORATED BY REFERENCE | S-v
+PROSPECTUS SUPPLEMENT SUMMARY | S-1
+THE OFFERING | S-2
+FORWARD-LOOKING STATEMENTS | S-4
+RISK FACTORS | S-7
+USE OF PROCEEDS | S-9
+CAPITALIZATION | S-10
+MATERIAL U.S. FEDERAL INCOME TAX CONSEQUENCES TO NON-U.S. HOLDERS | S-12
+UNDERWRITING | S-16
+LEGAL MATTERS | S-24
+EXPERTS | S-25
+PROSPECTUS
+ABOUT THIS PROSPECTUS | 1
+THE COMPANY | 2
+FORWARD-LOOKING STATEMENTS | 3
+RISK FACTORS | 4
+USE OF PROCEEDS | 5
+DESCRIPTION OF CAPITAL STOCK | 6
+PLAN OF DISTRIBUTION | 8
+SELLING SECURITYHOLDERS | 9
+LEGAL MATTERS | 9
+EXPERTS | 9
+WHERE YOU CAN FIND MORE INFORMATION | 10
+INCORPORATION OF CERTAIN DOCUMENTS BY REFERENCE | 11
+• | our Annual Report on Form 10-K for the fiscal year ended December 27, 2025, filed with the SEC on January 23, 2026 (the “2025 Form 10-K”);
+• | our Quarterly Reports on Form 10-Q for the periods ended March 28, 2026 , filed with the SEC on April 24, 2026 (the “Q1 2026 Form 10-Q”), and June 27, 2026 , filed with the SEC on July 24, 2026 (the “Q2 2026 Form 10-Q”);
+• | information specifically incorporated by reference into the 2025 Form 10-K from our Definitive Proxy Statement on Schedule 14A, filed with the SEC on March 24, 2026;
+• | our Current Reports on Form 8-K, filed with the SEC on December 29, 2025 , January 23, 2026 , March 3, 2026 (Item 8.01 only), April 3, 2026 , April 8, 2026 , April 24, 2026 , April 30, 2026 and May 15, 2026 ; and
+• | the description of our common stock contained in Exhibit 4.20 to the 2025 Form 10-K and any subsequent amendments and reports filed for the purpose of updating that description.
+Issuer | Intel Corporation, a Delaware corporation
+Common Stock Offered | 210,526,315 shares.
+Option to Purchase Additional Shares of Our Common Stock | We have granted the underwriters an option for a period of 30 days to purchase up to an additional 31,578,947 shares of our common stock at the public offering price, less underwriting discounts and commissions.
+Number of Shares of Our Common Stock to be Outstanding Immediately After This Offering (1) | 5,253,490,564 shares (or 5,285,069,511 shares if the underwriters’ option to purchase additional shares from us is exercised in full).
+Use of Proceeds | We expect to receive net proceeds of approximately $19.67 billion from the sale of the common stock offered hereby (or approximately $22.62 billion if the underwriters exercise in full their option to purchase additional shares of our common stock), after deducting the underwriting discounts and commissions and expenses. We intend to use the net proceeds from the offering of common stock for general corporate purposes, which may include, but are not limited to, capital expenditures and working capital.
+Risk Factors | You should consider carefully all the information set forth and incorporated by reference in this prospectus supplement and the accompanying prospectus and, in particular, you should evaluate the specific factors set forth under the heading “Risk Factors” in this prospectus supplement, in the 2025 Form 10-K, in the Q1 2026 Form 10-Q, in the Q2 2026 Form 10-Q and in the documents that we subsequently file with the SEC as well as the other information included or incorporated by reference in this prospectus supplement and the accompanying prospectus, before investing in any of the shares of common stock offered hereby.
+Transfer Agent and Registrar | Computershare Trust Company, N.A.
+Nasdaq Global Select Market Symbol For Our Common Stock | “INTC”
+(1) | The number of shares of common stock to be outstanding immediately after this offering:
+• | is based on 5,043 million shares of our common stock issued and outstanding as of June 27, 2026;
+• | includes the 210,526,315 shares of common stock that we are offering pursuant to this prospectus supplement; and
+• | excludes (i) 119 million shares issuable upon vesting of unvested restricted stock units and performance stock units as of June 27, 2026, (ii) 4 million shares issuable upon vesting and exercise of
+unvested options as of June 27, 2026, (iii) 368 million and 205 million additional shares authorized for issuance as of June 27, 2026 under our 2006 Equity Incentive Plan and 2006 Stock Purchase Plan, respectively, (iv) 143 million shares held in escrow for the benefit of the United States Department of Commerce (subject to release as we receive disbursements under the Secure Enclave program) as of June 27, 2026, and (v) 241 million shares issuable upon exercise of the warrants that we issued to the U.S. Department of Commerce (subject to adjustment upon certain issuances, including issuances at a price per share less than 95% of the average market price over the preceding 15 trading days, as well as certain distributions, repurchases, business combinations and similar events as well as customary anti-dilution adjustments), which warrants will become exercisable if we cease to directly or indirectly own at least 51% of our foundry business (the “Warrants”), as of June 27, 2026.
+• | this offering and the use of proceeds therefrom;
+• | our business plans and strategy and anticipated benefits therefrom;
+• | projections of our future financial performance, including future revenue, gross profits, capital expenditures and cash flows;
+• | projected costs and yield trends;
+• | future cash requirements, the availability, uses, sufficiency and cost of capital resources, and sources of funding, including for future capital and R&D investments and for returns to stockholders, and credit ratings expectations;
+• | future products, services and technologies, and the expected goals, timeline, ramps, progress, availability, production, regulation and benefits of such products, services and technologies, including future process nodes and packaging technologies, product roadmaps, schedules, future product architectures, expectations regarding process performance, per-watt parity and metrics, and expectations regarding product and process competitiveness;
+• | internal and external manufacturing plans, including future internal manufacturing volumes, manufacturing expansion plans and the financing therefor, and external foundry usage;
+• | future production capacity and product supply;
+• | supply expectations, including regarding constraints, limitations, pricing, and industry shortages;
+• | plans and goals related to Intel’s foundry business, including with respect to anticipated customers, future manufacturing capacity and service, technology and IP offerings;
+• | expected timing and impact of acquisitions, divestitures and other significant transactions;
+• | expected completion and impacts of restructuring activities and cost-saving or efficiency initiatives;
+• | social and environmental performance goals, measures, strategies and results;
+• | our anticipated growth, future market share, customer demand and trends in our businesses and operations;
+• | projected growth and trends in markets relevant to our businesses;
+• | anticipated trends and impacts related to industry component, substrate and foundry capacity utilization, shortages and constraints;
+• | expectations regarding government funding, incentives, policies and priorities;
+• | technology trends and developments, including with respect to AI;
+• | macroeconomic conditions;
+• | geopolitical tensions and conflicts, including with respect to international trade policies in areas such as tariffs and export controls, and their potential impact on our business;
+• | tax- and accounting-related expectations;
+• | expectations regarding our relationships with certain sanctioned parties; and
+• | other characterizations of future events or circumstances.
+• | the high level of competition and rapid technological change in our industry;
+• | the significant, long-term and inherently risky investments we are making in R&D and manufacturing facilities that may not realize a favorable return;
+• | the complexities and uncertainties in developing and implementing new semiconductor products and manufacturing process technologies;
+• | our pursuit of Intel 14A and other next-generation leading-edge process technologies, our investments in manufacturing expansion projects to manufacture products using such technologies and our efforts to secure product design wins with and demand commitments from potential significant external customers for the manufacture of products using such technologies;
+• | alternative financing arrangements and pursuit of government grants;
+• | the U.S. government’s acquisition of significant equity interests in us;
+• | changes in product demand and margins;
+• | macroeconomic conditions and geopolitical tensions and conflicts, including geopolitical and trade tensions between the U.S. and China, tensions and conflict affecting Israel and the Middle East, rising tensions between mainland China and Taiwan and the impacts of Russia’s war on Ukraine;
+• | recently elevated geopolitical tensions, volatility and uncertainty with respect to international trade policies, including tariffs and export controls, impacting our business, the markets in which we compete and the world economy;
+• | the evolving market for products with AI capabilities;
+• | our complex global supply chain supporting our manufacturing facilities and incorporating external foundries, including from disruptions, delays, trade tensions and conflicts, or shortages, including current industry-wide substrate and memory shortages;
+• | product defects, errata and other product issues, particularly as we develop next-generation products and implement next-generation manufacturing process technologies;
+• | potential security vulnerabilities in our products;
+• | increasing and evolving cybersecurity threats and privacy risks;
+• | IP risks including related litigation and regulatory proceedings;
+• | the need to attract, retain and motivate key talent;
+• | strategic transactions and investments;
+• | sales-related risks, including customer concentration and the use of distributors and other third parties;
+• | our debt obligations and our ability to access sources of capital;
+• | complex and evolving laws and regulations across many jurisdictions;
+• | catastrophic events;
+• | fluctuations in currency exchange rates;
+• | changes in our effective tax rate and applicable tax regimes;
+• | environmental, health, safety, and product regulations; and
+• | other risks and uncertainties described in the 2025 Form 10-K, in the Q1 2026 Form 10-Q, in the Q2 2026 Form 10-Q and in our other filings with the SEC.
+• | actual or anticipated fluctuations in our operating results or those of our competitors;
+• | announcements by us or our competitors of new products, significant contracts, acquisitions or strategic investments;
+• | our growth rate and the growth rates of our competitors;
+• | the financial market and general economic conditions;
+• | changes in stock market analyst recommendations regarding us, our competitors or the semiconductor industry generally, or lack of analyst coverage of our common stock;
+• | a loss of investor confidence in the stock market generally, which could cause the trading price of our common stock to decline for reasons unrelated to our business, financial condition or results of operations;
+• | sales of our common stock by our executive officers, directors and significant stockholders or sales of substantial amounts of our common stock;
+• | fluctuations in our order or backlog levels;
+• | changes in accounting principles; and
+• | changes in tax laws and regulations.
+• | on an actual basis; and
+• | on an as adjusted basis after giving effect to the sale of 210,526,315 shares of our common stock in this offering, after deducting expenses and underwriting discounts and commissions, but before use of proceeds, and assuming the underwriters do not exercise their option to purchase additional shares.
+As of June 27, 2026
+Actual | As Adjusted
+(in millions except par value and footnotes)
+Cash and cash equivalents | $ | 12,874 | $ | 32,540
+Short-term investments | 16,853 | 16,853
+Total cash and cash equivalents and short-term investments | $ | 29,727 | $ | 49,393
+Long-term debt, including current maturities:
+Fixed-rate senior notes:
+3.75%, due March 2027 | 1,000 | 1,000
+3.15%, due May 2027 | 1,000 | 1,000
+3.75%, due August 2027 | 1,250 | 1,250
+4.88%, due February 2028 | 1,750 | 1,750
+1.60%, due August 2028 | 1,000 | 1,000
+4.00%, due August 2029 | 850 | 850
+2.45%, due November 2029 | 2,000 | 2,000
+5.13%, due February 2030 | 1,250 | 1,250
+3.90%, due March 2030 | 1,500 | 1,500
+5.00%, due February 2031 | 500 | 500
+4.65%, due June 2031 | 1,000 | 1,000
+2.00%, due August 2031 | 1,250 | 1,250
+4.15%, due August 2032 | 1,250 | 1,250
+4.00%, due December 2032 | 750 | 750
+5.20%, due February 2033 | 2,250 | 2,250
+5.00%, due August 2033 | 1,000 | 1,000
+5.15%, due February 2034 | 900 | 900
+5.30%, due May 2036 | 2,250 | 2,250
+4.60%, due March 2040 | 750 | 750
+2.80%, due August 2041 | 750 | 750
+4.80%, due October 2041 | 802 | 802
+4.25%, due December 2042 | 567 | 567
+5.63%, due February 2043 | 1,000 | 1,000
+4.90%, due July 2045 | 772 | 772
+4.10%, due May 2046 | 1,250 | 1,250
+4.10%, due May 2047 | 1,000 | 1,000
+4.10%, due August 2047 | 640 | 640
+3.73%, due December 2047 | 1,967 | 1,967
+As of June 27, 2026
+Actual | As Adjusted
+(in millions except par value and footnotes)
+3.25%, due November 2049 | 2,000 | 2,000
+4.75%, due March 2050 | 2,250 | 2,250
+3.05%, due August 2051 | 1,250 | 1,250
+4.90%, due August 2052 | 1,750 | 1,750
+5.70%, due February 2053 | 2,000 | 2,000
+5.60%, due February 2054 | 1,150 | 1,150
+6.13%, due May 2056 | 1,750 | 1,750
+3.10%, due February 2060 | 1,000 | 1,000
+4.95%, due March 2060 | 1,000 | 1,000
+3.20%, due August 2061 | 750 | 750
+5.05%, due August 2062 | 900 | 900
+5.90%, due February 2063 | 1,250 | 1,250
+6.20%, due May 2066 | 500 | 500
+Oregon and Arizona bonds (1)
+3.80% - 4.10%, due December 2035-2040 | 423 | 423
+5.00%, due September 2042 | 131 | 131
+4.00%, due June 2049 | 438 | 438
+5.00%, due September 2052 | 445 | 445
+Total senior notes and other borrowings | 51,235 | 51,235
+Unamortized premium/discount, issuance costs and other | (416 | ) | (416 | )
+Hedge accounting fair value adjustments | (282 | ) | (282 | )
+Total long-term debt, including current maturities | $ | 50,537 | $ | 50,537
+Stockholders’ equity:
+Preferred stock, $0.001 par value, 50 shares authorized, none issued, actual and as adjusted | — | —
+Common stock, $0.001 par value, 10,000 shares authorized, 5,043 shares issued and outstanding, and capital in excess of par value, actual, and 5,253 shares issued and outstanding, as adjusted (2) | $ | 53,780 | $ | 73,446
+Accumulated other comprehensive income (loss) | (80 | ) | (80 | )
+Retained earnings | 33,842 | 33,842
+Non-controlling interests | 15,601 | 15,601
+Total stockholders’ equity | $ | 103,143 | $ | 122,809
+Total capitalization | $ | 153,680 | $ | 173,346
+(1) | These bonds may be remarketed or tendered on a periodic basis and will be classified within the current portion of long-term debt in the 12 months before remarketing or tendering.
+(2) | Excludes (i) 119 million shares issuable upon vesting of unvested restricted stock units and performance stock units as of June 27, 2026, (ii) 4 million shares issuable upon vesting and exercise of unvested options as of June 27, 2026, (iii) 368 million and 205 million additional shares authorized for issuance as of June 27, 2026 under our 2006 Equity Incentive Plan and 2006 Stock Purchase Plan, respectively, (iv) 143 million shares held in escrow for the benefit of the United States Department of Commerce (subject to release as we receive disbursements under the Secure Enclave program) as of June 27, 2026, and (v) 241 million shares, subject to adjustment, issuable upon exercise of the Warrants as of June 27, 2026.
+• | U.S. expatriates and former citizens or long-term residents of the United States;
+• | persons holding shares of our common stock as part of a straddle or other risk reduction strategy or as part of a conversion transaction or other integrated investment;
+• | banks, insurance companies, and other financial institutions;
+• | brokers, dealers or traders in securities;
+• | “controlled foreign corporations,” “foreign controlled foreign corporations,” “passive foreign investment companies,” and corporations that accumulate earnings to avoid U.S. federal income tax;
+• | entities or arrangements treated as partnerships for U.S. federal income tax purposes (and investors therein);
+• | tax-exempt organizations or governmental organizations;
+• | persons deemed to sell shares of our common stock under the constructive sale provisions of the Code;
+• | persons who hold or receive shares of our common stock pursuant to the exercise of any employee stock option or otherwise as compensation;
+• | tax-qualified retirement plans; and
+• | “qualified foreign pension funds” as defined in Section 897(l)(2) of the Code and entities, all of the interests of which are held by qualified foreign pension funds.
+• | an individual who is a citizen or resident of the United States;
+• | a corporation (or other entity taxable as a corporation) created or organized under the laws of the United States, any state thereof, or the District of Columbia;
+• | an estate, the income of which is subject to U.S. federal income tax regardless of its source; or
+• | a trust that (1) is subject to the primary supervision of a U.S. court and all substantial decisions of which are subject to the control of one or more “United States persons” (within the meaning of Section 7701(a)(30) of the Code), or (2) has a valid election in effect to be treated as a United States person for U.S. federal income tax purposes.
+• | the gain is effectively connected with the Non-U.S. Holder’s conduct of a trade or business within the United States (and, if required by an applicable income tax treaty, the Non-U.S. Holder maintains a permanent establishment or fixed base in the United States to which such gain is attributable);
+• | the Non-U.S. Holder is a nonresident alien individual present in the United States for 183 days or more during the taxable year of the disposition and certain other requirements are met; or
+• | shares of our common stock constitute U.S. real property interests (“USRPIs”) by reason of our status as a U.S. real property holding corporation (“USRPHC”) for U.S. federal income tax purposes.
+Name | Number of Shares
+J.P. Morgan Securities LLC | 39,510,404
+Goldman Sachs & Co. LLC | 33,831,089
+Morgan Stanley & Co. LLC | 33,831,089
+Citigroup Global Markets Inc. | 33,831,089
+Barclays Capital Inc. | 14,230,926
+BofA Securities, Inc. | 14,230,926
+BNP Paribas Securities Corp. | 4,935,129
+Credit Agricole Securities (USA) Inc. | 4,935,129
+Deutsche Bank Securities Inc. | 4,935,129
+Mizuho Securities USA LLC | 4,935,129
+RBC Capital Markets, LLC | 4,935,129
+TD Securities (USA) LLC | 4,935,129
+Wells Fargo Securities, LLC | 4,935,129
+Academy Securities, Inc. | 2,212,974
+Commerz Markets LLC | 2,212,974
+Cantor Fitzgerald & Co. | 652,795
+PJT Partners LP | 652,795
+Blaylock Van, LLC | 261,117
+C.L. King & Associates, Inc. | 261,117
+Samuel A. Ramirez & Company, Inc. | 261,117
+Total | 210,526,315
+Without exercise of option to purchase additional shares | With full exercise of option to purchase additional shares
+Per Share | $ | 1.5675 | $ | 1.5675
+Total | $ | 329,999,999 | $ | 379,499,998
+(a) | transfers of the lock-up securities (i) as one or more bona fide gifts or charitable contributions, or for bona fide estate planning purposes, (ii) upon death by will, testamentary document or intestate succession, (iii) to any member of the lock-up party’s immediate family or to any trust for the direct or indirect benefit of the lock-up party or an immediate family member of the lock-up party or, if the lock-up party is a trust, to a trustor or beneficiary of the trust or the estate of a beneficiary of such trust, (iv) to a partnership, limited liability company or other entity of which the lock-up party and the immediate family of the lock-up party are the legal and beneficial owner of all of the outstanding equity securities or similar interests, (v) to a nominee or custodian of a person or entity to whom a disposition or transfer would be permissible under clauses (a)(i) through (iv) above, (vi) if the lock-up party is a corporation, partnership, limited liability company or other business entity, (A) to another corporation, partnership, limited liability company or other business entity that is an affiliate of the lock-up party, or to any investment fund or other entity which fund or entity is controlled or managed by the lock-up party or affiliates of the lock-up party, or (B) as part of a distribution by the lock-up party to its stockholders, partners, members or other equityholders or to the estate of any such stockholders, partners, members or other equityholders, (vii) by operation of law, such as pursuant to a qualified domestic order, divorce settlement, divorce decree or separation agreement, (viii) to the Company from an employee or service provider of the Company upon death, disability or termination of employment, in each case, of such employee or service provider, (ix) in connection with a sale of the lock-up party’s shares of our common stock acquired (A) from the underwriters in this offering or (B) in open market transactions after the closing date of this offering, (x) to us in connection with the vesting, settlement or exercise of restricted stock units, options, warrants or other rights to purchase shares of our common stock (including, in each case, by way of “net” or “cashless” exercise), including any transfer to the Company for the payment of tax withholdings or remittance payments due as a result of the vesting, settlement or exercise of such restricted stock units, options, warrants or other rights, or in connection with the conversion of convertible securities, in all such cases pursuant to equity awards granted under a stock incentive plan or other equity award plan, or pursuant to the terms of convertible securities, as described or incorporated by reference in this prospectus supplement, provided that any securities received upon such vesting, settlement, exercise or conversion will be subject to a lock-up agreement, or (xi) pursuant to a trading plan established in accordance with Rule 10b5-1 under the Exchange Act; provided that (A) in the case of clauses (a)(i), (ii), (iii), (iv), (v) and (vi) above, such transfer or distribution shall not involve a disposition for value, and (B) in the case of clauses (a)(i), (ii), (iii), (iv), (v), (vi) and (vii) above, it shall be a condition to the transfer or
+distribution that the donee, devisee, transferee or distributee, as the case may be, is required to sign a lock-up agreement;
+(b) | entry into a 10b5-1 trading plan, provided that none of the securities subject to such plan may be transferred, sold or otherwise disposed of until after the expiration of the lock-up period; and
+(c) | transfers of the lock-up securities pursuant to a bona fide third-party tender offer, merger, consolidation or other similar transaction that is approved by our board of directors and made to all holders of our common stock involving a change of control transaction; provided that in the event that such change of control transaction is not completed, the lock-up securities shall remain subject to the provisions of the lock-up agreement.
+(a) | at any time to any legal entity which is a qualified investor as defined in paragraph 15 of Schedule 1 to the POATRs;
+(b) | at any time to fewer than 150 persons (other than qualified investors as defined in paragraph 15 of Schedule 1 to the POATRs) in the United Kingdom subject to obtaining the prior consent of the relevant underwriters nominated by us for any such offer; or
+(c) | at any time in any other circumstances falling within Part 1 of Schedule 1 to the POATRs.
+Page
+ABOUT THIS PROSPECTUS | 1
+THE COMPANY | 2
+FORWARD-LOOKING STATEMENTS | 3
+RISK FACTORS | 4
+USE OF PROCEEDS | 5
+DESCRIPTION OF CAPITAL STOCK | 6
+PLAN OF DISTRIBUTION | 8
+SELLING SECURITYHOLDERS | 9
+LEGAL MATTERS | 9
+EXPERTS | 9
+WHERE YOU CAN FIND MORE INFORMATION | 10
+INCORPORATION OF CERTAIN DOCUMENTS BY REFERENCE | 11
+• | the amount of securities that we propose to sell;
+• | the initial public offering price of the securities;
+• | the names of any underwriters or agents through or to which we will sell the securities;
+• | any compensation of those underwriters or agents; and
+• | information about any securities exchanges or automated quotation systems on which the securities are listed or traded.
+• | through agents;
+• | to or through underwriters;
+• | through broker-dealers (acting as agent or principal);
+• | directly by us or a selling securityholder to purchasers, through a specific bidding or auction process or otherwise;
+• | through a combination of any such methods of sale; or
+• | through any other methods described in a prospectus supplement.
+Intel SEC Filings (File No. 000-06217) | Period
+Annual Report on Form 10-K (including the portions of our proxy statement for our 2026 annual meeting of stockholders incorporated by reference therein) | Year ended December 27, 2025
+Quarterly Report on Form 10-Q | Period ended March 28, 2026
+Quarterly Report on Form 10-Q | Period ended June 27, 2026
+Current Reports on Form 8-K | Filed on December 29, 2025 , January 23, 2026 , March 3, 2026 (Item 8.01 only), April 3, 2026 , April 8, 2026 , April 24, 2026 , April 30, 2026 and May 15, 2026
+J.P. Morgan | Goldman Sachs & Co. LLC | Morgan Stanley | Citigroup
+Barclays | BofA Securities | BNP PARIBAS | Credit Agricole CIB | Deutsche Bank Securities
+Mizuho | RBC Capital Markets | TD Securities | Wells Fargo Securities | Cantor
+Academy Securities | COMMERZBANK | PJT Partners
+Blaylock Van, LLC | C.L. King & Associates | Ramirez & Co., Inc.
